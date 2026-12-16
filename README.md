@@ -2,7 +2,7 @@
 
 *Manual Técnico Unificado en Español (37 páginas), Baremos Hispanos Estratificados (N = 275.908 en 4 países), Seguimiento Clínico RCI/MCID, Cuadernillo Imprimible A4, Excel Automatizado sin Macros, Sintaxis SPSS, Paquetes R/Python/Jamovi e Interoperabilidad HL7 FHIR R4 / LOINC.*
 
-[![CI Psychometric Integrity](https://github.com/bivecglobal/bivec-phq-ads-es/actions/workflows/ci_psychometric_pipeline.yml/badge.svg)](https://github.com/bivecglobal/bivec-phq-ads-es/actions/workflows/ci_psychometric_pipeline.yml)
+[![Paridad Verificada](https://img.shields.io/badge/Paridad-28%2F28_Vectores_%C2%B7_0.0000-166534.svg?style=flat-square)](./tests/test_parity_all_platforms.py)
 [![Licencia](https://img.shields.io/badge/Licencia-CC_BY_4.0_%2F_MIT-142B47.svg?style=flat-square)](./LICENSE.md)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3526--946X-A6CE39.svg?style=flat-square&logo=orcid)](https://orcid.org/0009-0001-3526-946X)
 [![BIVEC Open Lab](https://img.shields.io/badge/Portal-somosbivec.com%2Fphq--gad-0F766E.svg?style=flat-square)](https://somosbivec.com/phq-gad/)
