@@ -1,0 +1,1042 @@
+{
+  "invariance_svetina_wlsmv": {
+    "phq9_sex_pe25": {
+      "label": "PHQ-9 Sexo (ENDES Perú 2025, CAPI)",
+      "groups": ["F", "M"],
+      "group_ns": {
+        "F": 16987,
+        "M": 11612
+      },
+      "configural": {
+        "chisq": 4093.91,
+        "df": 54,
+        "CFI": 0.9778,
+        "RMSEA": 0.0723,
+        "SRMR": 0.0478
+      },
+      "thresholds": {
+        "chisq": 4302.18,
+        "df": 63,
+        "CFI": 0.9767,
+        "RMSEA": 0.0686,
+        "SRMR": 0.0478,
+        "dCFI": -0.0011,
+        "dRMSEA": -0.0037
+      },
+      "scalar": {
+        "chisq": 3975.33,
+        "df": 71,
+        "CFI": 0.9786,
+        "RMSEA": 0.062,
+        "SRMR": 0.0478,
+        "dCFI": 0.0019,
+        "dRMSEA": -0.0066,
+        "dCFI_vs_conf": 0.0008
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "PHQ1": 0.041,
+        "PHQ2": 0.052,
+        "PHQ3": 0.021,
+        "PHQ4": 0.011,
+        "PHQ5": 0.164,
+        "PHQ6": 0.05,
+        "PHQ7": 0.065,
+        "PHQ8": 0.067,
+        "PHQ9": 0.05
+      },
+      "max_d_MACS": 0.164,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9985,
+        "R2_intercepts": 0.9984,
+        "worst_pair": "F_vs_M",
+        "expected_test_score_bias_raw": -0.003
+      }
+    },
+    "phq9_sex_cali": {
+      "label": "PHQ-9 Sexo (Cali Adultos 2022, cara a cara)",
+      "groups": ["M", "F"],
+      "group_ns": {
+        "F": 630,
+        "M": 636
+      },
+      "configural": {
+        "chisq": 184.48,
+        "df": 54,
+        "CFI": 0.9871,
+        "RMSEA": 0.0618,
+        "SRMR": 0.0386
+      },
+      "thresholds": {
+        "chisq": 200.06,
+        "df": 63,
+        "CFI": 0.9864,
+        "RMSEA": 0.0587,
+        "SRMR": 0.0386,
+        "dCFI": -0.0007,
+        "dRMSEA": -0.0031
+      },
+      "scalar": {
+        "chisq": 191.07,
+        "df": 71,
+        "CFI": 0.9881,
+        "RMSEA": 0.0517,
+        "SRMR": 0.0386,
+        "dCFI": 0.0017,
+        "dRMSEA": -0.007,
+        "dCFI_vs_conf": 0.001
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "PHQ1": 0.056,
+        "PHQ2": 0.153,
+        "PHQ3": 0.021,
+        "PHQ4": 0.165,
+        "PHQ5": 0.065,
+        "PHQ6": 0.072,
+        "PHQ7": 0.019,
+        "PHQ8": 0.114,
+        "PHQ9": 0.08
+      },
+      "max_d_MACS": 0.165,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9988,
+        "R2_intercepts": 0.9964,
+        "worst_pair": "M_vs_F",
+        "expected_test_score_bias_raw": 0.121
+      }
+    },
+    "gad7_sex_cali": {
+      "label": "GAD-7 Sexo (Cali Adultos 2022, cara a cara)",
+      "groups": ["M", "F"],
+      "group_ns": {
+        "F": 630,
+        "M": 636
+      },
+      "configural": {
+        "chisq": 162.86,
+        "df": 28,
+        "CFI": 0.9877,
+        "RMSEA": 0.0873,
+        "SRMR": 0.0344
+      },
+      "thresholds": {
+        "chisq": 171.99,
+        "df": 35,
+        "CFI": 0.9875,
+        "RMSEA": 0.0787,
+        "SRMR": 0.0344,
+        "dCFI": -0.0002,
+        "dRMSEA": -0.0086
+      },
+      "scalar": {
+        "chisq": 168.56,
+        "df": 41,
+        "CFI": 0.9884,
+        "RMSEA": 0.0702,
+        "SRMR": 0.0347,
+        "dCFI": 0.0009,
+        "dRMSEA": -0.0085,
+        "dCFI_vs_conf": 0.0007
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "GAD1": 0.079,
+        "GAD2": 0.018,
+        "GAD3": 0.026,
+        "GAD4": 0.071,
+        "GAD5": 0.174,
+        "GAD6": 0.053,
+        "GAD7": 0.098
+      },
+      "max_d_MACS": 0.174,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.998,
+        "R2_intercepts": 0.9975,
+        "worst_pair": "M_vs_F",
+        "expected_test_score_bias_raw": -0.124
+      }
+    },
+    "gad7_sex_nhis": {
+      "label": "GAD-7 Sexo (NHIS Español, CAPI)",
+      "groups": ["M", "F"],
+      "group_ns": {
+        "F": 1287,
+        "M": 1036
+      },
+      "configural": {
+        "chisq": 78.92,
+        "df": 28,
+        "CFI": 0.9962,
+        "RMSEA": 0.0396,
+        "SRMR": 0.0224
+      },
+      "thresholds": {
+        "chisq": 88.36,
+        "df": 35,
+        "CFI": 0.996,
+        "RMSEA": 0.0362,
+        "SRMR": 0.0224,
+        "dCFI": -0.0002,
+        "dRMSEA": -0.0034
+      },
+      "scalar": {
+        "chisq": 85.29,
+        "df": 41,
+        "CFI": 0.9967,
+        "RMSEA": 0.0305,
+        "SRMR": 0.0225,
+        "dCFI": 0.0007,
+        "dRMSEA": -0.0057,
+        "dCFI_vs_conf": 0.0005
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "GAD1": 0.045,
+        "GAD2": 0.075,
+        "GAD3": 0.023,
+        "GAD4": 0.01,
+        "GAD5": 0.066,
+        "GAD6": 0.075,
+        "GAD7": 0.018
+      },
+      "max_d_MACS": 0.075,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9992,
+        "R2_intercepts": 0.9981,
+        "worst_pair": "M_vs_F",
+        "expected_test_score_bias_raw": -0.028
+      }
+    },
+    "phq9_mode_capi_vs_self": {
+      "label": "PHQ-9 Contexto (CAPI Nacional Perú vs. Encuesta Urbana Cali 2022)",
+      "groups": ["CAPI_ENDES_PE", "F2F_CALI_CO_2022"],
+      "group_ns": {
+        "CAPI_ENDES_PE": 28599,
+        "F2F_CALI_CO_2022": 1270
+      },
+      "configural": {
+        "chisq": 4413.91,
+        "df": 54,
+        "CFI": 0.9788,
+        "RMSEA": 0.0735,
+        "SRMR": 0.0464
+      },
+      "thresholds": {
+        "chisq": 4819.4,
+        "df": 63,
+        "CFI": 0.9769,
+        "RMSEA": 0.0711,
+        "SRMR": 0.0464,
+        "dCFI": -0.0019,
+        "dRMSEA": -0.0024
+      },
+      "scalar": {
+        "chisq": 4586.69,
+        "df": 71,
+        "CFI": 0.978,
+        "RMSEA": 0.0653,
+        "SRMR": 0.0465,
+        "dCFI": 0.0011,
+        "dRMSEA": -0.0058,
+        "dCFI_vs_conf": -0.0008
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "PHQ1": 0.168,
+        "PHQ2": 0.236,
+        "PHQ3": 0.188,
+        "PHQ4": 0.37,
+        "PHQ5": 0.127,
+        "PHQ6": 0.279,
+        "PHQ7": 0.156,
+        "PHQ8": 0.08,
+        "PHQ9": 0.143
+      },
+      "max_d_MACS": 0.37,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9896,
+        "R2_intercepts": 0.9765,
+        "worst_pair": "CAPI_ENDES_PE_vs_F2F_CALI_CO_2022",
+        "expected_test_score_bias_raw": 0.218
+      }
+    },
+    "phq9_mode_capi_vs_self_balanced_1to1": {
+      "label": "PHQ-9 Contexto Balanceado 1:1 (n=1.270 vs n=1.270, Yoon & Lai 2018)",
+      "groups": ["CAPI_ENDES_PE_BAL", "F2F_CALI_CO_2022"],
+      "group_ns": {
+        "CAPI_ENDES_PE_BAL": 1270,
+        "F2F_CALI_CO_2022": 1270
+      },
+      "configural": {
+        "chisq": 351.57,
+        "df": 54,
+        "CFI": 0.9857,
+        "RMSEA": 0.0659,
+        "SRMR": 0.0392
+      },
+      "thresholds": {
+        "chisq": 441.33,
+        "df": 63,
+        "CFI": 0.9818,
+        "RMSEA": 0.0688,
+        "SRMR": 0.0392,
+        "dCFI": -0.0039,
+        "dRMSEA": 0.0029
+      },
+      "scalar": {
+        "chisq": 436.56,
+        "df": 71,
+        "CFI": 0.9824,
+        "RMSEA": 0.0637,
+        "SRMR": 0.0393,
+        "dCFI": 0.0006,
+        "dRMSEA": -0.0051,
+        "dCFI_vs_conf": -0.0033
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "PHQ1": 0.144,
+        "PHQ2": 0.242,
+        "PHQ3": 0.165,
+        "PHQ4": 0.385,
+        "PHQ5": 0.122,
+        "PHQ6": 0.334,
+        "PHQ7": 0.18,
+        "PHQ8": 0.096,
+        "PHQ9": 0.169
+      },
+      "max_d_MACS": 0.385,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9881,
+        "R2_intercepts": 0.9757,
+        "worst_pair": "CAPI_ENDES_PE_BAL_vs_F2F_CALI_CO_2022",
+        "expected_test_score_bias_raw": 0.185
+      }
+    },
+    "phq9_true_mode_capi_vs_digital_1to1": {
+      "label": "PHQ-9 Modo Puro 1:1 (CAPI Perú vs. Autoinforme Digital CO/MX, n=3.757)",
+      "groups": ["CAPI_ENDES_PE_BAL", "DigitalSelfReport_CO_MX"],
+      "group_ns": {
+        "CAPI_ENDES_PE_BAL": 3757,
+        "DigitalSelfReport_CO_MX": 3757
+      },
+      "configural": {
+        "chisq": 1455.39,
+        "df": 54,
+        "CFI": 0.9746,
+        "RMSEA": 0.0831,
+        "SRMR": 0.0455
+      },
+      "thresholds": {
+        "chisq": 1535.54,
+        "df": 63,
+        "CFI": 0.9733,
+        "RMSEA": 0.0789,
+        "SRMR": 0.0455,
+        "dCFI": -0.0013,
+        "dRMSEA": -0.0042
+      },
+      "scalar": {
+        "chisq": 1530.09,
+        "df": 71,
+        "CFI": 0.9735,
+        "RMSEA": 0.074,
+        "SRMR": 0.0456,
+        "dCFI": 0.0002,
+        "dRMSEA": -0.0049,
+        "dCFI_vs_conf": -0.0011
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "PHQ1": 0.113,
+        "PHQ2": 0.404,
+        "PHQ3": 0.095,
+        "PHQ4": 0.48,
+        "PHQ5": 0.068,
+        "PHQ6": 0.336,
+        "PHQ7": 0.119,
+        "PHQ8": 0.209,
+        "PHQ9": 0.466
+      },
+      "max_d_MACS": 0.48,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9861,
+        "R2_intercepts": 0.9771,
+        "worst_pair": "CAPI_ENDES_PE_BAL_vs_DigitalSelfReport_CO_MX",
+        "expected_test_score_bias_raw": -0.285
+      }
+    },
+    "gad7_mode_capi_vs_self": {
+      "label": "GAD-7 Contexto (CAPI NHIS Español vs. Encuesta Urbana Cali 2022)",
+      "groups": ["CAPI_NHIS_ES", "F2F_CALI_CO_2022"],
+      "group_ns": {
+        "CAPI_NHIS_ES": 2323,
+        "F2F_CALI_CO_2022": 1270
+      },
+      "configural": {
+        "chisq": 203.74,
+        "df": 28,
+        "CFI": 0.9928,
+        "RMSEA": 0.0591,
+        "SRMR": 0.0231
+      },
+      "thresholds": {
+        "chisq": 374,
+        "df": 35,
+        "CFI": 0.9862,
+        "RMSEA": 0.0734,
+        "SRMR": 0.0231,
+        "dCFI": -0.0066,
+        "dRMSEA": 0.0143
+      },
+      "scalar": {
+        "chisq": 373.58,
+        "df": 41,
+        "CFI": 0.9864,
+        "RMSEA": 0.0672,
+        "SRMR": 0.0232,
+        "dCFI": 0.0002,
+        "dRMSEA": -0.0062,
+        "dCFI_vs_conf": -0.0064
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "GAD1": 0.026,
+        "GAD2": 0.091,
+        "GAD3": 0.157,
+        "GAD4": 0.177,
+        "GAD5": 0.151,
+        "GAD6": 0.043,
+        "GAD7": 0.047
+      },
+      "max_d_MACS": 0.177,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9972,
+        "R2_intercepts": 0.9909,
+        "worst_pair": "CAPI_NHIS_ES_vs_F2F_CALI_CO_2022",
+        "expected_test_score_bias_raw": -0.225
+      }
+    },
+    "gad7_true_mode_capi_vs_digital_1to1": {
+      "label": "GAD-7 Modo Puro 1:1 (CAPI NHIS vs. Autoinforme Digital CO/MX, n=2.323)",
+      "groups": ["CAPI_NHIS_ES", "DigitalSelfReport_CO_MX"],
+      "group_ns": {
+        "CAPI_NHIS_ES": 2323,
+        "DigitalSelfReport_CO_MX": 2323
+      },
+      "configural": {
+        "chisq": 265.17,
+        "df": 28,
+        "CFI": 0.9923,
+        "RMSEA": 0.0604,
+        "SRMR": 0.0234
+      },
+      "thresholds": {
+        "chisq": 330.61,
+        "df": 35,
+        "CFI": 0.9905,
+        "RMSEA": 0.0603,
+        "SRMR": 0.0234,
+        "dCFI": -0.0018,
+        "dRMSEA": -0.0001
+      },
+      "scalar": {
+        "chisq": 318.42,
+        "df": 41,
+        "CFI": 0.991,
+        "RMSEA": 0.054,
+        "SRMR": 0.0235,
+        "dCFI": 0.0005,
+        "dRMSEA": -0.0063,
+        "dCFI_vs_conf": -0.0013
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "GAD1": 0.125,
+        "GAD2": 0.053,
+        "GAD3": 0.073,
+        "GAD4": 0.01,
+        "GAD5": 0.085,
+        "GAD6": 0.195,
+        "GAD7": 0.101
+      },
+      "max_d_MACS": 0.195,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9984,
+        "R2_intercepts": 0.9977,
+        "worst_pair": "CAPI_NHIS_ES_vs_DigitalSelfReport_CO_MX",
+        "expected_test_score_bias_raw": 0.169
+      }
+    },
+    "phq9_cohort_selfreport": {
+      "label": "PHQ-9 Cohortes LatAm (Cali 2022 cara a cara vs. Univ CO vs. Med MX)",
+      "groups": ["CALI_ADULT", "CALI_UNIV", "MX_MED"],
+      "group_ns": {
+        "CALI_ADULT": 1270,
+        "CALI_UNIV": 2992,
+        "MX_MED": 765
+      },
+      "configural": {
+        "chisq": 1038.45,
+        "df": 81,
+        "CFI": 0.9745,
+        "RMSEA": 0.084,
+        "SRMR": 0.0464
+      },
+      "thresholds": {
+        "chisq": 1207.41,
+        "df": 99,
+        "CFI": 0.9705,
+        "RMSEA": 0.0818,
+        "SRMR": 0.0464,
+        "dCFI": -0.004,
+        "dRMSEA": -0.0022
+      },
+      "scalar": {
+        "chisq": 1091.56,
+        "df": 115,
+        "CFI": 0.974,
+        "RMSEA": 0.0712,
+        "SRMR": 0.0468,
+        "dCFI": 0.0035,
+        "dRMSEA": -0.0106,
+        "dCFI_vs_conf": -0.0005
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "PHQ1": 0.166,
+        "PHQ2": 0.051,
+        "PHQ3": 0.055,
+        "PHQ4": 0.024,
+        "PHQ5": 0.126,
+        "PHQ6": 0.106,
+        "PHQ7": 0.187,
+        "PHQ8": 0.105,
+        "PHQ9": 0.465
+      },
+      "max_d_MACS": 0.465,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9948,
+        "R2_intercepts": 0.9948,
+        "worst_pair": "CALI_UNIV_vs_MX_MED",
+        "expected_test_score_bias_raw": -0.223
+      }
+    },
+    "gad7_cohort_selfreport": {
+      "label": "GAD-7 Cohortes LatAm (Cali 2022 cara a cara vs. Univ CO vs. Med MX)",
+      "groups": ["CALI_ADULT", "CALI_UNIV", "MX_MED"],
+      "group_ns": {
+        "CALI_ADULT": 1270,
+        "CALI_UNIV": 2992,
+        "MX_MED": 765
+      },
+      "configural": {
+        "chisq": 448.97,
+        "df": 42,
+        "CFI": 0.9907,
+        "RMSEA": 0.0761,
+        "SRMR": 0.0294
+      },
+      "thresholds": {
+        "chisq": 571.86,
+        "df": 56,
+        "CFI": 0.9882,
+        "RMSEA": 0.0742,
+        "SRMR": 0.0294,
+        "dCFI": -0.0025,
+        "dRMSEA": -0.0019
+      },
+      "scalar": {
+        "chisq": 620.57,
+        "df": 68,
+        "CFI": 0.9874,
+        "RMSEA": 0.0697,
+        "SRMR": 0.03,
+        "dCFI": -0.0008,
+        "dRMSEA": -0.0045,
+        "dCFI_vs_conf": -0.0033
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "GAD1": 0.032,
+        "GAD2": 0.251,
+        "GAD3": 0.052,
+        "GAD4": 0.135,
+        "GAD5": 0.398,
+        "GAD6": 0.144,
+        "GAD7": 0.441
+      },
+      "max_d_MACS": 0.441,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9896,
+        "R2_intercepts": 0.9909,
+        "worst_pair": "CALI_ADULT_vs_MX_MED",
+        "expected_test_score_bias_raw": -0.568
+      }
+    },
+    "phq9_jurisdiction_capi_pe_vs_us": {
+      "label": "PHQ-9 Jurisdicción CAPI (Perú ENDES vs EE. UU. NHANES Español)",
+      "groups": ["ENDES_PE_2025", "NHANES_US_ES"],
+      "group_ns": {
+        "ENDES_PE_2025": 28599,
+        "NHANES_US_ES": 1758
+      },
+      "configural": {
+        "chisq": 4242.58,
+        "df": 54,
+        "CFI": 0.9805,
+        "RMSEA": 0.0715,
+        "SRMR": 0.0465
+      },
+      "thresholds": {
+        "chisq": 4491.15,
+        "df": 63,
+        "CFI": 0.9794,
+        "RMSEA": 0.0681,
+        "SRMR": 0.0465,
+        "dCFI": -0.0011,
+        "dRMSEA": -0.0034
+      },
+      "scalar": {
+        "chisq": 4080.68,
+        "df": 71,
+        "CFI": 0.9813,
+        "RMSEA": 0.061,
+        "SRMR": 0.0465,
+        "dCFI": 0.0019,
+        "dRMSEA": -0.0071,
+        "dCFI_vs_conf": 0.0008
+      },
+      "pass_thresholds": true,
+      "pass_scalar": true,
+      "d_MACS": {
+        "PHQ1": 0.06,
+        "PHQ2": 0.14,
+        "PHQ3": 0.128,
+        "PHQ4": 0.341,
+        "PHQ5": 0.085,
+        "PHQ6": 0.18,
+        "PHQ7": 0.03,
+        "PHQ8": 0.037,
+        "PHQ9": 0.29
+      },
+      "max_d_MACS": 0.341,
+      "alignment": {
+        "estimator_note": "MLR continuous alignment approximation (Nye & Drasgow, 2011; Asparouhov & Muthen, 2014)",
+        "R2_loadings": 0.9959,
+        "R2_intercepts": 0.9785,
+        "worst_pair": "ENDES_PE_2025_vs_NHANES_US_ES",
+        "expected_test_score_bias_raw": 0.226
+      }
+    }
+  },
+  "dif_endes_pe2025": {
+    "education_primary_vs_higher": {
+      "PHQ1": {
+        "item": "PHQ1",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.379,
+        "mean_foc": 0.444,
+        "OR_uniform_given_rest": 0.774,
+        "dR2_uniform": 0.0015,
+        "dR2_nonuniform": 0.0014,
+        "dR2_total": 0.003,
+        "p_lrt": 3.21e-22,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ2": {
+        "item": "PHQ2",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.391,
+        "mean_foc": 0.586,
+        "OR_uniform_given_rest": 1.395,
+        "dR2_uniform": 0.0026,
+        "dR2_nonuniform": 0.0003,
+        "dR2_total": 0.0029,
+        "p_lrt": 1.11e-23,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ3": {
+        "item": "PHQ3",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.352,
+        "mean_foc": 0.45,
+        "OR_uniform_given_rest": 0.958,
+        "dR2_uniform": 0,
+        "dR2_nonuniform": 0.0005,
+        "dR2_total": 0.0005,
+        "p_lrt": 0.0003,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ4": {
+        "item": "PHQ4",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.292,
+        "mean_foc": 0.41,
+        "OR_uniform_given_rest": 1.079,
+        "dR2_uniform": 0.0001,
+        "dR2_nonuniform": 0.0003,
+        "dR2_total": 0.0004,
+        "p_lrt": 0.0013,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ5": {
+        "item": "PHQ5",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.27,
+        "mean_foc": 0.338,
+        "OR_uniform_given_rest": 0.91,
+        "dR2_uniform": 0.0002,
+        "dR2_nonuniform": 0.0012,
+        "dR2_total": 0.0014,
+        "p_lrt": 8.3e-09,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ6": {
+        "item": "PHQ6",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.129,
+        "mean_foc": 0.215,
+        "OR_uniform_given_rest": 1.267,
+        "dR2_uniform": 0.0012,
+        "dR2_nonuniform": 0.0015,
+        "dR2_total": 0.0027,
+        "p_lrt": 1.08e-11,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ7": {
+        "item": "PHQ7",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.207,
+        "mean_foc": 0.305,
+        "OR_uniform_given_rest": 1.112,
+        "dR2_uniform": 0.0002,
+        "dR2_nonuniform": 0.0001,
+        "dR2_total": 0.0004,
+        "p_lrt": 0.0071,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ8": {
+        "item": "PHQ8",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.172,
+        "mean_foc": 0.277,
+        "OR_uniform_given_rest": 1.267,
+        "dR2_uniform": 0.0012,
+        "dR2_nonuniform": 0.0005,
+        "dR2_total": 0.0017,
+        "p_lrt": 3.36e-09,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ9": {
+        "item": "PHQ9",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 21024,
+        "n_foc": 6430,
+        "mean_ref": 0.058,
+        "mean_foc": 0.167,
+        "OR_uniform_given_rest": 2.664,
+        "dR2_uniform": 0.0209,
+        "dR2_nonuniform": 1e-05,
+        "dR2_total": 0.021,
+        "p_lrt": 9.1e-60,
+        "jodoin_gierl_class": "Despreciable"
+      }
+    },
+    "area_rural_vs_urban": {
+      "PHQ1": {
+        "item": "PHQ1",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.411,
+        "mean_foc": 0.391,
+        "OR_uniform_given_rest": 0.763,
+        "dR2_uniform": 0.0022,
+        "dR2_nonuniform": 0.0005,
+        "dR2_total": 0.0027,
+        "p_lrt": 4.27e-21,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ2": {
+        "item": "PHQ2",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.432,
+        "mean_foc": 0.493,
+        "OR_uniform_given_rest": 1.138,
+        "dR2_uniform": 0.0005,
+        "dR2_nonuniform": 0.0001,
+        "dR2_total": 0.0006,
+        "p_lrt": 0,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ3": {
+        "item": "PHQ3",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.385,
+        "mean_foc": 0.393,
+        "OR_uniform_given_rest": 0.902,
+        "dR2_uniform": 0.0003,
+        "dR2_nonuniform": 0,
+        "dR2_total": 0.0003,
+        "p_lrt": 0.005,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ4": {
+        "item": "PHQ4",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.317,
+        "mean_foc": 0.357,
+        "OR_uniform_given_rest": 1.059,
+        "dR2_uniform": 0.0001,
+        "dR2_nonuniform": 0,
+        "dR2_total": 0.0001,
+        "p_lrt": 0.153,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ5": {
+        "item": "PHQ5",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.287,
+        "mean_foc": 0.305,
+        "OR_uniform_given_rest": 0.982,
+        "dR2_uniform": 1e-05,
+        "dR2_nonuniform": 0.0002,
+        "dR2_total": 0.0002,
+        "p_lrt": 0.0352,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ6": {
+        "item": "PHQ6",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.148,
+        "mean_foc": 0.175,
+        "OR_uniform_given_rest": 1.074,
+        "dR2_uniform": 0.0001,
+        "dR2_nonuniform": 0.0003,
+        "dR2_total": 0.0004,
+        "p_lrt": 0.0138,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ7": {
+        "item": "PHQ7",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.22,
+        "mean_foc": 0.268,
+        "OR_uniform_given_rest": 1.192,
+        "dR2_uniform": 0.0008,
+        "dR2_nonuniform": 0.0001,
+        "dR2_total": 0.0009,
+        "p_lrt": 5.21e-06,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ8": {
+        "item": "PHQ8",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.189,
+        "mean_foc": 0.242,
+        "OR_uniform_given_rest": 1.255,
+        "dR2_uniform": 0.0013,
+        "dR2_nonuniform": 0,
+        "dR2_total": 0.0013,
+        "p_lrt": 8.61e-08,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ9": {
+        "item": "PHQ9",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 17947,
+        "n_foc": 10652,
+        "mean_ref": 0.076,
+        "mean_foc": 0.133,
+        "OR_uniform_given_rest": 1.853,
+        "dR2_uniform": 0.009,
+        "dR2_nonuniform": 0,
+        "dR2_total": 0.009,
+        "p_lrt": 1.12e-29,
+        "jodoin_gierl_class": "Despreciable"
+      }
+    },
+    "age_60plus_vs_18_59": {
+      "PHQ1": {
+        "item": "PHQ1",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.376,
+        "mean_foc": 0.533,
+        "OR_uniform_given_rest": 0.88,
+        "dR2_uniform": 0.0003,
+        "dR2_nonuniform": 0.0017,
+        "dR2_total": 0.002,
+        "p_lrt": 4.3e-16,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ2": {
+        "item": "PHQ2",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.404,
+        "mean_foc": 0.693,
+        "OR_uniform_given_rest": 1.467,
+        "dR2_uniform": 0.0028,
+        "dR2_nonuniform": 0.0012,
+        "dR2_total": 0.004,
+        "p_lrt": 8.43e-35,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ3": {
+        "item": "PHQ3",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.348,
+        "mean_foc": 0.576,
+        "OR_uniform_given_rest": 1.21,
+        "dR2_uniform": 0.0007,
+        "dR2_nonuniform": 0.0017,
+        "dR2_total": 0.0025,
+        "p_lrt": 2.71e-18,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ4": {
+        "item": "PHQ4",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.3,
+        "mean_foc": 0.483,
+        "OR_uniform_given_rest": 1.081,
+        "dR2_uniform": 0.0001,
+        "dR2_nonuniform": 0.0007,
+        "dR2_total": 0.0008,
+        "p_lrt": 1.27e-06,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ5": {
+        "item": "PHQ5",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.279,
+        "mean_foc": 0.364,
+        "OR_uniform_given_rest": 0.726,
+        "dR2_uniform": 0.0019,
+        "dR2_nonuniform": 0.0024,
+        "dR2_total": 0.0043,
+        "p_lrt": 3.12e-27,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ6": {
+        "item": "PHQ6",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.138,
+        "mean_foc": 0.252,
+        "OR_uniform_given_rest": 1.148,
+        "dR2_uniform": 0.0004,
+        "dR2_nonuniform": 0.002,
+        "dR2_total": 0.0023,
+        "p_lrt": 7.23e-11,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ7": {
+        "item": "PHQ7",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.217,
+        "mean_foc": 0.334,
+        "OR_uniform_given_rest": 0.897,
+        "dR2_uniform": 0.0002,
+        "dR2_nonuniform": 0.0016,
+        "dR2_total": 0.0018,
+        "p_lrt": 5.39e-11,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ8": {
+        "item": "PHQ8",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.177,
+        "mean_foc": 0.357,
+        "OR_uniform_given_rest": 1.404,
+        "dR2_uniform": 0.0021,
+        "dR2_nonuniform": 0.0005,
+        "dR2_total": 0.0026,
+        "p_lrt": 4.87e-15,
+        "jodoin_gierl_class": "Despreciable"
+      },
+      "PHQ9": {
+        "item": "PHQ9",
+        "model": "Proportional-odds ordinal logistic (MASS::polr, 0..3)",
+        "n_ref": 23580,
+        "n_foc": 5019,
+        "mean_ref": 0.068,
+        "mean_foc": 0.234,
+        "OR_uniform_given_rest": 2.796,
+        "dR2_uniform": 0.0213,
+        "dR2_nonuniform": 0.0001,
+        "dR2_total": 0.0213,
+        "p_lrt": 2.29e-69,
+        "jodoin_gierl_class": "Despreciable"
+      }
+    }
+  }
+}

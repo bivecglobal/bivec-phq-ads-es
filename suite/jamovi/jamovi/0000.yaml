@@ -1,0 +1,24 @@
+---
+title: BIVEC PHQ-9 / GAD-7 / PHQ-ADS (Español)
+name: bivecphq
+version: 1.0.0
+jms: '1.0'
+authors:
+  - Jaime Alexander Imbaquingo Castro (BIVEC Open Lab, ORCID 0009-0001-3526-946X)
+maintainer: BIVEC Open Lab <investigacion@somosbivec.com>
+date: '2026-12-15'
+type: R
+description: >-
+  Corrección determinista (ROUND_HALF_UP), baremos hispanos estratificados, algoritmo dual DSM-5,
+  equivalencia PROMIS T (PROsetta Stone), puntuación TRI-EAP, RCI individualizado + MCID (20 %)
+  y control de validez (Bits 1-64) para PHQ-9, PHQ-8, GAD-7 y PHQ-ADS en español.
+analyses:
+  - title: PHQ-9 / GAD-7 / PHQ-ADS (BIVEC Open Lab)
+    name: bivecphq
+    ns: bivecphq
+    menuGroup: BIVEC
+    menuTitle: PHQ-9, GAD-7 y PHQ-ADS (Español)
+    menuSubgroup: Psicometría Clínica Abierta
+usesNative: false
+minApp: 2.3.0
+...

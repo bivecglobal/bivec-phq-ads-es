@@ -1,0 +1,54 @@
+name: BIVEC PHQ-9/GAD-7/PHQ-ADS Psychometric & Parity CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-psychometric-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.1'
+
+      - name: Install Python test dependencies
+        run: pip install openpyxl pdfplumber pypdfium2 numpy
+
+      - name: Install R jsonlite
+        run: Rscript -e 'install.packages("jsonlite", repos="https://cloud.r-project.org")'
+
+      - name: 1. PROsetta Stone Reference Integrity (Choi 2014 & Schalet 2014)
+        run: python tests/test_prosetta_reference.py
+
+      - name: 2. HL7 FHIR R4 & LOINC Verification
+        run: python tests/test_fhir_schema.py
+
+      - name: 3. Anti-Inflation, Benchmark Gate & WLSMV Invariants
+        run: python tests/test_anti_inflation.py
+
+      - name: 4. Zero-Tolerance Multiplatform Parity (Python, R, JS, Excel, SPSS — 28 Golden Vectors + 1000 Fuzz)
+        run: python tests/test_parity_all_platforms.py
+
+      - name: 5. Clinical & Psychometric LLM Evaluation Benchmark (50 Vignettes)
+        run: python tests/test_clinical_eval_jsonl.py
+
+      - name: 6. PDF Visual QA & Anti-AI Editorial Lint
+        run: |
+          python tests/test_pdf_visual_qa.py
+          python src/lint_anti_ai.py build/typst_v3/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.typ

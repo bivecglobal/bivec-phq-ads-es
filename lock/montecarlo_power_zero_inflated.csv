@@ -1,0 +1,10 @@
+n_per_group_gpower_normal,actual_power_at_gpower_n_pct,n_per_group_mc_10k_80pct,achieved_power_10k_pct,wilcoxon_power_at_mc_n_pct,empirical_cohen_d,inflation_ratio_vs_gpower,pct_zeros,mean_baseline,sd_baseline,mean_treated,sd_treated,scenario_id,stratum,effect
+1026,86.2,861,80.2,36.6,0.134,0.84,51,2.57,4.16,2.06,3.39,PHQ9_ENDES_PE_red20,PHQ-9 Adultos CAPI (Perú ENDES 2025),Reducción 20 % (MCID Kounali)
+456,89.7,345,80.6,36.9,0.21,0.76,51,2.57,4.16,1.81,3,PHQ9_ENDES_PE_red30,PHQ-9 Adultos CAPI (Perú ENDES 2025),Reducción 30 %
+440,87.8,361,81.2,58.2,0.212,0.82,20.4,5.86,6.2,4.66,5.03,PHQ9_CALI_AD_red20,PHQ-9 Adultos Cali 2022 (cara a cara),Reducción 20 % (MCID Kounali)
+196,91.8,147,80.4,56.4,0.327,0.75,20.4,5.86,6.2,4.09,4.46,PHQ9_CALI_AD_red30,PHQ-9 Adultos Cali 2022 (cara a cara),Reducción 30 %
+191,86.7,166,81.6,73.6,0.315,0.87,3.8,8.98,6.25,7.18,5.17,PHQ9_CALI_UN_red20,PHQ-9 Universitarios (Autoinf. digital),Reducción 20 % (MCID Kounali)
+175,80.2,176,80.1,86,0.3,1.01,3.8,8.98,6.25,7.13,6.11,PHQ9_CALI_UN_d030,PHQ-9 Universitarios (Autoinf. digital),"Efecto d = 0,30"
+1170,90,919,81.8,40.5,0.132,0.79,64.6,1.45,3.12,1.08,2.38,GAD7_NHIS_ES_red25,GAD-7 Adultos CAPI (EE. UU. Español),Reducción 25 %
+418,88.3,335,80,51.9,0.216,0.8,23.4,5.45,5.62,4.34,4.58,GAD7_CALI_AD_red20,GAD-7 Adultos Cali 2022 (cara a cara),Reducción 20 %
+175,81,176,80.9,93,0.302,1.01,23.4,5.45,5.62,3.84,5.05,GAD7_CALI_AD_d030,GAD-7 Adultos Cali 2022 (cara a cara),"Efecto d = 0,30"

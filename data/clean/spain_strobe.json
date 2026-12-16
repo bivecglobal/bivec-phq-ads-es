@@ -1,0 +1,26 @@
+[
+  {
+    "cohort_id": "EESE_ES_2020",
+    "wave_year": 2020,
+    "n_raw": 22072,
+    "n_valid_phq8_band": 21908,
+    "n_valid_who5": 0,
+    "n_valid_both": 0
+  },
+  {
+    "cohort_id": "ESDE_ES_2023",
+    "wave_year": 2023,
+    "n_raw": 21032,
+    "n_valid_phq8_band": 20333,
+    "n_valid_who5": 21032,
+    "n_valid_both": 20333
+  },
+  {
+    "cohort_id": "ESDE_ES_2025",
+    "wave_year": 2025,
+    "n_raw": 21641,
+    "n_valid_phq8_band": 20387,
+    "n_valid_who5": 21641,
+    "n_valid_both": 20387
+  }
+]

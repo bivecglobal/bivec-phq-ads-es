@@ -1,0 +1,32 @@
+# BIVEC Open Lab · PHQ-9, PHQ-8, GAD-7 y PHQ-ADS en Español (BIVEC-MT-02 v1.0)
+
+> Repositorio científico reproducible del Manual Técnico #2 de BIVEC Open Lab (https://somosbivec.com/phq-gad/). Contiene el Manual Técnico PDF (37 págs.), 4 anexos imprimibles A–D, baremos hispanos estratificados en 4 países (N = 275.908; 264.011 español estricto), suite determinista multiplataforma (Excel sin macros, SPSS, R, Python, Jamovi, JavaScript) verificada con 28/28 Vectores de Oro + 1.000 fuzz (tolerancia 0,0000), esquemas HL7 FHIR R4 / 30 códigos LOINC y benchmark clínico de 50 viñetas.
+
+## Enlaces canónicos en somosbivec.com
+- Aplicador web gratuito (individual, grupal, PHQ-8 y seguimiento RCI): https://somosbivec.com/test-phq-gad-es/
+- Documentación, vista previa PDF/Excel y descargas: https://somosbivec.com/test-phq-gad-es/recursos.html
+- Guía clínica maestra PHQ-9 + GAD-7: https://somosbivec.com/phq-gad/
+- Guía PHQ-9 (Depresión): https://somosbivec.com/phq-9/
+- Guía GAD-7 (Ansiedad): https://somosbivec.com/gad-7/
+- Consorcio normativo y registro de tesis: https://somosbivec.com/colaborar/
+
+## Archivos principales en este repositorio
+- Manual Técnico Completo PDF (37 págs.): output/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.pdf
+- Excel Automatizado A4 + Grupal (200 casos, sin macros): output/BIVEC_PHQ9_GAD7_Automatizado_v1.0.xlsx
+- Libro Maestro de Baremos y RCI (4 hojas): output/BIVEC_PHQ9_GAD7_Baremos_y_RCI_v1.0.xlsx
+- Apéndice A (Cuadernillo Imprimible 1 pág. A4): output/Anexo1_Cuadernillo_Imprimible_1Pagina_PHQ9_GAD7_ES.pdf
+- Apéndice B (Tarjeta Showcard 18 pt): output/Anexo1B_Tarjeta_Showcard_18pt_ContrasteAlto.pdf
+- Apéndice C (Perfil Clínico y RCI/MCID): output/Anexo2_Hoja_Perfil_Clinico_y_Seguimiento_RCI_MCID.pdf
+- Apéndice D (Dossier CEISH, guiones y líneas de crisis en 10 países): output/Anexo3_Dossier_CEISH_Guiones_y_Lineas_Crisis.pdf
+- Sintaxis SPSS: suite/spss/sintaxis_PHQ9_GAD7_PHQADS.sps
+- Paquete Python: suite/python/bivec_phq/
+- Paquete R: suite/r/
+- Módulo Jamovi: suite/jamovi/
+- Motor JavaScript: suite/js/phq_gad_engine.js
+- Esquemas HL7 FHIR R4 y LOINC: fhir/
+- Resultados bloqueados con SHA-256 y normas CSV/Parquet: lock/
+
+## Autoría y licencias
+- Autor: Jaime Alexander Imbaquingo Castro (ORCID: https://orcid.org/0009-0001-3526-946X)
+- Licencias: Reactivos literales Pfizer Inc. (21 jul 2010, uso libre sin regalías ni permiso previo) · Manual/baremos CC BY 4.0 · Código/Excel/FHIR MIT.
+- Restricción etaria: Baremos calibrados para adultos >= 18 años. No sustituye diagnóstico clínico.

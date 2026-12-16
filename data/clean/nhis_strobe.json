@@ -1,0 +1,29 @@
+[
+  {
+    "cohort_id": "NHIS_US_2019",
+    "wave_year": 2019,
+    "n_us_raw": 31997,
+    "us_all_weighted_phq8_ge10": 6.89,
+    "us_all_weighted_gad7_ge10": 6.1,
+    "n_hisp_paired15": 3992,
+    "n_spanish_strict_paired15": 791
+  },
+  {
+    "cohort_id": "NHIS_US_2022",
+    "wave_year": 2022,
+    "n_us_raw": 27651,
+    "us_all_weighted_phq8_ge10": 7.37,
+    "us_all_weighted_gad7_ge10": 6.68,
+    "n_hisp_paired15": 3816,
+    "n_spanish_strict_paired15": 794
+  },
+  {
+    "cohort_id": "NHIS_US_2025",
+    "wave_year": 2025,
+    "n_us_raw": 24215,
+    "us_all_weighted_phq8_ge10": 7.07,
+    "us_all_weighted_gad7_ge10": 6.49,
+    "n_hisp_paired15": 3292,
+    "n_spanish_strict_paired15": 738
+  }
+]

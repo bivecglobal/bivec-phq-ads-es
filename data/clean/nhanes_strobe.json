@@ -1,0 +1,26 @@
+{
+  "H": {
+    "cycle": "2013-2014",
+    "us_all_18plus_weighted_phq9_ge10": 8.62,
+    "n_hisp_complete": 1234,
+    "n_spanish_strict_complete": 513
+  },
+  "I": {
+    "cycle": "2015-2016",
+    "us_all_18plus_weighted_phq9_ge10": 7.42,
+    "n_hisp_complete": 1590,
+    "n_spanish_strict_complete": 734
+  },
+  "J": {
+    "cycle": "2017-2018",
+    "us_all_18plus_weighted_phq9_ge10": 8.53,
+    "n_hisp_complete": 1155,
+    "n_spanish_strict_complete": 511
+  },
+  "L": {
+    "cycle": "2021-2023",
+    "us_all_18plus_weighted_phq9_ge10": 12.64,
+    "n_hisp_complete": 899,
+    "n_spanish_strict_complete": 0
+  }
+}

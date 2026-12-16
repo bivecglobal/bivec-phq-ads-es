@@ -1,0 +1,58 @@
+---
+name: bivecphq
+title: PHQ-9, GAD-7 y PHQ-ADS (BIVEC Open Lab)
+menuGroup: BIVEC
+version: '1.0.0'
+jas: '1.2'
+
+options:
+    - name: data
+      type: Data
+
+    - name: phq_items
+      title: Ítems PHQ-9 (orden 1..9 o PHQ-8 orden 1..8)
+      type: Variables
+      suggested:
+        - ordinal
+        - continuous
+      permitted:
+        - numeric
+
+    - name: gad_items
+      title: Ítems GAD-7 (orden 1..7, opcional)
+      type: Variables
+      suggested:
+        - ordinal
+        - continuous
+      permitted:
+        - numeric
+
+    - name: stratum
+      title: Estrato normativo hispano de referencia
+      type: List
+      options:
+        - name: ENDES_PE_2025_general
+          title: Población General CAPI — Perú Nacional (ENDES 2025, n = 28.438)
+        - name: CALI_ADULT_selfreport
+          title: Población General Autoinforme — Colombia Adultos (n = 1.270)
+        - name: CALI_UNIV_selfreport
+          title: Universitarios Autoinforme — Colombia (n = 2.992)
+        - name: NHIS_US_ES_weighted
+          title: EE. UU. Entrevista en Español — NHIS 2019–2025 (n = 2.323)
+      default: ENDES_PE_2025_general
+
+    - name: show_dual_algo
+      title: Mostrar Algoritmo Dual BIVEC (Suma >= 10 + criterio nuclear DSM-5 PHQ1/PHQ2 >= 2)
+      type: Bool
+      default: true
+
+    - name: show_tri_eap
+      title: Calcular Puntuación TRI-EAP y Equivalencia PROMIS T (PROsetta Stone)
+      type: Bool
+      default: true
+
+    - name: save_scores
+      title: Añadir columnas de resultados y máscara de validez (Bits 1-64) a la hoja de datos
+      type: Bool
+      default: false
+...

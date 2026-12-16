@@ -1,0 +1,1125 @@
+{
+  "spec_version": "1.0",
+  "manual_id": "bivec-manual-02-phq9-gad7-es",
+  "citation": "Imbaquingo Castro, J. A. (2026). Manual Técnico PHQ-9, GAD-7 y PHQ-ADS en Español (v1.0). BIVEC Open Lab.",
+  "pool_totals": {
+    "total_native_spanish_strict": 8370,
+    "total_hispanic_extended": 17713,
+    "paired_phq9_gad7_es": 5027,
+    "paired_phq8_gad7_es": 6612,
+    "adults_general_phq9_es": 3028,
+    "adults_general_gad7_phq8_es": 2855,
+    "university_paired16_es": 3757,
+    "all_phq9_es": 6785,
+    "all_phq9_hisp": 9905
+  },
+  "reliability": {
+    "phq9_es": {
+      "n": 6785,
+      "alpha": 0.886,
+      "alpha_ci95": [
+        0.883,
+        0.891
+      ],
+      "omega": 0.89,
+      "omega_ci95": [
+        0.886,
+        0.894
+      ],
+      "alpha_ordinal": 0.928,
+      "omega_ordinal": 0.929,
+      "poly_loadings": [
+        0.747,
+        0.836,
+        0.689,
+        0.78,
+        0.735,
+        0.837,
+        0.799,
+        0.727,
+        0.761
+      ]
+    },
+    "phq8_es": {
+      "n": 6612,
+      "alpha": 0.893,
+      "alpha_ci95": [
+        0.888,
+        0.897
+      ],
+      "omega": 0.894,
+      "omega_ci95": [
+        0.89,
+        0.898
+      ],
+      "alpha_ordinal": 0.931,
+      "omega_ordinal": 0.931,
+      "poly_loadings": [
+        0.786,
+        0.841,
+        0.732,
+        0.809,
+        0.777,
+        0.827,
+        0.817,
+        0.741
+      ]
+    },
+    "gad7_es": {
+      "n": 6612,
+      "alpha": 0.905,
+      "alpha_ci95": [
+        0.902,
+        0.91
+      ],
+      "omega": 0.907,
+      "omega_ci95": [
+        0.903,
+        0.91
+      ],
+      "alpha_ordinal": 0.937,
+      "omega_ordinal": 0.938,
+      "poly_loadings": [
+        0.865,
+        0.835,
+        0.893,
+        0.879,
+        0.804,
+        0.748,
+        0.757
+      ]
+    },
+    "phq_ads16_es": {
+      "n": 5027,
+      "alpha": 0.925,
+      "alpha_ci95": [
+        0.922,
+        0.928
+      ],
+      "omega": 0.926,
+      "omega_ci95": [
+        0.923,
+        0.929
+      ],
+      "alpha_ordinal": 0.947,
+      "omega_ordinal": 0.947,
+      "poly_loadings": [
+        0.689,
+        0.823,
+        0.622,
+        0.715,
+        0.666,
+        0.789,
+        0.741,
+        0.702,
+        0.704,
+        0.754,
+        0.729,
+        0.792,
+        0.804,
+        0.715,
+        0.669,
+        0.692
+      ]
+    },
+    "phq_ads15_es": {
+      "n": 6612,
+      "alpha": 0.94,
+      "alpha_ci95": [
+        0.937,
+        0.942
+      ],
+      "omega": 0.94,
+      "omega_ci95": [
+        0.938,
+        0.943
+      ],
+      "alpha_ordinal": 0.961,
+      "omega_ordinal": 0.961,
+      "poly_loadings": [
+        0.754,
+        0.84,
+        0.706,
+        0.783,
+        0.741,
+        0.821,
+        0.795,
+        0.749,
+        0.835,
+        0.8,
+        0.85,
+        0.858,
+        0.794,
+        0.749,
+        0.754
+      ]
+    },
+    "by_cohort": {
+      "co_cali_general": {
+        "n": 1270,
+        "phq9_alpha": 0.882,
+        "phq9_omega": 0.885,
+        "phq8_alpha": 0.878,
+        "gad7_alpha": 0.89,
+        "gad7_omega": 0.891,
+        "phq_ads16_alpha": 0.931,
+        "r_phq9_gad7": 0.781
+      },
+      "co_cali_students": {
+        "n": 2992,
+        "phq9_alpha": 0.877,
+        "phq9_omega": 0.879,
+        "phq8_alpha": 0.868,
+        "gad7_alpha": 0.867,
+        "gad7_omega": 0.868,
+        "phq_ads16_alpha": 0.921,
+        "r_phq9_gad7": 0.74
+      },
+      "mx_med_students": {
+        "n": 765,
+        "phq9_alpha": 0.81,
+        "phq9_omega": 0.818,
+        "phq8_alpha": 0.81,
+        "gad7_alpha": 0.886,
+        "gad7_omega": 0.891,
+        "phq_ads16_alpha": 0.902,
+        "r_phq9_gad7": 0.683
+      },
+      "nhis_spanish_2019_2022": {
+        "n": 1585,
+        "phq8_alpha": 0.871,
+        "gad7_alpha": 0.902,
+        "gad7_omega": 0.905,
+        "phq_ads15_alpha": 0.934,
+        "r_phq8_gad7": 0.816
+      },
+      "nhanes_spanish_2013_2018": {
+        "n": 1758,
+        "phq9_alpha": 0.854,
+        "phq9_omega": 0.864,
+        "phq8_alpha": 0.857
+      }
+    }
+  },
+  "rci_and_precision": {
+    "phq9_adults_gen": {
+      "sd_ref": 5.45,
+      "omega_internal": 0.89,
+      "r_tt_literature": 0.84,
+      "r_tt_source": "Kroenke et al. (2001), r_tt 48h = 0.84",
+      "sem_omega": 1.81,
+      "ci95_true_omega": 3.54,
+      "rci90_omega": 4.2,
+      "rci95_omega_mdc95": 5.01,
+      "rci95_omega_int": 6,
+      "sem_rtt": 2.18,
+      "rci90_rtt": 5.07,
+      "rci95_rtt_mdc95": 6.04,
+      "rci95_rtt_int": 7
+    },
+    "phq9_university": {
+      "sd_ref": 5.97,
+      "omega_internal": 0.89,
+      "r_tt_literature": 0.84,
+      "r_tt_source": "Kroenke et al. (2001), r_tt 48h = 0.84",
+      "sem_omega": 1.98,
+      "ci95_true_omega": 3.88,
+      "rci90_omega": 4.61,
+      "rci95_omega_mdc95": 5.49,
+      "rci95_omega_int": 6,
+      "sem_rtt": 2.39,
+      "rci90_rtt": 5.56,
+      "rci95_rtt_mdc95": 6.62,
+      "rci95_rtt_int": 7
+    },
+    "gad7_adults_gen": {
+      "sd_ref": 4.89,
+      "omega_internal": 0.907,
+      "r_tt_literature": 0.83,
+      "r_tt_source": "Spitzer et al. (2006), ICC 7d = 0.83",
+      "sem_omega": 1.49,
+      "ci95_true_omega": 2.92,
+      "rci90_omega": 3.47,
+      "rci95_omega_mdc95": 4.14,
+      "rci95_omega_int": 5,
+      "sem_rtt": 2.02,
+      "rci90_rtt": 4.69,
+      "rci95_rtt_mdc95": 5.59,
+      "rci95_rtt_int": 6
+    },
+    "gad7_university": {
+      "sd_ref": 4.89,
+      "omega_internal": 0.907,
+      "r_tt_literature": 0.83,
+      "r_tt_source": "Spitzer et al. (2006), ICC 7d = 0.83",
+      "sem_omega": 1.49,
+      "ci95_true_omega": 2.92,
+      "rci90_omega": 3.47,
+      "rci95_omega_mdc95": 4.13,
+      "rci95_omega_int": 5,
+      "sem_rtt": 2.02,
+      "rci90_rtt": 4.69,
+      "rci95_rtt_mdc95": 5.59,
+      "rci95_rtt_int": 6
+    },
+    "phq_ads16_paired": {
+      "sd_ref": 10.6,
+      "omega_internal": 0.926,
+      "r_tt_literature": 0.85,
+      "r_tt_source": "Kroenke et al. (2016/2019), estabilidad compuesta = 0.85",
+      "sem_omega": 2.88,
+      "ci95_true_omega": 5.65,
+      "rci90_omega": 6.71,
+      "rci95_omega_mdc95": 7.99,
+      "rci95_omega_int": 8,
+      "sem_rtt": 4.1,
+      "rci90_rtt": 9.55,
+      "rci95_rtt_mdc95": 11.38,
+      "rci95_rtt_int": 12
+    }
+  },
+  "phq9_crosswalk": [
+    {
+      "raw": 0,
+      "pct_adults_gen_es": 14.7,
+      "t_adults_gen_es": 41.9,
+      "pct_university_es": 1.7,
+      "t_university_es": 35.6,
+      "promis_t": 37.4,
+      "promis_se": 6.4,
+      "delta_t_hisp_vs_promis": 4.5,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 1,
+      "pct_adults_gen_es": 35.0,
+      "t_adults_gen_es": 43.7,
+      "pct_university_es": 5.5,
+      "t_university_es": 37.3,
+      "promis_t": 42.7,
+      "promis_se": 5.3,
+      "delta_t_hisp_vs_promis": 1.0,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 2,
+      "pct_adults_gen_es": 45.4,
+      "t_adults_gen_es": 45.6,
+      "pct_university_es": 10.9,
+      "t_university_es": 38.9,
+      "promis_t": 45.9,
+      "promis_se": 4.8,
+      "delta_t_hisp_vs_promis": -0.3,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 3,
+      "pct_adults_gen_es": 54.6,
+      "t_adults_gen_es": 47.4,
+      "pct_university_es": 17.8,
+      "t_university_es": 40.6,
+      "promis_t": 48.3,
+      "promis_se": 4.7,
+      "delta_t_hisp_vs_promis": -0.9,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 4,
+      "pct_adults_gen_es": 62.2,
+      "t_adults_gen_es": 49.2,
+      "pct_university_es": 25.3,
+      "t_university_es": 42.3,
+      "promis_t": 50.5,
+      "promis_se": 4.3,
+      "delta_t_hisp_vs_promis": -1.3,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 5,
+      "pct_adults_gen_es": 68.0,
+      "t_adults_gen_es": 51.1,
+      "pct_university_es": 32.9,
+      "t_university_es": 44.0,
+      "promis_t": 52.5,
+      "promis_se": 4.0,
+      "delta_t_hisp_vs_promis": -1.4,
+      "bdi2_anchor": 10
+    },
+    {
+      "raw": 6,
+      "pct_adults_gen_es": 72.9,
+      "t_adults_gen_es": 52.9,
+      "pct_university_es": 40.2,
+      "t_university_es": 45.6,
+      "promis_t": 54.2,
+      "promis_se": 3.8,
+      "delta_t_hisp_vs_promis": -1.3,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 7,
+      "pct_adults_gen_es": 77.3,
+      "t_adults_gen_es": 54.7,
+      "pct_university_es": 47.0,
+      "t_university_es": 47.3,
+      "promis_t": 55.8,
+      "promis_se": 3.7,
+      "delta_t_hisp_vs_promis": -1.1,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 8,
+      "pct_adults_gen_es": 80.9,
+      "t_adults_gen_es": 56.6,
+      "pct_university_es": 53.5,
+      "t_university_es": 49.0,
+      "promis_t": 57.2,
+      "promis_se": 3.6,
+      "delta_t_hisp_vs_promis": -0.6,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 9,
+      "pct_adults_gen_es": 83.7,
+      "t_adults_gen_es": 58.4,
+      "pct_university_es": 59.9,
+      "t_university_es": 50.7,
+      "promis_t": 58.6,
+      "promis_se": 3.5,
+      "delta_t_hisp_vs_promis": -0.2,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 10,
+      "pct_adults_gen_es": 85.8,
+      "t_adults_gen_es": 60.2,
+      "pct_university_es": 65.4,
+      "t_university_es": 52.3,
+      "promis_t": 59.9,
+      "promis_se": 3.4,
+      "delta_t_hisp_vs_promis": 0.3,
+      "bdi2_anchor": 21
+    },
+    {
+      "raw": 11,
+      "pct_adults_gen_es": 87.5,
+      "t_adults_gen_es": 62.1,
+      "pct_university_es": 69.8,
+      "t_university_es": 54.0,
+      "promis_t": 61.1,
+      "promis_se": 3.3,
+      "delta_t_hisp_vs_promis": 1.0,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 12,
+      "pct_adults_gen_es": 89.2,
+      "t_adults_gen_es": 63.9,
+      "pct_university_es": 74.0,
+      "t_university_es": 55.7,
+      "promis_t": 62.3,
+      "promis_se": 3.3,
+      "delta_t_hisp_vs_promis": 1.6,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 13,
+      "pct_adults_gen_es": 90.9,
+      "t_adults_gen_es": 65.8,
+      "pct_university_es": 78.0,
+      "t_university_es": 57.4,
+      "promis_t": 63.4,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 2.4,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 14,
+      "pct_adults_gen_es": 92.3,
+      "t_adults_gen_es": 67.6,
+      "pct_university_es": 81.5,
+      "t_university_es": 59.0,
+      "promis_t": 64.6,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 3.0,
+      "bdi2_anchor": 30
+    },
+    {
+      "raw": 15,
+      "pct_adults_gen_es": 93.4,
+      "t_adults_gen_es": 69.4,
+      "pct_university_es": 84.4,
+      "t_university_es": 60.7,
+      "promis_t": 65.8,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 3.6,
+      "bdi2_anchor": 32
+    },
+    {
+      "raw": 16,
+      "pct_adults_gen_es": 94.4,
+      "t_adults_gen_es": 71.3,
+      "pct_university_es": 87.2,
+      "t_university_es": 62.4,
+      "promis_t": 66.9,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 4.4,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 17,
+      "pct_adults_gen_es": 95.3,
+      "t_adults_gen_es": 73.1,
+      "pct_university_es": 89.5,
+      "t_university_es": 64.1,
+      "promis_t": 68.0,
+      "promis_se": 3.1,
+      "delta_t_hisp_vs_promis": 5.1,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 18,
+      "pct_adults_gen_es": 96.1,
+      "t_adults_gen_es": 74.9,
+      "pct_university_es": 91.3,
+      "t_university_es": 65.7,
+      "promis_t": 69.2,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 5.7,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 19,
+      "pct_adults_gen_es": 97.0,
+      "t_adults_gen_es": 76.8,
+      "pct_university_es": 92.9,
+      "t_university_es": 67.4,
+      "promis_t": 70.3,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 6.5,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 20,
+      "pct_adults_gen_es": 97.6,
+      "t_adults_gen_es": 78.6,
+      "pct_university_es": 94.3,
+      "t_university_es": 69.1,
+      "promis_t": 71.5,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 7.1,
+      "bdi2_anchor": 43
+    },
+    {
+      "raw": 21,
+      "pct_adults_gen_es": 98.1,
+      "t_adults_gen_es": 80.4,
+      "pct_university_es": 95.5,
+      "t_university_es": 70.8,
+      "promis_t": 72.7,
+      "promis_se": 3.3,
+      "delta_t_hisp_vs_promis": 7.7,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 22,
+      "pct_adults_gen_es": 98.6,
+      "t_adults_gen_es": 82.3,
+      "pct_university_es": 96.5,
+      "t_university_es": 72.4,
+      "promis_t": 74.0,
+      "promis_se": 3.4,
+      "delta_t_hisp_vs_promis": 8.3,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 23,
+      "pct_adults_gen_es": 99.0,
+      "t_adults_gen_es": 84.1,
+      "pct_university_es": 97.5,
+      "t_university_es": 74.1,
+      "promis_t": 75.3,
+      "promis_se": 3.5,
+      "delta_t_hisp_vs_promis": 8.8,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 24,
+      "pct_adults_gen_es": 99.2,
+      "t_adults_gen_es": 85.9,
+      "pct_university_es": 98.4,
+      "t_university_es": 75.8,
+      "promis_t": 76.7,
+      "promis_se": 3.6,
+      "delta_t_hisp_vs_promis": 9.2,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 25,
+      "pct_adults_gen_es": 99.4,
+      "t_adults_gen_es": 87.8,
+      "pct_university_es": 99.1,
+      "t_university_es": 77.5,
+      "promis_t": 78.3,
+      "promis_se": 3.7,
+      "delta_t_hisp_vs_promis": 9.5,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 26,
+      "pct_adults_gen_es": 99.7,
+      "t_adults_gen_es": 89.6,
+      "pct_university_es": 99.4,
+      "t_university_es": 79.1,
+      "promis_t": 80.0,
+      "promis_se": 3.8,
+      "delta_t_hisp_vs_promis": 9.6,
+      "bdi2_anchor": null
+    },
+    {
+      "raw": 27,
+      "pct_adults_gen_es": 99.9,
+      "t_adults_gen_es": 91.5,
+      "pct_university_es": 99.8,
+      "t_university_es": 80.8,
+      "promis_t": 82.3,
+      "promis_se": 3.8,
+      "delta_t_hisp_vs_promis": 9.2,
+      "bdi2_anchor": null
+    }
+  ],
+  "gad7_crosswalk": [
+    {
+      "raw": 0,
+      "pct_adults_gen_es": 23.3,
+      "t_adults_gen_es": 43.3,
+      "pct_university_es": 1.9,
+      "t_university_es": 34.4,
+      "promis_t": 38.5,
+      "promis_se": 6.1,
+      "delta_t_hisp_vs_promis": 4.8
+    },
+    {
+      "raw": 1,
+      "pct_adults_gen_es": 51.2,
+      "t_adults_gen_es": 45.4,
+      "pct_university_es": 6.1,
+      "t_university_es": 36.4,
+      "promis_t": 44.5,
+      "promis_se": 4.6,
+      "delta_t_hisp_vs_promis": 0.9
+    },
+    {
+      "raw": 2,
+      "pct_adults_gen_es": 59.5,
+      "t_adults_gen_es": 47.4,
+      "pct_university_es": 11.3,
+      "t_university_es": 38.5,
+      "promis_t": 47.9,
+      "promis_se": 4.0,
+      "delta_t_hisp_vs_promis": -0.5
+    },
+    {
+      "raw": 3,
+      "pct_adults_gen_es": 66.4,
+      "t_adults_gen_es": 49.5,
+      "pct_university_es": 17.7,
+      "t_university_es": 40.5,
+      "promis_t": 50.4,
+      "promis_se": 3.7,
+      "delta_t_hisp_vs_promis": -0.9
+    },
+    {
+      "raw": 4,
+      "pct_adults_gen_es": 72.3,
+      "t_adults_gen_es": 51.5,
+      "pct_university_es": 25.2,
+      "t_university_es": 42.6,
+      "promis_t": 52.6,
+      "promis_se": 3.5,
+      "delta_t_hisp_vs_promis": -1.1
+    },
+    {
+      "raw": 5,
+      "pct_adults_gen_es": 76.5,
+      "t_adults_gen_es": 53.6,
+      "pct_university_es": 33.7,
+      "t_university_es": 44.6,
+      "promis_t": 54.6,
+      "promis_se": 3.4,
+      "delta_t_hisp_vs_promis": -1.0
+    },
+    {
+      "raw": 6,
+      "pct_adults_gen_es": 79.9,
+      "t_adults_gen_es": 55.6,
+      "pct_university_es": 42.3,
+      "t_university_es": 46.7,
+      "promis_t": 56.3,
+      "promis_se": 3.3,
+      "delta_t_hisp_vs_promis": -0.7
+    },
+    {
+      "raw": 7,
+      "pct_adults_gen_es": 82.9,
+      "t_adults_gen_es": 57.7,
+      "pct_university_es": 51.6,
+      "t_university_es": 48.7,
+      "promis_t": 57.9,
+      "promis_se": 3.3,
+      "delta_t_hisp_vs_promis": -0.2
+    },
+    {
+      "raw": 8,
+      "pct_adults_gen_es": 85.2,
+      "t_adults_gen_es": 59.7,
+      "pct_university_es": 59.9,
+      "t_university_es": 50.7,
+      "promis_t": 59.4,
+      "promis_se": 3.3,
+      "delta_t_hisp_vs_promis": 0.3
+    },
+    {
+      "raw": 9,
+      "pct_adults_gen_es": 87.1,
+      "t_adults_gen_es": 61.7,
+      "pct_university_es": 66.4,
+      "t_university_es": 52.8,
+      "promis_t": 60.9,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 0.8
+    },
+    {
+      "raw": 10,
+      "pct_adults_gen_es": 88.9,
+      "t_adults_gen_es": 63.8,
+      "pct_university_es": 71.6,
+      "t_university_es": 54.8,
+      "promis_t": 62.3,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 1.5
+    },
+    {
+      "raw": 11,
+      "pct_adults_gen_es": 90.4,
+      "t_adults_gen_es": 65.8,
+      "pct_university_es": 76.3,
+      "t_university_es": 56.9,
+      "promis_t": 63.7,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 2.1
+    },
+    {
+      "raw": 12,
+      "pct_adults_gen_es": 91.7,
+      "t_adults_gen_es": 67.9,
+      "pct_university_es": 80.5,
+      "t_university_es": 58.9,
+      "promis_t": 65.0,
+      "promis_se": 3.1,
+      "delta_t_hisp_vs_promis": 2.9
+    },
+    {
+      "raw": 13,
+      "pct_adults_gen_es": 93.0,
+      "t_adults_gen_es": 69.9,
+      "pct_university_es": 84.2,
+      "t_university_es": 61.0,
+      "promis_t": 66.4,
+      "promis_se": 3.1,
+      "delta_t_hisp_vs_promis": 3.5
+    },
+    {
+      "raw": 14,
+      "pct_adults_gen_es": 94.0,
+      "t_adults_gen_es": 72.0,
+      "pct_university_es": 87.5,
+      "t_university_es": 63.0,
+      "promis_t": 67.7,
+      "promis_se": 3.1,
+      "delta_t_hisp_vs_promis": 4.3
+    },
+    {
+      "raw": 15,
+      "pct_adults_gen_es": 95.0,
+      "t_adults_gen_es": 74.0,
+      "pct_university_es": 90.3,
+      "t_university_es": 65.1,
+      "promis_t": 69.0,
+      "promis_se": 3.1,
+      "delta_t_hisp_vs_promis": 5.0
+    },
+    {
+      "raw": 16,
+      "pct_adults_gen_es": 96.0,
+      "t_adults_gen_es": 76.0,
+      "pct_university_es": 92.8,
+      "t_university_es": 67.1,
+      "promis_t": 70.4,
+      "promis_se": 3.2,
+      "delta_t_hisp_vs_promis": 5.6
+    },
+    {
+      "raw": 17,
+      "pct_adults_gen_es": 96.9,
+      "t_adults_gen_es": 78.1,
+      "pct_university_es": 94.7,
+      "t_university_es": 69.2,
+      "promis_t": 71.9,
+      "promis_se": 3.3,
+      "delta_t_hisp_vs_promis": 6.2
+    },
+    {
+      "raw": 18,
+      "pct_adults_gen_es": 97.6,
+      "t_adults_gen_es": 80.1,
+      "pct_university_es": 96.4,
+      "t_university_es": 71.2,
+      "promis_t": 73.5,
+      "promis_se": 3.4,
+      "delta_t_hisp_vs_promis": 6.6
+    },
+    {
+      "raw": 19,
+      "pct_adults_gen_es": 98.3,
+      "t_adults_gen_es": 82.2,
+      "pct_university_es": 97.8,
+      "t_university_es": 73.2,
+      "promis_t": 75.3,
+      "promis_se": 3.6,
+      "delta_t_hisp_vs_promis": 6.9
+    },
+    {
+      "raw": 20,
+      "pct_adults_gen_es": 98.8,
+      "t_adults_gen_es": 84.2,
+      "pct_university_es": 98.6,
+      "t_university_es": 75.3,
+      "promis_t": 77.2,
+      "promis_se": 3.7,
+      "delta_t_hisp_vs_promis": 7.0
+    },
+    {
+      "raw": 21,
+      "pct_adults_gen_es": 99.5,
+      "t_adults_gen_es": 86.3,
+      "pct_university_es": 99.5,
+      "t_university_es": 77.3,
+      "promis_t": 80.1,
+      "promis_se": 4.1,
+      "delta_t_hisp_vs_promis": 6.2
+    }
+  ],
+  "irt_phq9_params": [
+    {
+      "item": "PHQ1",
+      "a": 2.09,
+      "b1": -0.1,
+      "b2": 1.13,
+      "b3": 1.91,
+      "max_info": 1.31
+    },
+    {
+      "item": "PHQ2",
+      "a": 2.7,
+      "b1": 0.03,
+      "b2": 1.09,
+      "b3": 1.73,
+      "max_info": 2.16
+    },
+    {
+      "item": "PHQ3",
+      "a": 1.73,
+      "b1": -0.2,
+      "b2": 0.79,
+      "b3": 1.47,
+      "max_info": 0.92
+    },
+    {
+      "item": "PHQ4",
+      "a": 2.32,
+      "b1": -0.67,
+      "b2": 0.6,
+      "b3": 1.31,
+      "max_info": 1.6
+    },
+    {
+      "item": "PHQ5",
+      "a": 1.97,
+      "b1": 0.01,
+      "b2": 0.92,
+      "b3": 1.61,
+      "max_info": 1.19
+    },
+    {
+      "item": "PHQ6",
+      "a": 2.69,
+      "b1": 0.18,
+      "b2": 0.98,
+      "b3": 1.54,
+      "max_info": 2.18
+    },
+    {
+      "item": "PHQ7",
+      "a": 2.41,
+      "b1": 0.14,
+      "b2": 1.02,
+      "b3": 1.7,
+      "max_info": 1.75
+    },
+    {
+      "item": "PHQ8",
+      "a": 1.88,
+      "b1": 0.58,
+      "b2": 1.51,
+      "b3": 2.26,
+      "max_info": 1.09
+    },
+    {
+      "item": "PHQ9",
+      "a": 2.25,
+      "b1": 1.18,
+      "b2": 1.87,
+      "b3": 2.32,
+      "max_info": 1.57
+    }
+  ],
+  "irt_gad7_params": [
+    {
+      "item": "GAD1",
+      "a": 3.21,
+      "b1": -0.22,
+      "b2": 0.89,
+      "b3": 1.49,
+      "max_info": 2.99
+    },
+    {
+      "item": "GAD2",
+      "a": 3.11,
+      "b1": 0.11,
+      "b2": 1.02,
+      "b3": 1.65,
+      "max_info": 2.81
+    },
+    {
+      "item": "GAD3",
+      "a": 3.86,
+      "b1": -0.23,
+      "b2": 0.82,
+      "b3": 1.44,
+      "max_info": 4.12
+    },
+    {
+      "item": "GAD4",
+      "a": 3.52,
+      "b1": -0.04,
+      "b2": 0.91,
+      "b3": 1.5,
+      "max_info": 3.55
+    },
+    {
+      "item": "GAD5",
+      "a": 2.49,
+      "b1": 0.11,
+      "b2": 1.03,
+      "b3": 1.62,
+      "max_info": 1.87
+    },
+    {
+      "item": "GAD6",
+      "a": 2.07,
+      "b1": -0.09,
+      "b2": 1.12,
+      "b3": 1.86,
+      "max_info": 1.29
+    },
+    {
+      "item": "GAD7",
+      "a": 2.11,
+      "b1": 0.22,
+      "b2": 1.13,
+      "b3": 1.72,
+      "max_info": 1.37
+    }
+  ],
+  "item9_by_phq8_band": [
+    {
+      "band": "Mínima o ausente",
+      "range": "0-4",
+      "n": 5330,
+      "pct_item9_ge1": 1.4,
+      "pct_item9_ge2": 0.2
+    },
+    {
+      "band": "Leve",
+      "range": "5-9",
+      "n": 2493,
+      "pct_item9_ge1": 12.9,
+      "pct_item9_ge2": 2.3
+    },
+    {
+      "band": "Moderada",
+      "range": "10-14",
+      "n": 1204,
+      "pct_item9_ge1": 32.9,
+      "pct_item9_ge2": 11.2
+    },
+    {
+      "band": "Moderadamente severa",
+      "range": "15-19",
+      "n": 616,
+      "pct_item9_ge1": 54.9,
+      "pct_item9_ge2": 25.6
+    },
+    {
+      "band": "Severa",
+      "range": "20-24",
+      "n": 262,
+      "pct_item9_ge1": 73.3,
+      "pct_item9_ge2": 52.3
+    }
+  ],
+  "dpq100_curve": [
+    {
+      "phq9": 0,
+      "prob_any_diff_pct": 4.3,
+      "prob_severe_diff_pct": 0.4
+    },
+    {
+      "phq9": 1,
+      "prob_any_diff_pct": 6.0,
+      "prob_severe_diff_pct": 0.5
+    },
+    {
+      "phq9": 2,
+      "prob_any_diff_pct": 8.3,
+      "prob_severe_diff_pct": 0.7
+    },
+    {
+      "phq9": 3,
+      "prob_any_diff_pct": 11.5,
+      "prob_severe_diff_pct": 1.0
+    },
+    {
+      "phq9": 4,
+      "prob_any_diff_pct": 15.5,
+      "prob_severe_diff_pct": 1.3
+    },
+    {
+      "phq9": 5,
+      "prob_any_diff_pct": 20.7,
+      "prob_severe_diff_pct": 1.7
+    },
+    {
+      "phq9": 6,
+      "prob_any_diff_pct": 27.1,
+      "prob_severe_diff_pct": 2.3
+    },
+    {
+      "phq9": 7,
+      "prob_any_diff_pct": 34.6,
+      "prob_severe_diff_pct": 3.1
+    },
+    {
+      "phq9": 8,
+      "prob_any_diff_pct": 43.0,
+      "prob_severe_diff_pct": 4.1
+    },
+    {
+      "phq9": 9,
+      "prob_any_diff_pct": 51.7,
+      "prob_severe_diff_pct": 5.4
+    },
+    {
+      "phq9": 10,
+      "prob_any_diff_pct": 60.4,
+      "prob_severe_diff_pct": 7.1
+    },
+    {
+      "phq9": 11,
+      "prob_any_diff_pct": 68.5,
+      "prob_severe_diff_pct": 9.3
+    },
+    {
+      "phq9": 12,
+      "prob_any_diff_pct": 75.5,
+      "prob_severe_diff_pct": 12.2
+    },
+    {
+      "phq9": 13,
+      "prob_any_diff_pct": 81.5,
+      "prob_severe_diff_pct": 15.7
+    },
+    {
+      "phq9": 14,
+      "prob_any_diff_pct": 86.2,
+      "prob_severe_diff_pct": 20.0
+    },
+    {
+      "phq9": 15,
+      "prob_any_diff_pct": 89.9,
+      "prob_severe_diff_pct": 25.2
+    },
+    {
+      "phq9": 16,
+      "prob_any_diff_pct": 92.7,
+      "prob_severe_diff_pct": 31.2
+    },
+    {
+      "phq9": 17,
+      "prob_any_diff_pct": 94.7,
+      "prob_severe_diff_pct": 37.8
+    },
+    {
+      "phq9": 18,
+      "prob_any_diff_pct": 96.2,
+      "prob_severe_diff_pct": 45.0
+    },
+    {
+      "phq9": 19,
+      "prob_any_diff_pct": 97.3,
+      "prob_severe_diff_pct": 52.4
+    },
+    {
+      "phq9": 20,
+      "prob_any_diff_pct": 98.1,
+      "prob_severe_diff_pct": 59.7
+    },
+    {
+      "phq9": 21,
+      "prob_any_diff_pct": 98.7,
+      "prob_severe_diff_pct": 66.5
+    },
+    {
+      "phq9": 22,
+      "prob_any_diff_pct": 99.1,
+      "prob_severe_diff_pct": 72.8
+    },
+    {
+      "phq9": 23,
+      "prob_any_diff_pct": 99.3,
+      "prob_severe_diff_pct": 78.2
+    },
+    {
+      "phq9": 24,
+      "prob_any_diff_pct": 99.5,
+      "prob_severe_diff_pct": 82.9
+    },
+    {
+      "phq9": 25,
+      "prob_any_diff_pct": 99.7,
+      "prob_severe_diff_pct": 86.7
+    },
+    {
+      "phq9": 26,
+      "prob_any_diff_pct": 99.8,
+      "prob_severe_diff_pct": 89.7
+    },
+    {
+      "phq9": 27,
+      "prob_any_diff_pct": 99.8,
+      "prob_severe_diff_pct": 92.2
+    }
+  ],
+  "lock_sha256": "76b2f04be83d06fa31a5109d1db19b100a4b9dd72f303bb9a282ba1e5f279926"
+}

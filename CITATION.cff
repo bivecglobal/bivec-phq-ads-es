@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+title: "Escalas de Depresión y Ansiedad en Español (PHQ-9, PHQ-8, GAD-7 y PHQ-ADS): Guía Clínica, Baremos Hispanos (N = 275.908) y Protocolo de Seguimiento"
+message: "Si utiliza este manual técnico, sus baremos estratificados, anexos imprimibles, libros Excel, sintaxis SPSS, paquetes R/Python/Jamovi o esquemas FHIR/LOINC, cite esta obra junto con las fuentes originales de Kroenke et al. (2001, 2016) y Spitzer et al. (2006)."
+type: software
+authors:
+  - family-names: "Imbaquingo Castro"
+    given-names: "Jaime Alexander"
+    orcid: "https://orcid.org/0009-0001-3526-946X"
+    affiliation: "BIVEC Open Lab (Ecuador)"
+version: "1.0.0"
+date-released: "2026-12-15"
+identifiers:
+  - type: url
+    value: "https://somosbivec.com/phq-gad/"
+    description: "Guía clínica oficial y portal PHQ-9 y GAD-7 en BIVEC Open Lab"
+  - type: url
+    value: "https://somosbivec.com/test-phq-gad-es/"
+    description: "Aplicador web gratuito (individual, grupal, PHQ-8 y seguimiento RCI)"
+  - type: url
+    value: "https://somosbivec.com/test-phq-gad-es/recursos.html"
+    description: "Documentación técnica, vista previa y descargas oficiales"
+url: "https://somosbivec.com/phq-gad/"
+repository-code: "https://github.com/bivecglobal/bivec-phq-ads-es"
+license: "MIT"
+keywords:
+  - "PHQ-9"
+  - "PHQ-8"
+  - "GAD-7"
+  - "PHQ-ADS"
+  - "depresión"
+  - "ansiedad"
+  - "baremos en español"
+  - "psicometría abierta"
+  - "WLSMV"
+  - "invarianza factorial"
+  - "TRI-MRG"
+  - "RCI"
+  - "HL7 FHIR"
+  - "LOINC"
+  - "BIVEC Open Lab"
+preferred-citation:
+  type: report
+  title: "Escalas de Depresión y Ansiedad en Español (PHQ-9, PHQ-8, GAD-7 y PHQ-ADS): Guía Clínica, Baremos Hispanos (N = 275.908) y Protocolo de Seguimiento"
+  authors:
+    - family-names: "Imbaquingo Castro"
+      given-names: "Jaime Alexander"
+      orcid: "https://orcid.org/0009-0001-3526-946X"
+      affiliation: "BIVEC Open Lab"
+  year: 2026
+  month: 12
+  edition: "Primera edición (BIVEC-MT-02)"
+  version: "1.0.0"
+  start: 1
+  end: 37
+  publisher:
+    name: "BIVEC Open Lab"
+  url: "https://somosbivec.com/phq-gad/"

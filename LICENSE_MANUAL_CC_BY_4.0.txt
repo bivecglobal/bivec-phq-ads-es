@@ -1,0 +1,34 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+==========================================================
+
+Copyright (c) 2026 Jaime Alexander Imbaquingo Castro — BIVEC Open Lab
+ORCID: https://orcid.org/0009-0001-3526-946X
+Portal: https://somosbivec.com/phq-gad/
+
+ALCANCE DE ESTA LICENCIA:
+Esta licencia cubre el texto editorial del Manual Técnico, las tablas normativas
+(Open Norms), las figuras vectoriales, los protocolos de campo (Anexos 1 a 3),
+el benchmark clínico abierto (bivec_clinical_eval.jsonl) y la documentación
+original producida por BIVEC Open Lab.
+
+Texto legal completo de Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+CLÁUSULA DE NO ENDOSO (Sección 2(a)(6) de CC BY 4.0):
+Nada en esta licencia constituye o puede interpretarse como permiso para afirmar
+o implicar que el usuario, o su uso del material licenciado, está conectado con,
+patrocinado, respaldado o investido de estatus oficial por el licenciante
+(Jaime Alexander Imbaquingo Castro / BIVEC Open Lab) ni por los desarrolladores
+originales de las escalas PHQ/GAD o Pfizer Inc.
+
+SEPARACIÓN DE DERECHOS DE LOS REACTIVOS ORIGINALES (DOMINIO PÚBLICO):
+Los 9 ítems literales del PHQ-9, los 8 del PHQ-8 y los 7 del GAD-7 se reproducen
+sin modificaciones al amparo de la liberación pública de Pfizer Inc. (21 de julio
+de 2010):
+"Copyright © Pfizer Inc. All rights reserved. Developed by Drs. Robert L. Spitzer,
+Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from
+Pfizer Inc. No permission required to reproduce, translate, display or distribute."
+
+El código fuente, paquetes (R/Python), módulo Jamovi, hojas Excel, sintaxis SPSS,
+motor JS y recursos HL7 FHIR R4 / LOINC se licencian separadamente bajo MIT
+(véase LICENSE_CODE_MIT.txt).

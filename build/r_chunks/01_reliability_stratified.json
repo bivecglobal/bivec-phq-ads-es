@@ -1,0 +1,3187 @@
+{
+  "phq9": {
+    "by_stratum": {
+      "ENDES_PE_2025": {
+        "stratum_id": "ENDES_PE_2025",
+        "label": "Perú Nacional Adultos (ENDES 2025, CAPI)",
+        "country": "PE",
+        "mode": "CAPI_interview",
+        "n": 28599,
+        "k": 9,
+        "alpha": 0.8757,
+        "alpha_ci_low": 0.8717,
+        "alpha_ci_high": 0.8796,
+        "omega": 0.8779,
+        "alpha_ordinal": 0.9418,
+        "omega_ordinal": 0.9419,
+        "mean_total": 2.573,
+        "sd_total": 4.159,
+        "pct_zero_total": 50.97,
+        "pct_ge10": 6.63,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.404,
+            "sd": 0.737,
+            "pct_zero": 71,
+            "pct_three": 3.8,
+            "r_it": 0.671,
+            "lambda_poly": 0.808,
+            "alpha_if_deleted": 0.857
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.454,
+            "sd": 0.771,
+            "pct_zero": 67.7,
+            "pct_three": 4.1,
+            "r_it": 0.702,
+            "lambda_poly": 0.858,
+            "alpha_if_deleted": 0.854
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.388,
+            "sd": 0.778,
+            "pct_zero": 74.9,
+            "pct_three": 4.7,
+            "r_it": 0.632,
+            "lambda_poly": 0.79,
+            "alpha_if_deleted": 0.862
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.332,
+            "sd": 0.687,
+            "pct_zero": 76.2,
+            "pct_three": 3.1,
+            "r_it": 0.683,
+            "lambda_poly": 0.83,
+            "alpha_if_deleted": 0.856
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.294,
+            "sd": 0.683,
+            "pct_zero": 80.4,
+            "pct_three": 3.2,
+            "r_it": 0.606,
+            "lambda_poly": 0.777,
+            "alpha_if_deleted": 0.863
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.158,
+            "sd": 0.517,
+            "pct_zero": 89.1,
+            "pct_three": 1.8,
+            "r_it": 0.554,
+            "lambda_poly": 0.781,
+            "alpha_if_deleted": 0.868
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.238,
+            "sd": 0.613,
+            "pct_zero": 83.5,
+            "pct_three": 2.5,
+            "r_it": 0.621,
+            "lambda_poly": 0.802,
+            "alpha_if_deleted": 0.862
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.208,
+            "sd": 0.582,
+            "pct_zero": 85.7,
+            "pct_three": 2.2,
+            "r_it": 0.629,
+            "lambda_poly": 0.82,
+            "alpha_if_deleted": 0.862
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.097,
+            "sd": 0.412,
+            "pct_zero": 93.3,
+            "pct_three": 1.1,
+            "r_it": 0.485,
+            "lambda_poly": 0.748,
+            "alpha_if_deleted": 0.874
+          }
+        ]
+      },
+      "ENDES_PE_2024": {
+        "stratum_id": "ENDES_PE_2024",
+        "label": "Perú Nacional Adultos (ENDES 2024, CAPI)",
+        "country": "PE",
+        "mode": "CAPI_interview",
+        "n": 29591,
+        "k": 9,
+        "alpha": 0.8746,
+        "alpha_ci_low": 0.8709,
+        "alpha_ci_high": 0.8782,
+        "omega": 0.8765,
+        "alpha_ordinal": 0.9394,
+        "omega_ordinal": 0.9396,
+        "mean_total": 2.759,
+        "sd_total": 4.269,
+        "pct_zero_total": 48.17,
+        "pct_ge10": 7.25,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.439,
+            "sd": 0.759,
+            "pct_zero": 68.6,
+            "pct_three": 4,
+            "r_it": 0.66,
+            "lambda_poly": 0.795,
+            "alpha_if_deleted": 0.857
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.489,
+            "sd": 0.788,
+            "pct_zero": 65.2,
+            "pct_three": 4.5,
+            "r_it": 0.706,
+            "lambda_poly": 0.86,
+            "alpha_if_deleted": 0.852
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.414,
+            "sd": 0.798,
+            "pct_zero": 73.4,
+            "pct_three": 4.9,
+            "r_it": 0.628,
+            "lambda_poly": 0.783,
+            "alpha_if_deleted": 0.861
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.34,
+            "sd": 0.699,
+            "pct_zero": 76.1,
+            "pct_three": 3.2,
+            "r_it": 0.683,
+            "lambda_poly": 0.827,
+            "alpha_if_deleted": 0.855
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.314,
+            "sd": 0.706,
+            "pct_zero": 79.2,
+            "pct_three": 3.5,
+            "r_it": 0.602,
+            "lambda_poly": 0.769,
+            "alpha_if_deleted": 0.862
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.176,
+            "sd": 0.545,
+            "pct_zero": 88,
+            "pct_three": 2,
+            "r_it": 0.556,
+            "lambda_poly": 0.776,
+            "alpha_if_deleted": 0.866
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.251,
+            "sd": 0.62,
+            "pct_zero": 82.3,
+            "pct_three": 2.4,
+            "r_it": 0.62,
+            "lambda_poly": 0.799,
+            "alpha_if_deleted": 0.861
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.232,
+            "sd": 0.61,
+            "pct_zero": 84.1,
+            "pct_three": 2.5,
+            "r_it": 0.631,
+            "lambda_poly": 0.815,
+            "alpha_if_deleted": 0.86
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.104,
+            "sd": 0.427,
+            "pct_zero": 92.9,
+            "pct_three": 1.2,
+            "r_it": 0.47,
+            "lambda_poly": 0.734,
+            "alpha_if_deleted": 0.873
+          }
+        ]
+      },
+      "NHANES_US_ES": {
+        "stratum_id": "NHANES_US_ES",
+        "label": "EE. UU. Hispanos Español Estricto (NHANES 2013-2018, CAPI)",
+        "country": "US_ES",
+        "mode": "CAPI_interview",
+        "n": 1758,
+        "k": 9,
+        "alpha": 0.854,
+        "alpha_ci_low": 0.8384,
+        "alpha_ci_high": 0.8679,
+        "omega": 0.8599,
+        "alpha_ordinal": 0.9317,
+        "omega_ordinal": 0.9322,
+        "mean_total": 3.379,
+        "sd_total": 4.562,
+        "pct_zero_total": 35.84,
+        "pct_ge10": 9.78,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.457,
+            "sd": 0.834,
+            "pct_zero": 70.9,
+            "pct_three": 5.7,
+            "r_it": 0.581,
+            "lambda_poly": 0.732,
+            "alpha_if_deleted": 0.839
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.43,
+            "sd": 0.781,
+            "pct_zero": 70.8,
+            "pct_three": 4.4,
+            "r_it": 0.706,
+            "lambda_poly": 0.868,
+            "alpha_if_deleted": 0.825
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.576,
+            "sd": 0.923,
+            "pct_zero": 64.3,
+            "pct_three": 8.5,
+            "r_it": 0.584,
+            "lambda_poly": 0.734,
+            "alpha_if_deleted": 0.84
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.676,
+            "sd": 0.902,
+            "pct_zero": 54.3,
+            "pct_three": 7.8,
+            "r_it": 0.658,
+            "lambda_poly": 0.798,
+            "alpha_if_deleted": 0.83
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.419,
+            "sd": 0.794,
+            "pct_zero": 72.2,
+            "pct_three": 5.2,
+            "r_it": 0.544,
+            "lambda_poly": 0.704,
+            "alpha_if_deleted": 0.842
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.235,
+            "sd": 0.634,
+            "pct_zero": 84.6,
+            "pct_three": 2.9,
+            "r_it": 0.622,
+            "lambda_poly": 0.844,
+            "alpha_if_deleted": 0.835
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.287,
+            "sd": 0.693,
+            "pct_zero": 81.6,
+            "pct_three": 3.5,
+            "r_it": 0.602,
+            "lambda_poly": 0.792,
+            "alpha_if_deleted": 0.836
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.245,
+            "sd": 0.658,
+            "pct_zero": 84.7,
+            "pct_three": 3.2,
+            "r_it": 0.567,
+            "lambda_poly": 0.777,
+            "alpha_if_deleted": 0.84
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.054,
+            "sd": 0.309,
+            "pct_zero": 96.2,
+            "pct_three": 0.6,
+            "r_it": 0.386,
+            "lambda_poly": 0.738,
+            "alpha_if_deleted": 0.857
+          }
+        ]
+      },
+      "CALI_ADULT": {
+        "stratum_id": "CALI_ADULT",
+        "label": "Colombia Adultos Población General (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 1270,
+        "k": 9,
+        "alpha": 0.8816,
+        "alpha_ci_low": 0.8682,
+        "alpha_ci_high": 0.8932,
+        "omega": 0.8859,
+        "alpha_ordinal": 0.9295,
+        "omega_ordinal": 0.9302,
+        "mean_total": 5.856,
+        "sd_total": 6.197,
+        "pct_zero_total": 20.39,
+        "pct_ge10": 22.44,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.627,
+            "sd": 0.929,
+            "pct_zero": 61.9,
+            "pct_three": 6.9,
+            "r_it": 0.652,
+            "lambda_poly": 0.774,
+            "alpha_if_deleted": 0.867
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.644,
+            "sd": 0.952,
+            "pct_zero": 62,
+            "pct_three": 7.4,
+            "r_it": 0.708,
+            "lambda_poly": 0.836,
+            "alpha_if_deleted": 0.862
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.906,
+            "sd": 1.135,
+            "pct_zero": 54,
+            "pct_three": 15.4,
+            "r_it": 0.555,
+            "lambda_poly": 0.67,
+            "alpha_if_deleted": 0.877
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.033,
+            "sd": 1.068,
+            "pct_zero": 42,
+            "pct_three": 13.4,
+            "r_it": 0.625,
+            "lambda_poly": 0.735,
+            "alpha_if_deleted": 0.869
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.739,
+            "sd": 1.048,
+            "pct_zero": 60.8,
+            "pct_three": 10.6,
+            "r_it": 0.583,
+            "lambda_poly": 0.698,
+            "alpha_if_deleted": 0.873
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.553,
+            "sd": 0.928,
+            "pct_zero": 68.2,
+            "pct_three": 7.2,
+            "r_it": 0.717,
+            "lambda_poly": 0.856,
+            "alpha_if_deleted": 0.861
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.639,
+            "sd": 0.967,
+            "pct_zero": 63.6,
+            "pct_three": 7.6,
+            "r_it": 0.718,
+            "lambda_poly": 0.854,
+            "alpha_if_deleted": 0.861
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.459,
+            "sd": 0.859,
+            "pct_zero": 73,
+            "pct_three": 5.5,
+            "r_it": 0.621,
+            "lambda_poly": 0.772,
+            "alpha_if_deleted": 0.87
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.255,
+            "sd": 0.691,
+            "pct_zero": 85.4,
+            "pct_three": 3.5,
+            "r_it": 0.518,
+            "lambda_poly": 0.746,
+            "alpha_if_deleted": 0.878
+          }
+        ]
+      },
+      "CALI_UNIV": {
+        "stratum_id": "CALI_UNIV",
+        "label": "Colombia Universitarios (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 2992,
+        "k": 9,
+        "alpha": 0.8766,
+        "alpha_ci_low": 0.8693,
+        "alpha_ci_high": 0.8836,
+        "omega": 0.8783,
+        "alpha_ordinal": 0.9099,
+        "omega_ordinal": 0.9105,
+        "mean_total": 8.98,
+        "sd_total": 6.253,
+        "pct_zero_total": 3.84,
+        "pct_ge10": 39.94,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 1.028,
+            "sd": 0.919,
+            "pct_zero": 31.8,
+            "pct_three": 9.2,
+            "r_it": 0.612,
+            "lambda_poly": 0.707,
+            "alpha_if_deleted": 0.864
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.942,
+            "sd": 0.948,
+            "pct_zero": 38.7,
+            "pct_three": 9.3,
+            "r_it": 0.714,
+            "lambda_poly": 0.827,
+            "alpha_if_deleted": 0.855
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.211,
+            "sd": 1.092,
+            "pct_zero": 33.1,
+            "pct_three": 18.2,
+            "r_it": 0.559,
+            "lambda_poly": 0.641,
+            "alpha_if_deleted": 0.869
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.465,
+            "sd": 0.962,
+            "pct_zero": 14.2,
+            "pct_three": 19.6,
+            "r_it": 0.648,
+            "lambda_poly": 0.739,
+            "alpha_if_deleted": 0.861
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.1,
+            "sd": 1.074,
+            "pct_zero": 37.5,
+            "pct_three": 15.6,
+            "r_it": 0.625,
+            "lambda_poly": 0.714,
+            "alpha_if_deleted": 0.863
+          },
+          {
+            "item": "PHQ6",
+            "mean": 1.081,
+            "sd": 1.068,
+            "pct_zero": 38.3,
+            "pct_three": 15.1,
+            "r_it": 0.671,
+            "lambda_poly": 0.785,
+            "alpha_if_deleted": 0.858
+          },
+          {
+            "item": "PHQ7",
+            "mean": 1.035,
+            "sd": 1.002,
+            "pct_zero": 36.4,
+            "pct_three": 12,
+            "r_it": 0.635,
+            "lambda_poly": 0.733,
+            "alpha_if_deleted": 0.862
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.682,
+            "sd": 0.897,
+            "pct_zero": 55,
+            "pct_three": 6.1,
+            "r_it": 0.553,
+            "lambda_poly": 0.658,
+            "alpha_if_deleted": 0.869
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.435,
+            "sd": 0.819,
+            "pct_zero": 72.4,
+            "pct_three": 5.3,
+            "r_it": 0.558,
+            "lambda_poly": 0.742,
+            "alpha_if_deleted": 0.868
+          }
+        ]
+      },
+      "MX_MED": {
+        "stratum_id": "MX_MED",
+        "label": "México Estudiantes de Medicina (Autoinforme)",
+        "country": "MX",
+        "mode": "Self_report",
+        "n": 765,
+        "k": 9,
+        "alpha": 0.8104,
+        "alpha_ci_low": 0.7847,
+        "alpha_ci_high": 0.8332,
+        "omega": 0.8137,
+        "alpha_ordinal": 0.8651,
+        "omega_ordinal": 0.866,
+        "mean_total": 7.144,
+        "sd_total": 4.413,
+        "pct_zero_total": 1.96,
+        "pct_ge10": 24.84,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.94,
+            "sd": 0.71,
+            "pct_zero": 24.8,
+            "pct_three": 3.5,
+            "r_it": 0.467,
+            "lambda_poly": 0.593,
+            "alpha_if_deleted": 0.796
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.746,
+            "sd": 0.726,
+            "pct_zero": 39.1,
+            "pct_three": 3.1,
+            "r_it": 0.586,
+            "lambda_poly": 0.745,
+            "alpha_if_deleted": 0.782
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.059,
+            "sd": 0.944,
+            "pct_zero": 31.6,
+            "pct_three": 10.1,
+            "r_it": 0.499,
+            "lambda_poly": 0.559,
+            "alpha_if_deleted": 0.794
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.311,
+            "sd": 0.796,
+            "pct_zero": 10.8,
+            "pct_three": 10.1,
+            "r_it": 0.546,
+            "lambda_poly": 0.622,
+            "alpha_if_deleted": 0.786
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.044,
+            "sd": 0.911,
+            "pct_zero": 31.1,
+            "pct_three": 8.2,
+            "r_it": 0.535,
+            "lambda_poly": 0.607,
+            "alpha_if_deleted": 0.788
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.782,
+            "sd": 0.838,
+            "pct_zero": 43,
+            "pct_three": 5.4,
+            "r_it": 0.588,
+            "lambda_poly": 0.761,
+            "alpha_if_deleted": 0.78
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.685,
+            "sd": 0.802,
+            "pct_zero": 49.2,
+            "pct_three": 3.7,
+            "r_it": 0.534,
+            "lambda_poly": 0.644,
+            "alpha_if_deleted": 0.788
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.465,
+            "sd": 0.743,
+            "pct_zero": 66,
+            "pct_three": 2.6,
+            "r_it": 0.477,
+            "lambda_poly": 0.632,
+            "alpha_if_deleted": 0.795
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.111,
+            "sd": 0.402,
+            "pct_zero": 91.5,
+            "pct_three": 0.5,
+            "r_it": 0.345,
+            "lambda_poly": 0.643,
+            "alpha_if_deleted": 0.81
+          }
+        ]
+      }
+    },
+    "within_group_meta_alpha": {
+      "meta_reml": 0.8624,
+      "ci_low": 0.8375,
+      "ci_high": 0.8834,
+      "range_min": 0.8104,
+      "range_max": 0.8816,
+      "k_strata": 5,
+      "I2_pct": 97.8
+    },
+    "within_group_meta_omega": {
+      "meta_reml": 0.8658,
+      "ci_low": 0.8414,
+      "ci_high": 0.8865,
+      "range_min": 0.8137,
+      "range_max": 0.8859,
+      "k_strata": 5,
+      "I2_pct": 97.9
+    },
+    "within_group_meta_omega_ord": {
+      "meta_reml": 0.9201,
+      "ci_low": 0.8938,
+      "ci_high": 0.9399,
+      "range_min": 0.866,
+      "range_max": 0.9419,
+      "k_strata": 5,
+      "I2_pct": 99.3
+    }
+  },
+  "phq8": {
+    "by_stratum": {
+      "ENDES_PE_2025": {
+        "stratum_id": "ENDES_PE_2025",
+        "label": "Perú Nacional Adultos (ENDES 2025, CAPI)",
+        "country": "PE",
+        "mode": "CAPI_interview",
+        "n": 28599,
+        "k": 8,
+        "alpha": 0.8736,
+        "alpha_ci_low": 0.8695,
+        "alpha_ci_high": 0.8777,
+        "omega": 0.8752,
+        "alpha_ordinal": 0.9377,
+        "omega_ordinal": 0.9379,
+        "mean_total": 2.476,
+        "sd_total": 3.944,
+        "pct_zero_total": 51.08,
+        "pct_ge10": 6.14,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.404,
+            "sd": 0.737,
+            "pct_zero": 71,
+            "pct_three": 3.8,
+            "r_it": 0.677,
+            "lambda_poly": 0.821,
+            "alpha_if_deleted": 0.853
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.454,
+            "sd": 0.771,
+            "pct_zero": 67.7,
+            "pct_three": 4.1,
+            "r_it": 0.701,
+            "lambda_poly": 0.856,
+            "alpha_if_deleted": 0.85
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.388,
+            "sd": 0.778,
+            "pct_zero": 74.9,
+            "pct_three": 4.7,
+            "r_it": 0.632,
+            "lambda_poly": 0.795,
+            "alpha_if_deleted": 0.859
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.332,
+            "sd": 0.687,
+            "pct_zero": 76.2,
+            "pct_three": 3.1,
+            "r_it": 0.686,
+            "lambda_poly": 0.839,
+            "alpha_if_deleted": 0.852
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.294,
+            "sd": 0.683,
+            "pct_zero": 80.4,
+            "pct_three": 3.2,
+            "r_it": 0.609,
+            "lambda_poly": 0.786,
+            "alpha_if_deleted": 0.861
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.158,
+            "sd": 0.517,
+            "pct_zero": 89.1,
+            "pct_three": 1.8,
+            "r_it": 0.524,
+            "lambda_poly": 0.744,
+            "alpha_if_deleted": 0.869
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.238,
+            "sd": 0.613,
+            "pct_zero": 83.5,
+            "pct_three": 2.5,
+            "r_it": 0.62,
+            "lambda_poly": 0.806,
+            "alpha_if_deleted": 0.86
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.208,
+            "sd": 0.582,
+            "pct_zero": 85.7,
+            "pct_three": 2.2,
+            "r_it": 0.624,
+            "lambda_poly": 0.819,
+            "alpha_if_deleted": 0.86
+          }
+        ]
+      },
+      "NHIS_US_ES": {
+        "stratum_id": "NHIS_US_ES",
+        "label": "EE. UU. Español Estricto (NHIS 2019-2025, CAPI)",
+        "country": "US_ES",
+        "mode": "CAPI_interview",
+        "n": 2323,
+        "k": 8,
+        "alpha": 0.8623,
+        "alpha_ci_low": 0.8432,
+        "alpha_ci_high": 0.879,
+        "omega": 0.8695,
+        "alpha_ordinal": 0.9447,
+        "omega_ordinal": 0.9448,
+        "mean_total": 1.888,
+        "sd_total": 3.495,
+        "pct_zero_total": 54.2,
+        "pct_ge10": 4.65,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.244,
+            "sd": 0.618,
+            "pct_zero": 82.8,
+            "pct_three": 2.6,
+            "r_it": 0.641,
+            "lambda_poly": 0.833,
+            "alpha_if_deleted": 0.842
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.22,
+            "sd": 0.591,
+            "pct_zero": 84.6,
+            "pct_three": 2.2,
+            "r_it": 0.695,
+            "lambda_poly": 0.881,
+            "alpha_if_deleted": 0.836
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.336,
+            "sd": 0.765,
+            "pct_zero": 79.5,
+            "pct_three": 5,
+            "r_it": 0.625,
+            "lambda_poly": 0.803,
+            "alpha_if_deleted": 0.847
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.478,
+            "sd": 0.783,
+            "pct_zero": 65.5,
+            "pct_three": 4.9,
+            "r_it": 0.646,
+            "lambda_poly": 0.799,
+            "alpha_if_deleted": 0.844
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.226,
+            "sd": 0.629,
+            "pct_zero": 85.3,
+            "pct_three": 3.1,
+            "r_it": 0.619,
+            "lambda_poly": 0.81,
+            "alpha_if_deleted": 0.845
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.141,
+            "sd": 0.48,
+            "pct_zero": 89.8,
+            "pct_three": 1.5,
+            "r_it": 0.596,
+            "lambda_poly": 0.82,
+            "alpha_if_deleted": 0.849
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.141,
+            "sd": 0.503,
+            "pct_zero": 90.6,
+            "pct_three": 1.9,
+            "r_it": 0.604,
+            "lambda_poly": 0.844,
+            "alpha_if_deleted": 0.848
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.101,
+            "sd": 0.435,
+            "pct_zero": 93.4,
+            "pct_three": 1.4,
+            "r_it": 0.546,
+            "lambda_poly": 0.812,
+            "alpha_if_deleted": 0.854
+          }
+        ]
+      },
+      "NHIS_US_HISP": {
+        "stratum_id": "NHIS_US_HISP",
+        "label": "EE. UU. Hispanos Extendido (NHIS 2019-2025, CAPI)",
+        "country": "US_HISP",
+        "mode": "CAPI_interview",
+        "n": 11100,
+        "k": 8,
+        "alpha": 0.8625,
+        "alpha_ci_low": 0.8552,
+        "alpha_ci_high": 0.8693,
+        "omega": 0.8713,
+        "alpha_ordinal": 0.9405,
+        "omega_ordinal": 0.9407,
+        "mean_total": 2.388,
+        "sd_total": 3.907,
+        "pct_zero_total": 47.32,
+        "pct_ge10": 6.57,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.259,
+            "sd": 0.638,
+            "pct_zero": 82.2,
+            "pct_three": 2.7,
+            "r_it": 0.646,
+            "lambda_poly": 0.833,
+            "alpha_if_deleted": 0.842
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.239,
+            "sd": 0.603,
+            "pct_zero": 82.9,
+            "pct_three": 2.3,
+            "r_it": 0.691,
+            "lambda_poly": 0.873,
+            "alpha_if_deleted": 0.838
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.495,
+            "sd": 0.894,
+            "pct_zero": 70.2,
+            "pct_three": 7.7,
+            "r_it": 0.63,
+            "lambda_poly": 0.783,
+            "alpha_if_deleted": 0.848
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.587,
+            "sd": 0.88,
+            "pct_zero": 60.7,
+            "pct_three": 7.2,
+            "r_it": 0.642,
+            "lambda_poly": 0.791,
+            "alpha_if_deleted": 0.845
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.296,
+            "sd": 0.706,
+            "pct_zero": 81.1,
+            "pct_three": 3.8,
+            "r_it": 0.625,
+            "lambda_poly": 0.795,
+            "alpha_if_deleted": 0.844
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.197,
+            "sd": 0.577,
+            "pct_zero": 86.8,
+            "pct_three": 2.3,
+            "r_it": 0.639,
+            "lambda_poly": 0.845,
+            "alpha_if_deleted": 0.844
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.205,
+            "sd": 0.605,
+            "pct_zero": 86.9,
+            "pct_three": 2.8,
+            "r_it": 0.614,
+            "lambda_poly": 0.824,
+            "alpha_if_deleted": 0.846
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.11,
+            "sd": 0.45,
+            "pct_zero": 92.8,
+            "pct_three": 1.4,
+            "r_it": 0.505,
+            "lambda_poly": 0.777,
+            "alpha_if_deleted": 0.858
+          }
+        ]
+      },
+      "NHANES_US_ES": {
+        "stratum_id": "NHANES_US_ES",
+        "label": "EE. UU. Español Estricto (NHANES 2013-2018, CAPI)",
+        "country": "US_ES",
+        "mode": "CAPI_interview",
+        "n": 1758,
+        "k": 8,
+        "alpha": 0.857,
+        "alpha_ci_low": 0.8413,
+        "alpha_ci_high": 0.871,
+        "omega": 0.8611,
+        "alpha_ordinal": 0.9262,
+        "omega_ordinal": 0.9266,
+        "mean_total": 3.325,
+        "sd_total": 4.434,
+        "pct_zero_total": 35.95,
+        "pct_ge10": 9.56,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.457,
+            "sd": 0.834,
+            "pct_zero": 70.9,
+            "pct_three": 5.7,
+            "r_it": 0.586,
+            "lambda_poly": 0.749,
+            "alpha_if_deleted": 0.842
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.43,
+            "sd": 0.781,
+            "pct_zero": 70.8,
+            "pct_three": 4.4,
+            "r_it": 0.704,
+            "lambda_poly": 0.866,
+            "alpha_if_deleted": 0.827
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.576,
+            "sd": 0.923,
+            "pct_zero": 64.3,
+            "pct_three": 8.5,
+            "r_it": 0.587,
+            "lambda_poly": 0.742,
+            "alpha_if_deleted": 0.843
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.676,
+            "sd": 0.902,
+            "pct_zero": 54.3,
+            "pct_three": 7.8,
+            "r_it": 0.661,
+            "lambda_poly": 0.809,
+            "alpha_if_deleted": 0.832
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.419,
+            "sd": 0.794,
+            "pct_zero": 72.2,
+            "pct_three": 5.2,
+            "r_it": 0.544,
+            "lambda_poly": 0.709,
+            "alpha_if_deleted": 0.846
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.235,
+            "sd": 0.634,
+            "pct_zero": 84.6,
+            "pct_three": 2.9,
+            "r_it": 0.606,
+            "lambda_poly": 0.815,
+            "alpha_if_deleted": 0.841
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.287,
+            "sd": 0.693,
+            "pct_zero": 81.6,
+            "pct_three": 3.5,
+            "r_it": 0.594,
+            "lambda_poly": 0.785,
+            "alpha_if_deleted": 0.841
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.245,
+            "sd": 0.658,
+            "pct_zero": 84.7,
+            "pct_three": 3.2,
+            "r_it": 0.564,
+            "lambda_poly": 0.777,
+            "alpha_if_deleted": 0.844
+          }
+        ]
+      },
+      "CALI_ADULT": {
+        "stratum_id": "CALI_ADULT",
+        "label": "Colombia Adultos (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 1270,
+        "k": 8,
+        "alpha": 0.8778,
+        "alpha_ci_low": 0.8633,
+        "alpha_ci_high": 0.8902,
+        "omega": 0.8819,
+        "alpha_ordinal": 0.9229,
+        "omega_ordinal": 0.9237,
+        "mean_total": 5.601,
+        "sd_total": 5.81,
+        "pct_zero_total": 20.47,
+        "pct_ge10": 21.42,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.627,
+            "sd": 0.929,
+            "pct_zero": 61.9,
+            "pct_three": 6.9,
+            "r_it": 0.651,
+            "lambda_poly": 0.777,
+            "alpha_if_deleted": 0.862
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.644,
+            "sd": 0.952,
+            "pct_zero": 62,
+            "pct_three": 7.4,
+            "r_it": 0.705,
+            "lambda_poly": 0.836,
+            "alpha_if_deleted": 0.856
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.906,
+            "sd": 1.135,
+            "pct_zero": 54,
+            "pct_three": 15.4,
+            "r_it": 0.557,
+            "lambda_poly": 0.674,
+            "alpha_if_deleted": 0.873
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.033,
+            "sd": 1.068,
+            "pct_zero": 42,
+            "pct_three": 13.4,
+            "r_it": 0.633,
+            "lambda_poly": 0.75,
+            "alpha_if_deleted": 0.864
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.739,
+            "sd": 1.048,
+            "pct_zero": 60.8,
+            "pct_three": 10.6,
+            "r_it": 0.584,
+            "lambda_poly": 0.701,
+            "alpha_if_deleted": 0.869
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.553,
+            "sd": 0.928,
+            "pct_zero": 68.2,
+            "pct_three": 7.2,
+            "r_it": 0.705,
+            "lambda_poly": 0.846,
+            "alpha_if_deleted": 0.856
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.639,
+            "sd": 0.967,
+            "pct_zero": 63.6,
+            "pct_three": 7.6,
+            "r_it": 0.712,
+            "lambda_poly": 0.852,
+            "alpha_if_deleted": 0.855
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.459,
+            "sd": 0.859,
+            "pct_zero": 73,
+            "pct_three": 5.5,
+            "r_it": 0.608,
+            "lambda_poly": 0.761,
+            "alpha_if_deleted": 0.866
+          }
+        ]
+      },
+      "CALI_UNIV": {
+        "stratum_id": "CALI_UNIV",
+        "label": "Colombia Universitarios (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 2992,
+        "k": 8,
+        "alpha": 0.8684,
+        "alpha_ci_low": 0.8603,
+        "alpha_ci_high": 0.8759,
+        "omega": 0.8701,
+        "alpha_ordinal": 0.8991,
+        "omega_ordinal": 0.8997,
+        "mean_total": 8.544,
+        "sd_total": 5.759,
+        "pct_zero_total": 3.94,
+        "pct_ge10": 38,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 1.028,
+            "sd": 0.919,
+            "pct_zero": 31.8,
+            "pct_three": 9.2,
+            "r_it": 0.611,
+            "lambda_poly": 0.712,
+            "alpha_if_deleted": 0.854
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.942,
+            "sd": 0.948,
+            "pct_zero": 38.7,
+            "pct_three": 9.3,
+            "r_it": 0.696,
+            "lambda_poly": 0.81,
+            "alpha_if_deleted": 0.845
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.211,
+            "sd": 1.092,
+            "pct_zero": 33.1,
+            "pct_three": 18.2,
+            "r_it": 0.568,
+            "lambda_poly": 0.658,
+            "alpha_if_deleted": 0.859
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.465,
+            "sd": 0.962,
+            "pct_zero": 14.2,
+            "pct_three": 19.6,
+            "r_it": 0.654,
+            "lambda_poly": 0.755,
+            "alpha_if_deleted": 0.849
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.1,
+            "sd": 1.074,
+            "pct_zero": 37.5,
+            "pct_three": 15.6,
+            "r_it": 0.627,
+            "lambda_poly": 0.724,
+            "alpha_if_deleted": 0.852
+          },
+          {
+            "item": "PHQ6",
+            "mean": 1.081,
+            "sd": 1.068,
+            "pct_zero": 38.3,
+            "pct_three": 15.1,
+            "r_it": 0.65,
+            "lambda_poly": 0.759,
+            "alpha_if_deleted": 0.849
+          },
+          {
+            "item": "PHQ7",
+            "mean": 1.035,
+            "sd": 1.002,
+            "pct_zero": 36.4,
+            "pct_three": 12,
+            "r_it": 0.631,
+            "lambda_poly": 0.735,
+            "alpha_if_deleted": 0.851
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.682,
+            "sd": 0.897,
+            "pct_zero": 55,
+            "pct_three": 6.1,
+            "r_it": 0.545,
+            "lambda_poly": 0.655,
+            "alpha_if_deleted": 0.86
+          }
+        ]
+      },
+      "MX_MED": {
+        "stratum_id": "MX_MED",
+        "label": "México Estudiantes Medicina (Autoinforme)",
+        "country": "MX",
+        "mode": "Self_report",
+        "n": 765,
+        "k": 8,
+        "alpha": 0.8098,
+        "alpha_ci_low": 0.7829,
+        "alpha_ci_high": 0.8328,
+        "omega": 0.8122,
+        "alpha_ordinal": 0.8522,
+        "omega_ordinal": 0.8527,
+        "mean_total": 7.033,
+        "sd_total": 4.258,
+        "pct_zero_total": 1.96,
+        "pct_ge10": 23.27,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.94,
+            "sd": 0.71,
+            "pct_zero": 24.8,
+            "pct_three": 3.5,
+            "r_it": 0.468,
+            "lambda_poly": 0.599,
+            "alpha_if_deleted": 0.796
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.746,
+            "sd": 0.726,
+            "pct_zero": 39.1,
+            "pct_three": 3.1,
+            "r_it": 0.569,
+            "lambda_poly": 0.708,
+            "alpha_if_deleted": 0.783
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.059,
+            "sd": 0.944,
+            "pct_zero": 31.6,
+            "pct_three": 10.1,
+            "r_it": 0.502,
+            "lambda_poly": 0.579,
+            "alpha_if_deleted": 0.793
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.311,
+            "sd": 0.796,
+            "pct_zero": 10.8,
+            "pct_three": 10.1,
+            "r_it": 0.551,
+            "lambda_poly": 0.65,
+            "alpha_if_deleted": 0.784
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.044,
+            "sd": 0.911,
+            "pct_zero": 31.1,
+            "pct_three": 8.2,
+            "r_it": 0.544,
+            "lambda_poly": 0.65,
+            "alpha_if_deleted": 0.786
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.782,
+            "sd": 0.838,
+            "pct_zero": 43,
+            "pct_three": 5.4,
+            "r_it": 0.569,
+            "lambda_poly": 0.713,
+            "alpha_if_deleted": 0.781
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.685,
+            "sd": 0.802,
+            "pct_zero": 49.2,
+            "pct_three": 3.7,
+            "r_it": 0.533,
+            "lambda_poly": 0.652,
+            "alpha_if_deleted": 0.787
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.465,
+            "sd": 0.743,
+            "pct_zero": 66,
+            "pct_three": 2.6,
+            "r_it": 0.474,
+            "lambda_poly": 0.627,
+            "alpha_if_deleted": 0.795
+          }
+        ]
+      }
+    },
+    "within_group_meta_alpha": {
+      "meta_reml": 0.8603,
+      "ci_low": 0.8423,
+      "ci_high": 0.8763,
+      "range_min": 0.8098,
+      "range_max": 0.8778,
+      "k_strata": 6,
+      "I2_pct": 96.7
+    },
+    "within_group_meta_omega": {
+      "meta_reml": 0.8639,
+      "ci_low": 0.8457,
+      "ci_high": 0.8799,
+      "range_min": 0.8122,
+      "range_max": 0.8819,
+      "k_strata": 6,
+      "I2_pct": 96.9
+    },
+    "within_group_meta_omega_ord": {
+      "meta_reml": 0.9191,
+      "ci_low": 0.8926,
+      "ci_high": 0.9391,
+      "range_min": 0.8527,
+      "range_max": 0.9448,
+      "k_strata": 6,
+      "I2_pct": 99.4
+    }
+  },
+  "gad7": {
+    "by_stratum": {
+      "NHIS_US_ES": {
+        "stratum_id": "NHIS_US_ES",
+        "label": "EE. UU. Español Estricto (NHIS 2019-2025, CAPI)",
+        "country": "US_ES",
+        "mode": "CAPI_interview",
+        "n": 2323,
+        "k": 7,
+        "alpha": 0.8924,
+        "alpha_ci_low": 0.8726,
+        "alpha_ci_high": 0.9079,
+        "omega": 0.8943,
+        "alpha_ordinal": 0.9519,
+        "omega_ordinal": 0.9524,
+        "mean_total": 1.449,
+        "sd_total": 3.126,
+        "pct_zero_total": 64.66,
+        "pct_ge10": 3.44,
+        "items": [
+          {
+            "item": "GAD1",
+            "mean": 0.231,
+            "sd": 0.601,
+            "pct_zero": 83.5,
+            "pct_three": 2.5,
+            "r_it": 0.733,
+            "lambda_poly": 0.887,
+            "alpha_if_deleted": 0.871
+          },
+          {
+            "item": "GAD2",
+            "mean": 0.164,
+            "sd": 0.538,
+            "pct_zero": 89.1,
+            "pct_three": 2.1,
+            "r_it": 0.687,
+            "lambda_poly": 0.865,
+            "alpha_if_deleted": 0.877
+          },
+          {
+            "item": "GAD3",
+            "mean": 0.285,
+            "sd": 0.647,
+            "pct_zero": 79.4,
+            "pct_three": 2.9,
+            "r_it": 0.749,
+            "lambda_poly": 0.898,
+            "alpha_if_deleted": 0.87
+          },
+          {
+            "item": "GAD4",
+            "mean": 0.207,
+            "sd": 0.584,
+            "pct_zero": 85.6,
+            "pct_three": 2.5,
+            "r_it": 0.739,
+            "lambda_poly": 0.901,
+            "alpha_if_deleted": 0.871
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.132,
+            "sd": 0.482,
+            "pct_zero": 91,
+            "pct_three": 1.6,
+            "r_it": 0.693,
+            "lambda_poly": 0.886,
+            "alpha_if_deleted": 0.878
+          },
+          {
+            "item": "GAD6",
+            "mean": 0.239,
+            "sd": 0.584,
+            "pct_zero": 82,
+            "pct_three": 2,
+            "r_it": 0.601,
+            "lambda_poly": 0.764,
+            "alpha_if_deleted": 0.887
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.19,
+            "sd": 0.561,
+            "pct_zero": 86.7,
+            "pct_three": 2.2,
+            "r_it": 0.646,
+            "lambda_poly": 0.816,
+            "alpha_if_deleted": 0.882
+          }
+        ]
+      },
+      "NHIS_US_HISP": {
+        "stratum_id": "NHIS_US_HISP",
+        "label": "EE. UU. Hispanos Extendido (NHIS 2019-2025, CAPI)",
+        "country": "US_HISP",
+        "mode": "CAPI_interview",
+        "n": 11100,
+        "k": 7,
+        "alpha": 0.9016,
+        "alpha_ci_low": 0.8961,
+        "alpha_ci_high": 0.9068,
+        "omega": 0.9024,
+        "alpha_ordinal": 0.9532,
+        "omega_ordinal": 0.9537,
+        "mean_total": 1.998,
+        "sd_total": 3.725,
+        "pct_zero_total": 57.47,
+        "pct_ge10": 5.77,
+        "items": [
+          {
+            "item": "GAD1",
+            "mean": 0.318,
+            "sd": 0.69,
+            "pct_zero": 77.8,
+            "pct_three": 3.4,
+            "r_it": 0.752,
+            "lambda_poly": 0.89,
+            "alpha_if_deleted": 0.882
+          },
+          {
+            "item": "GAD2",
+            "mean": 0.257,
+            "sd": 0.667,
+            "pct_zero": 83.4,
+            "pct_three": 3.5,
+            "r_it": 0.778,
+            "lambda_poly": 0.919,
+            "alpha_if_deleted": 0.879
+          },
+          {
+            "item": "GAD3",
+            "mean": 0.371,
+            "sd": 0.744,
+            "pct_zero": 74.5,
+            "pct_three": 4.4,
+            "r_it": 0.783,
+            "lambda_poly": 0.913,
+            "alpha_if_deleted": 0.878
+          },
+          {
+            "item": "GAD4",
+            "mean": 0.311,
+            "sd": 0.709,
+            "pct_zero": 79.4,
+            "pct_three": 3.9,
+            "r_it": 0.746,
+            "lambda_poly": 0.886,
+            "alpha_if_deleted": 0.883
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.187,
+            "sd": 0.581,
+            "pct_zero": 87.9,
+            "pct_three": 2.5,
+            "r_it": 0.653,
+            "lambda_poly": 0.839,
+            "alpha_if_deleted": 0.894
+          },
+          {
+            "item": "GAD6",
+            "mean": 0.335,
+            "sd": 0.691,
+            "pct_zero": 76,
+            "pct_three": 3.2,
+            "r_it": 0.618,
+            "lambda_poly": 0.775,
+            "alpha_if_deleted": 0.898
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.218,
+            "sd": 0.602,
+            "pct_zero": 85.1,
+            "pct_three": 2.6,
+            "r_it": 0.646,
+            "lambda_poly": 0.818,
+            "alpha_if_deleted": 0.894
+          }
+        ]
+      },
+      "CALI_ADULT": {
+        "stratum_id": "CALI_ADULT",
+        "label": "Colombia Adultos (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 1270,
+        "k": 7,
+        "alpha": 0.8899,
+        "alpha_ci_low": 0.8785,
+        "alpha_ci_high": 0.9005,
+        "omega": 0.8911,
+        "alpha_ordinal": 0.9272,
+        "omega_ordinal": 0.9278,
+        "mean_total": 5.446,
+        "sd_total": 5.616,
+        "pct_zero_total": 23.39,
+        "pct_ge10": 22.05,
+        "items": [
+          {
+            "item": "GAD1",
+            "mean": 0.857,
+            "sd": 1.046,
+            "pct_zero": 51.3,
+            "pct_three": 11.6,
+            "r_it": 0.696,
+            "lambda_poly": 0.804,
+            "alpha_if_deleted": 0.873
+          },
+          {
+            "item": "GAD2",
+            "mean": 0.659,
+            "sd": 0.977,
+            "pct_zero": 62.1,
+            "pct_three": 8.4,
+            "r_it": 0.671,
+            "lambda_poly": 0.799,
+            "alpha_if_deleted": 0.876
+          },
+          {
+            "item": "GAD3",
+            "mean": 0.822,
+            "sd": 1.032,
+            "pct_zero": 52.9,
+            "pct_three": 10.8,
+            "r_it": 0.755,
+            "lambda_poly": 0.872,
+            "alpha_if_deleted": 0.865
+          },
+          {
+            "item": "GAD4",
+            "mean": 0.683,
+            "sd": 0.998,
+            "pct_zero": 61.6,
+            "pct_three": 9.1,
+            "r_it": 0.728,
+            "lambda_poly": 0.858,
+            "alpha_if_deleted": 0.869
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.844,
+            "sd": 1.072,
+            "pct_zero": 54,
+            "pct_three": 12.4,
+            "r_it": 0.699,
+            "lambda_poly": 0.82,
+            "alpha_if_deleted": 0.872
+          },
+          {
+            "item": "GAD6",
+            "mean": 0.809,
+            "sd": 1.045,
+            "pct_zero": 54.3,
+            "pct_three": 11.6,
+            "r_it": 0.643,
+            "lambda_poly": 0.753,
+            "alpha_if_deleted": 0.879
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.772,
+            "sd": 1.063,
+            "pct_zero": 58.6,
+            "pct_three": 11.9,
+            "r_it": 0.608,
+            "lambda_poly": 0.719,
+            "alpha_if_deleted": 0.883
+          }
+        ]
+      },
+      "CALI_UNIV": {
+        "stratum_id": "CALI_UNIV",
+        "label": "Colombia Universitarios (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 2992,
+        "k": 7,
+        "alpha": 0.867,
+        "alpha_ci_low": 0.8588,
+        "alpha_ci_high": 0.8745,
+        "omega": 0.87,
+        "alpha_ordinal": 0.8976,
+        "omega_ordinal": 0.8994,
+        "mean_total": 7.834,
+        "sd_total": 4.918,
+        "pct_zero_total": 3.61,
+        "pct_ge10": 32.22,
+        "items": [
+          {
+            "item": "GAD1",
+            "mean": 1.214,
+            "sd": 0.903,
+            "pct_zero": 20.1,
+            "pct_three": 12.3,
+            "r_it": 0.69,
+            "lambda_poly": 0.804,
+            "alpha_if_deleted": 0.842
+          },
+          {
+            "item": "GAD2",
+            "mean": 1.008,
+            "sd": 0.929,
+            "pct_zero": 33.9,
+            "pct_three": 8.8,
+            "r_it": 0.631,
+            "lambda_poly": 0.748,
+            "alpha_if_deleted": 0.849
+          },
+          {
+            "item": "GAD3",
+            "mean": 1.267,
+            "sd": 0.895,
+            "pct_zero": 17.9,
+            "pct_three": 12.4,
+            "r_it": 0.73,
+            "lambda_poly": 0.845,
+            "alpha_if_deleted": 0.837
+          },
+          {
+            "item": "GAD4",
+            "mean": 1.182,
+            "sd": 0.94,
+            "pct_zero": 24.3,
+            "pct_three": 12.4,
+            "r_it": 0.716,
+            "lambda_poly": 0.831,
+            "alpha_if_deleted": 0.838
+          },
+          {
+            "item": "GAD5",
+            "mean": 1.059,
+            "sd": 0.991,
+            "pct_zero": 34,
+            "pct_three": 12.3,
+            "r_it": 0.611,
+            "lambda_poly": 0.71,
+            "alpha_if_deleted": 0.852
+          },
+          {
+            "item": "GAD6",
+            "mean": 1.092,
+            "sd": 0.91,
+            "pct_zero": 27.2,
+            "pct_three": 10,
+            "r_it": 0.528,
+            "lambda_poly": 0.602,
+            "alpha_if_deleted": 0.863
+          },
+          {
+            "item": "GAD7",
+            "mean": 1.012,
+            "sd": 1.02,
+            "pct_zero": 38.6,
+            "pct_three": 12.8,
+            "r_it": 0.59,
+            "lambda_poly": 0.686,
+            "alpha_if_deleted": 0.856
+          }
+        ]
+      },
+      "MX_MED": {
+        "stratum_id": "MX_MED",
+        "label": "México Estudiantes Medicina (Autoinforme)",
+        "country": "MX",
+        "mode": "Self_report",
+        "n": 765,
+        "k": 7,
+        "alpha": 0.8857,
+        "alpha_ci_low": 0.8711,
+        "alpha_ci_high": 0.8986,
+        "omega": 0.8854,
+        "alpha_ordinal": 0.9127,
+        "omega_ordinal": 0.9154,
+        "mean_total": 6.855,
+        "sd_total": 4.697,
+        "pct_zero_total": 4.58,
+        "pct_ge10": 24.58,
+        "items": [
+          {
+            "item": "GAD1",
+            "mean": 1.199,
+            "sd": 0.865,
+            "pct_zero": 19,
+            "pct_three": 10.5,
+            "r_it": 0.739,
+            "lambda_poly": 0.846,
+            "alpha_if_deleted": 0.861
+          },
+          {
+            "item": "GAD2",
+            "mean": 1.059,
+            "sd": 0.946,
+            "pct_zero": 31.9,
+            "pct_three": 10.1,
+            "r_it": 0.804,
+            "lambda_poly": 0.919,
+            "alpha_if_deleted": 0.852
+          },
+          {
+            "item": "GAD3",
+            "mean": 1.136,
+            "sd": 0.914,
+            "pct_zero": 26.1,
+            "pct_three": 9.7,
+            "r_it": 0.763,
+            "lambda_poly": 0.866,
+            "alpha_if_deleted": 0.858
+          },
+          {
+            "item": "GAD4",
+            "mean": 1.068,
+            "sd": 0.852,
+            "pct_zero": 25.9,
+            "pct_three": 7.2,
+            "r_it": 0.718,
+            "lambda_poly": 0.812,
+            "alpha_if_deleted": 0.864
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.796,
+            "sd": 0.858,
+            "pct_zero": 44.2,
+            "pct_three": 4.8,
+            "r_it": 0.53,
+            "lambda_poly": 0.616,
+            "alpha_if_deleted": 0.886
+          },
+          {
+            "item": "GAD6",
+            "mean": 1.001,
+            "sd": 0.851,
+            "pct_zero": 29.2,
+            "pct_three": 6.9,
+            "r_it": 0.595,
+            "lambda_poly": 0.674,
+            "alpha_if_deleted": 0.879
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.596,
+            "sd": 0.806,
+            "pct_zero": 56.5,
+            "pct_three": 4.3,
+            "r_it": 0.585,
+            "lambda_poly": 0.689,
+            "alpha_if_deleted": 0.88
+          }
+        ]
+      }
+    },
+    "within_group_meta_alpha": {
+      "meta_reml": 0.8839,
+      "ci_low": 0.8717,
+      "ci_high": 0.8949,
+      "range_min": 0.867,
+      "range_max": 0.8924,
+      "k_strata": 4,
+      "I2_pct": 86.5
+    },
+    "within_group_meta_omega": {
+      "meta_reml": 0.8853,
+      "ci_low": 0.8738,
+      "ci_high": 0.8959,
+      "range_min": 0.87,
+      "range_max": 0.8943,
+      "k_strata": 4,
+      "I2_pct": 85.4
+    },
+    "within_group_meta_omega_ord": {
+      "meta_reml": 0.9265,
+      "ci_low": 0.8992,
+      "ci_high": 0.9464,
+      "range_min": 0.8994,
+      "range_max": 0.9524,
+      "k_strata": 4,
+      "I2_pct": 98.7
+    }
+  },
+  "phq_ads16": {
+    "by_stratum": {
+      "CALI_ADULT": {
+        "stratum_id": "CALI_ADULT",
+        "label": "Colombia Adultos (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 1270,
+        "k": 16,
+        "alpha": 0.9311,
+        "alpha_ci_low": 0.924,
+        "alpha_ci_high": 0.9372,
+        "omega": 0.9326,
+        "alpha_ordinal": 0.9569,
+        "omega_ordinal": 0.9573,
+        "mean_total": 11.302,
+        "sd_total": 11.148,
+        "pct_zero_total": 12.68,
+        "pct_ge10": 42.2,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.627,
+            "sd": 0.929,
+            "pct_zero": 61.9,
+            "pct_three": 6.9,
+            "r_it": 0.659,
+            "lambda_poly": 0.756,
+            "alpha_if_deleted": 0.927
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.644,
+            "sd": 0.952,
+            "pct_zero": 62,
+            "pct_three": 7.4,
+            "r_it": 0.754,
+            "lambda_poly": 0.854,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.906,
+            "sd": 1.135,
+            "pct_zero": 54,
+            "pct_three": 15.4,
+            "r_it": 0.552,
+            "lambda_poly": 0.65,
+            "alpha_if_deleted": 0.93
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.033,
+            "sd": 1.068,
+            "pct_zero": 42,
+            "pct_three": 13.4,
+            "r_it": 0.626,
+            "lambda_poly": 0.711,
+            "alpha_if_deleted": 0.928
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.739,
+            "sd": 1.048,
+            "pct_zero": 60.8,
+            "pct_three": 10.6,
+            "r_it": 0.557,
+            "lambda_poly": 0.656,
+            "alpha_if_deleted": 0.929
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.553,
+            "sd": 0.928,
+            "pct_zero": 68.2,
+            "pct_three": 7.2,
+            "r_it": 0.725,
+            "lambda_poly": 0.843,
+            "alpha_if_deleted": 0.925
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.639,
+            "sd": 0.967,
+            "pct_zero": 63.6,
+            "pct_three": 7.6,
+            "r_it": 0.71,
+            "lambda_poly": 0.822,
+            "alpha_if_deleted": 0.925
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.459,
+            "sd": 0.859,
+            "pct_zero": 73,
+            "pct_three": 5.5,
+            "r_it": 0.623,
+            "lambda_poly": 0.757,
+            "alpha_if_deleted": 0.928
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.255,
+            "sd": 0.691,
+            "pct_zero": 85.4,
+            "pct_three": 3.5,
+            "r_it": 0.51,
+            "lambda_poly": 0.721,
+            "alpha_if_deleted": 0.93
+          },
+          {
+            "item": "GAD1",
+            "mean": 0.857,
+            "sd": 1.046,
+            "pct_zero": 51.3,
+            "pct_three": 11.6,
+            "r_it": 0.681,
+            "lambda_poly": 0.766,
+            "alpha_if_deleted": 0.926
+          },
+          {
+            "item": "GAD2",
+            "mean": 0.659,
+            "sd": 0.977,
+            "pct_zero": 62.1,
+            "pct_three": 8.4,
+            "r_it": 0.648,
+            "lambda_poly": 0.751,
+            "alpha_if_deleted": 0.927
+          },
+          {
+            "item": "GAD3",
+            "mean": 0.822,
+            "sd": 1.032,
+            "pct_zero": 52.9,
+            "pct_three": 10.8,
+            "r_it": 0.725,
+            "lambda_poly": 0.812,
+            "alpha_if_deleted": 0.925
+          },
+          {
+            "item": "GAD4",
+            "mean": 0.683,
+            "sd": 0.998,
+            "pct_zero": 61.6,
+            "pct_three": 9.1,
+            "r_it": 0.723,
+            "lambda_poly": 0.827,
+            "alpha_if_deleted": 0.925
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.844,
+            "sd": 1.072,
+            "pct_zero": 54,
+            "pct_three": 12.4,
+            "r_it": 0.7,
+            "lambda_poly": 0.797,
+            "alpha_if_deleted": 0.926
+          },
+          {
+            "item": "GAD6",
+            "mean": 0.809,
+            "sd": 1.045,
+            "pct_zero": 54.3,
+            "pct_three": 11.6,
+            "r_it": 0.661,
+            "lambda_poly": 0.754,
+            "alpha_if_deleted": 0.927
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.772,
+            "sd": 1.063,
+            "pct_zero": 58.6,
+            "pct_three": 11.9,
+            "r_it": 0.622,
+            "lambda_poly": 0.722,
+            "alpha_if_deleted": 0.928
+          }
+        ]
+      },
+      "CALI_UNIV": {
+        "stratum_id": "CALI_UNIV",
+        "label": "Colombia Universitarios (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 2992,
+        "k": 16,
+        "alpha": 0.9211,
+        "alpha_ci_low": 0.9165,
+        "alpha_ci_high": 0.9253,
+        "omega": 0.9223,
+        "alpha_ordinal": 0.9411,
+        "omega_ordinal": 0.9415,
+        "mean_total": 16.814,
+        "sd_total": 10.431,
+        "pct_zero_total": 1.34,
+        "pct_ge10": 71.52,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 1.028,
+            "sd": 0.919,
+            "pct_zero": 31.8,
+            "pct_three": 9.2,
+            "r_it": 0.59,
+            "lambda_poly": 0.66,
+            "alpha_if_deleted": 0.917
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.942,
+            "sd": 0.948,
+            "pct_zero": 38.7,
+            "pct_three": 9.3,
+            "r_it": 0.729,
+            "lambda_poly": 0.82,
+            "alpha_if_deleted": 0.913
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.211,
+            "sd": 1.092,
+            "pct_zero": 33.1,
+            "pct_three": 18.2,
+            "r_it": 0.546,
+            "lambda_poly": 0.611,
+            "alpha_if_deleted": 0.919
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.465,
+            "sd": 0.962,
+            "pct_zero": 14.2,
+            "pct_three": 19.6,
+            "r_it": 0.642,
+            "lambda_poly": 0.712,
+            "alpha_if_deleted": 0.916
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.1,
+            "sd": 1.074,
+            "pct_zero": 37.5,
+            "pct_three": 15.6,
+            "r_it": 0.607,
+            "lambda_poly": 0.676,
+            "alpha_if_deleted": 0.917
+          },
+          {
+            "item": "PHQ6",
+            "mean": 1.081,
+            "sd": 1.068,
+            "pct_zero": 38.3,
+            "pct_three": 15.1,
+            "r_it": 0.678,
+            "lambda_poly": 0.765,
+            "alpha_if_deleted": 0.915
+          },
+          {
+            "item": "PHQ7",
+            "mean": 1.035,
+            "sd": 1.002,
+            "pct_zero": 36.4,
+            "pct_three": 12,
+            "r_it": 0.634,
+            "lambda_poly": 0.708,
+            "alpha_if_deleted": 0.916
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.682,
+            "sd": 0.897,
+            "pct_zero": 55,
+            "pct_three": 6.1,
+            "r_it": 0.591,
+            "lambda_poly": 0.683,
+            "alpha_if_deleted": 0.917
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.435,
+            "sd": 0.819,
+            "pct_zero": 72.4,
+            "pct_three": 5.3,
+            "r_it": 0.549,
+            "lambda_poly": 0.705,
+            "alpha_if_deleted": 0.918
+          },
+          {
+            "item": "GAD1",
+            "mean": 1.214,
+            "sd": 0.903,
+            "pct_zero": 20.1,
+            "pct_three": 12.3,
+            "r_it": 0.658,
+            "lambda_poly": 0.738,
+            "alpha_if_deleted": 0.915
+          },
+          {
+            "item": "GAD2",
+            "mean": 1.008,
+            "sd": 0.929,
+            "pct_zero": 33.9,
+            "pct_three": 8.8,
+            "r_it": 0.602,
+            "lambda_poly": 0.692,
+            "alpha_if_deleted": 0.917
+          },
+          {
+            "item": "GAD3",
+            "mean": 1.267,
+            "sd": 0.895,
+            "pct_zero": 17.9,
+            "pct_three": 12.4,
+            "r_it": 0.693,
+            "lambda_poly": 0.772,
+            "alpha_if_deleted": 0.914
+          },
+          {
+            "item": "GAD4",
+            "mean": 1.182,
+            "sd": 0.94,
+            "pct_zero": 24.3,
+            "pct_three": 12.4,
+            "r_it": 0.705,
+            "lambda_poly": 0.789,
+            "alpha_if_deleted": 0.914
+          },
+          {
+            "item": "GAD5",
+            "mean": 1.059,
+            "sd": 0.991,
+            "pct_zero": 34,
+            "pct_three": 12.3,
+            "r_it": 0.615,
+            "lambda_poly": 0.691,
+            "alpha_if_deleted": 0.916
+          },
+          {
+            "item": "GAD6",
+            "mean": 1.092,
+            "sd": 0.91,
+            "pct_zero": 27.2,
+            "pct_three": 10,
+            "r_it": 0.546,
+            "lambda_poly": 0.611,
+            "alpha_if_deleted": 0.918
+          },
+          {
+            "item": "GAD7",
+            "mean": 1.012,
+            "sd": 1.02,
+            "pct_zero": 38.6,
+            "pct_three": 12.8,
+            "r_it": 0.598,
+            "lambda_poly": 0.679,
+            "alpha_if_deleted": 0.917
+          }
+        ]
+      },
+      "MX_MED": {
+        "stratum_id": "MX_MED",
+        "label": "México Estudiantes Medicina (Autoinforme)",
+        "country": "MX",
+        "mode": "Self_report",
+        "n": 765,
+        "k": 16,
+        "alpha": 0.9024,
+        "alpha_ci_low": 0.8899,
+        "alpha_ci_high": 0.9132,
+        "omega": 0.8993,
+        "alpha_ordinal": 0.9277,
+        "omega_ordinal": 0.9288,
+        "mean_total": 13.999,
+        "sd_total": 8.358,
+        "pct_zero_total": 1.18,
+        "pct_ge10": 66.54,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.94,
+            "sd": 0.71,
+            "pct_zero": 24.8,
+            "pct_three": 3.5,
+            "r_it": 0.438,
+            "lambda_poly": 0.527,
+            "alpha_if_deleted": 0.901
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.746,
+            "sd": 0.726,
+            "pct_zero": 39.1,
+            "pct_three": 3.1,
+            "r_it": 0.623,
+            "lambda_poly": 0.73,
+            "alpha_if_deleted": 0.895
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.059,
+            "sd": 0.944,
+            "pct_zero": 31.6,
+            "pct_three": 10.1,
+            "r_it": 0.489,
+            "lambda_poly": 0.532,
+            "alpha_if_deleted": 0.9
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.311,
+            "sd": 0.796,
+            "pct_zero": 10.8,
+            "pct_three": 10.1,
+            "r_it": 0.558,
+            "lambda_poly": 0.613,
+            "alpha_if_deleted": 0.897
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.044,
+            "sd": 0.911,
+            "pct_zero": 31.1,
+            "pct_three": 8.2,
+            "r_it": 0.503,
+            "lambda_poly": 0.552,
+            "alpha_if_deleted": 0.899
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.782,
+            "sd": 0.838,
+            "pct_zero": 43,
+            "pct_three": 5.4,
+            "r_it": 0.605,
+            "lambda_poly": 0.702,
+            "alpha_if_deleted": 0.895
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.685,
+            "sd": 0.802,
+            "pct_zero": 49.2,
+            "pct_three": 3.7,
+            "r_it": 0.525,
+            "lambda_poly": 0.596,
+            "alpha_if_deleted": 0.898
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.465,
+            "sd": 0.743,
+            "pct_zero": 66,
+            "pct_three": 2.6,
+            "r_it": 0.506,
+            "lambda_poly": 0.624,
+            "alpha_if_deleted": 0.899
+          },
+          {
+            "item": "PHQ9",
+            "mean": 0.111,
+            "sd": 0.402,
+            "pct_zero": 91.5,
+            "pct_three": 0.5,
+            "r_it": 0.334,
+            "lambda_poly": 0.601,
+            "alpha_if_deleted": 0.903
+          },
+          {
+            "item": "GAD1",
+            "mean": 1.199,
+            "sd": 0.865,
+            "pct_zero": 19,
+            "pct_three": 10.5,
+            "r_it": 0.692,
+            "lambda_poly": 0.781,
+            "alpha_if_deleted": 0.892
+          },
+          {
+            "item": "GAD2",
+            "mean": 1.059,
+            "sd": 0.946,
+            "pct_zero": 31.9,
+            "pct_three": 10.1,
+            "r_it": 0.754,
+            "lambda_poly": 0.85,
+            "alpha_if_deleted": 0.889
+          },
+          {
+            "item": "GAD3",
+            "mean": 1.136,
+            "sd": 0.914,
+            "pct_zero": 26.1,
+            "pct_three": 9.7,
+            "r_it": 0.697,
+            "lambda_poly": 0.787,
+            "alpha_if_deleted": 0.892
+          },
+          {
+            "item": "GAD4",
+            "mean": 1.068,
+            "sd": 0.852,
+            "pct_zero": 25.9,
+            "pct_three": 7.2,
+            "r_it": 0.687,
+            "lambda_poly": 0.776,
+            "alpha_if_deleted": 0.892
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.796,
+            "sd": 0.858,
+            "pct_zero": 44.2,
+            "pct_three": 4.8,
+            "r_it": 0.548,
+            "lambda_poly": 0.634,
+            "alpha_if_deleted": 0.897
+          },
+          {
+            "item": "GAD6",
+            "mean": 1.001,
+            "sd": 0.851,
+            "pct_zero": 29.2,
+            "pct_three": 6.9,
+            "r_it": 0.6,
+            "lambda_poly": 0.677,
+            "alpha_if_deleted": 0.896
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.596,
+            "sd": 0.806,
+            "pct_zero": 56.5,
+            "pct_three": 4.3,
+            "r_it": 0.587,
+            "lambda_poly": 0.693,
+            "alpha_if_deleted": 0.896
+          }
+        ]
+      }
+    },
+    "within_group_meta_alpha": {
+      "meta_reml": 0.9193,
+      "ci_low": 0.9019,
+      "ci_high": 0.9335,
+      "range_min": 0.9024,
+      "range_max": 0.9311,
+      "k_strata": 3,
+      "I2_pct": 94.8
+    },
+    "within_group_meta_omega": {
+      "meta_reml": 0.9194,
+      "ci_low": 0.8989,
+      "ci_high": 0.9358,
+      "range_min": 0.8993,
+      "range_max": 0.9326,
+      "k_strata": 3,
+      "I2_pct": 96.2
+    },
+    "within_group_meta_omega_ord": {
+      "meta_reml": 0.9438,
+      "ci_low": 0.9249,
+      "ci_high": 0.958,
+      "range_min": 0.9288,
+      "range_max": 0.9573,
+      "k_strata": 3,
+      "I2_pct": 97.7
+    }
+  },
+  "phq_ads15": {
+    "by_stratum": {
+      "NHIS_US_ES": {
+        "stratum_id": "NHIS_US_ES",
+        "label": "EE. UU. Español Estricto (NHIS 2019-2025, CAPI)",
+        "country": "US_ES",
+        "mode": "CAPI_interview",
+        "n": 2323,
+        "k": 15,
+        "alpha": 0.9278,
+        "alpha_ci_low": 0.9161,
+        "alpha_ci_high": 0.9369,
+        "omega": 0.9311,
+        "alpha_ordinal": 0.9704,
+        "omega_ordinal": 0.9706,
+        "mean_total": 3.337,
+        "sd_total": 6.285,
+        "pct_zero_total": 48.13,
+        "pct_ge10": 11.02,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.244,
+            "sd": 0.618,
+            "pct_zero": 82.8,
+            "pct_three": 2.6,
+            "r_it": 0.638,
+            "lambda_poly": 0.806,
+            "alpha_if_deleted": 0.923
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.22,
+            "sd": 0.591,
+            "pct_zero": 84.6,
+            "pct_three": 2.2,
+            "r_it": 0.719,
+            "lambda_poly": 0.872,
+            "alpha_if_deleted": 0.921
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.336,
+            "sd": 0.765,
+            "pct_zero": 79.5,
+            "pct_three": 5,
+            "r_it": 0.617,
+            "lambda_poly": 0.78,
+            "alpha_if_deleted": 0.925
+          },
+          {
+            "item": "PHQ4",
+            "mean": 0.478,
+            "sd": 0.783,
+            "pct_zero": 65.5,
+            "pct_three": 4.9,
+            "r_it": 0.648,
+            "lambda_poly": 0.782,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.226,
+            "sd": 0.629,
+            "pct_zero": 85.3,
+            "pct_three": 3.1,
+            "r_it": 0.631,
+            "lambda_poly": 0.791,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.141,
+            "sd": 0.48,
+            "pct_zero": 89.8,
+            "pct_three": 1.5,
+            "r_it": 0.645,
+            "lambda_poly": 0.837,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.141,
+            "sd": 0.503,
+            "pct_zero": 90.6,
+            "pct_three": 1.9,
+            "r_it": 0.621,
+            "lambda_poly": 0.834,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.101,
+            "sd": 0.435,
+            "pct_zero": 93.4,
+            "pct_three": 1.4,
+            "r_it": 0.568,
+            "lambda_poly": 0.804,
+            "alpha_if_deleted": 0.926
+          },
+          {
+            "item": "GAD1",
+            "mean": 0.231,
+            "sd": 0.601,
+            "pct_zero": 83.5,
+            "pct_three": 2.5,
+            "r_it": 0.753,
+            "lambda_poly": 0.889,
+            "alpha_if_deleted": 0.92
+          },
+          {
+            "item": "GAD2",
+            "mean": 0.164,
+            "sd": 0.538,
+            "pct_zero": 89.1,
+            "pct_three": 2.1,
+            "r_it": 0.686,
+            "lambda_poly": 0.857,
+            "alpha_if_deleted": 0.922
+          },
+          {
+            "item": "GAD3",
+            "mean": 0.285,
+            "sd": 0.647,
+            "pct_zero": 79.4,
+            "pct_three": 2.9,
+            "r_it": 0.724,
+            "lambda_poly": 0.86,
+            "alpha_if_deleted": 0.921
+          },
+          {
+            "item": "GAD4",
+            "mean": 0.207,
+            "sd": 0.584,
+            "pct_zero": 85.6,
+            "pct_three": 2.5,
+            "r_it": 0.739,
+            "lambda_poly": 0.889,
+            "alpha_if_deleted": 0.921
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.132,
+            "sd": 0.482,
+            "pct_zero": 91,
+            "pct_three": 1.6,
+            "r_it": 0.683,
+            "lambda_poly": 0.871,
+            "alpha_if_deleted": 0.923
+          },
+          {
+            "item": "GAD6",
+            "mean": 0.239,
+            "sd": 0.584,
+            "pct_zero": 82,
+            "pct_three": 2,
+            "r_it": 0.608,
+            "lambda_poly": 0.757,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.19,
+            "sd": 0.561,
+            "pct_zero": 86.7,
+            "pct_three": 2.2,
+            "r_it": 0.642,
+            "lambda_poly": 0.796,
+            "alpha_if_deleted": 0.923
+          }
+        ]
+      },
+      "CALI_ADULT": {
+        "stratum_id": "CALI_ADULT",
+        "label": "Colombia Adultos (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 1270,
+        "k": 15,
+        "alpha": 0.9303,
+        "alpha_ci_low": 0.923,
+        "alpha_ci_high": 0.9364,
+        "omega": 0.9318,
+        "alpha_ordinal": 0.9549,
+        "omega_ordinal": 0.9553,
+        "mean_total": 11.047,
+        "sd_total": 10.78,
+        "pct_zero_total": 12.68,
+        "pct_ge10": 41.57,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.627,
+            "sd": 0.929,
+            "pct_zero": 61.9,
+            "pct_three": 6.9,
+            "r_it": 0.657,
+            "lambda_poly": 0.754,
+            "alpha_if_deleted": 0.926
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.644,
+            "sd": 0.952,
+            "pct_zero": 62,
+            "pct_three": 7.4,
+            "r_it": 0.753,
+            "lambda_poly": 0.853,
+            "alpha_if_deleted": 0.923
+          },
+          {
+            "item": "PHQ3",
+            "mean": 0.906,
+            "sd": 1.135,
+            "pct_zero": 54,
+            "pct_three": 15.4,
+            "r_it": 0.551,
+            "lambda_poly": 0.648,
+            "alpha_if_deleted": 0.929
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.033,
+            "sd": 1.068,
+            "pct_zero": 42,
+            "pct_three": 13.4,
+            "r_it": 0.628,
+            "lambda_poly": 0.715,
+            "alpha_if_deleted": 0.927
+          },
+          {
+            "item": "PHQ5",
+            "mean": 0.739,
+            "sd": 1.048,
+            "pct_zero": 60.8,
+            "pct_three": 10.6,
+            "r_it": 0.555,
+            "lambda_poly": 0.653,
+            "alpha_if_deleted": 0.929
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.553,
+            "sd": 0.928,
+            "pct_zero": 68.2,
+            "pct_three": 7.2,
+            "r_it": 0.717,
+            "lambda_poly": 0.836,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.639,
+            "sd": 0.967,
+            "pct_zero": 63.6,
+            "pct_three": 7.6,
+            "r_it": 0.705,
+            "lambda_poly": 0.817,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.459,
+            "sd": 0.859,
+            "pct_zero": 73,
+            "pct_three": 5.5,
+            "r_it": 0.615,
+            "lambda_poly": 0.749,
+            "alpha_if_deleted": 0.927
+          },
+          {
+            "item": "GAD1",
+            "mean": 0.857,
+            "sd": 1.046,
+            "pct_zero": 51.3,
+            "pct_three": 11.6,
+            "r_it": 0.684,
+            "lambda_poly": 0.772,
+            "alpha_if_deleted": 0.925
+          },
+          {
+            "item": "GAD2",
+            "mean": 0.659,
+            "sd": 0.977,
+            "pct_zero": 62.1,
+            "pct_three": 8.4,
+            "r_it": 0.65,
+            "lambda_poly": 0.754,
+            "alpha_if_deleted": 0.926
+          },
+          {
+            "item": "GAD3",
+            "mean": 0.822,
+            "sd": 1.032,
+            "pct_zero": 52.9,
+            "pct_three": 10.8,
+            "r_it": 0.727,
+            "lambda_poly": 0.818,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "GAD4",
+            "mean": 0.683,
+            "sd": 0.998,
+            "pct_zero": 61.6,
+            "pct_three": 9.1,
+            "r_it": 0.725,
+            "lambda_poly": 0.83,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.844,
+            "sd": 1.072,
+            "pct_zero": 54,
+            "pct_three": 12.4,
+            "r_it": 0.701,
+            "lambda_poly": 0.799,
+            "alpha_if_deleted": 0.924
+          },
+          {
+            "item": "GAD6",
+            "mean": 0.809,
+            "sd": 1.045,
+            "pct_zero": 54.3,
+            "pct_three": 11.6,
+            "r_it": 0.662,
+            "lambda_poly": 0.758,
+            "alpha_if_deleted": 0.926
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.772,
+            "sd": 1.063,
+            "pct_zero": 58.6,
+            "pct_three": 11.9,
+            "r_it": 0.621,
+            "lambda_poly": 0.722,
+            "alpha_if_deleted": 0.927
+          }
+        ]
+      },
+      "CALI_UNIV": {
+        "stratum_id": "CALI_UNIV",
+        "label": "Colombia Universitarios (Cali, Autoinforme)",
+        "country": "CO",
+        "mode": "Self_report",
+        "n": 2992,
+        "k": 15,
+        "alpha": 0.9183,
+        "alpha_ci_low": 0.9133,
+        "alpha_ci_high": 0.9227,
+        "omega": 0.9196,
+        "alpha_ordinal": 0.9375,
+        "omega_ordinal": 0.9379,
+        "mean_total": 16.378,
+        "sd_total": 9.959,
+        "pct_zero_total": 1.37,
+        "pct_ge10": 71.19,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 1.028,
+            "sd": 0.919,
+            "pct_zero": 31.8,
+            "pct_three": 9.2,
+            "r_it": 0.587,
+            "lambda_poly": 0.655,
+            "alpha_if_deleted": 0.914
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.942,
+            "sd": 0.948,
+            "pct_zero": 38.7,
+            "pct_three": 9.3,
+            "r_it": 0.719,
+            "lambda_poly": 0.808,
+            "alpha_if_deleted": 0.91
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.211,
+            "sd": 1.092,
+            "pct_zero": 33.1,
+            "pct_three": 18.2,
+            "r_it": 0.548,
+            "lambda_poly": 0.613,
+            "alpha_if_deleted": 0.916
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.465,
+            "sd": 0.962,
+            "pct_zero": 14.2,
+            "pct_three": 19.6,
+            "r_it": 0.643,
+            "lambda_poly": 0.713,
+            "alpha_if_deleted": 0.912
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.1,
+            "sd": 1.074,
+            "pct_zero": 37.5,
+            "pct_three": 15.6,
+            "r_it": 0.605,
+            "lambda_poly": 0.674,
+            "alpha_if_deleted": 0.914
+          },
+          {
+            "item": "PHQ6",
+            "mean": 1.081,
+            "sd": 1.068,
+            "pct_zero": 38.3,
+            "pct_three": 15.1,
+            "r_it": 0.666,
+            "lambda_poly": 0.749,
+            "alpha_if_deleted": 0.912
+          },
+          {
+            "item": "PHQ7",
+            "mean": 1.035,
+            "sd": 1.002,
+            "pct_zero": 36.4,
+            "pct_three": 12,
+            "r_it": 0.63,
+            "lambda_poly": 0.704,
+            "alpha_if_deleted": 0.913
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.682,
+            "sd": 0.897,
+            "pct_zero": 55,
+            "pct_three": 6.1,
+            "r_it": 0.587,
+            "lambda_poly": 0.681,
+            "alpha_if_deleted": 0.914
+          },
+          {
+            "item": "GAD1",
+            "mean": 1.214,
+            "sd": 0.903,
+            "pct_zero": 20.1,
+            "pct_three": 12.3,
+            "r_it": 0.661,
+            "lambda_poly": 0.746,
+            "alpha_if_deleted": 0.912
+          },
+          {
+            "item": "GAD2",
+            "mean": 1.008,
+            "sd": 0.929,
+            "pct_zero": 33.9,
+            "pct_three": 8.8,
+            "r_it": 0.605,
+            "lambda_poly": 0.697,
+            "alpha_if_deleted": 0.914
+          },
+          {
+            "item": "GAD3",
+            "mean": 1.267,
+            "sd": 0.895,
+            "pct_zero": 17.9,
+            "pct_three": 12.4,
+            "r_it": 0.696,
+            "lambda_poly": 0.78,
+            "alpha_if_deleted": 0.911
+          },
+          {
+            "item": "GAD4",
+            "mean": 1.182,
+            "sd": 0.94,
+            "pct_zero": 24.3,
+            "pct_three": 12.4,
+            "r_it": 0.709,
+            "lambda_poly": 0.797,
+            "alpha_if_deleted": 0.91
+          },
+          {
+            "item": "GAD5",
+            "mean": 1.059,
+            "sd": 0.991,
+            "pct_zero": 34,
+            "pct_three": 12.3,
+            "r_it": 0.619,
+            "lambda_poly": 0.699,
+            "alpha_if_deleted": 0.913
+          },
+          {
+            "item": "GAD6",
+            "mean": 1.092,
+            "sd": 0.91,
+            "pct_zero": 27.2,
+            "pct_three": 10,
+            "r_it": 0.547,
+            "lambda_poly": 0.612,
+            "alpha_if_deleted": 0.915
+          },
+          {
+            "item": "GAD7",
+            "mean": 1.012,
+            "sd": 1.02,
+            "pct_zero": 38.6,
+            "pct_three": 12.8,
+            "r_it": 0.596,
+            "lambda_poly": 0.678,
+            "alpha_if_deleted": 0.914
+          }
+        ]
+      },
+      "MX_MED": {
+        "stratum_id": "MX_MED",
+        "label": "México Estudiantes Medicina (Autoinforme)",
+        "country": "MX",
+        "mode": "Self_report",
+        "n": 765,
+        "k": 15,
+        "alpha": 0.9032,
+        "alpha_ci_low": 0.891,
+        "alpha_ci_high": 0.9135,
+        "omega": 0.9008,
+        "alpha_ordinal": 0.9249,
+        "omega_ordinal": 0.9261,
+        "mean_total": 13.888,
+        "sd_total": 8.215,
+        "pct_zero_total": 1.18,
+        "pct_ge10": 66.54,
+        "items": [
+          {
+            "item": "PHQ1",
+            "mean": 0.94,
+            "sd": 0.71,
+            "pct_zero": 24.8,
+            "pct_three": 3.5,
+            "r_it": 0.437,
+            "lambda_poly": 0.522,
+            "alpha_if_deleted": 0.902
+          },
+          {
+            "item": "PHQ2",
+            "mean": 0.746,
+            "sd": 0.726,
+            "pct_zero": 39.1,
+            "pct_three": 3.1,
+            "r_it": 0.614,
+            "lambda_poly": 0.713,
+            "alpha_if_deleted": 0.896
+          },
+          {
+            "item": "PHQ3",
+            "mean": 1.059,
+            "sd": 0.944,
+            "pct_zero": 31.6,
+            "pct_three": 10.1,
+            "r_it": 0.489,
+            "lambda_poly": 0.534,
+            "alpha_if_deleted": 0.901
+          },
+          {
+            "item": "PHQ4",
+            "mean": 1.311,
+            "sd": 0.796,
+            "pct_zero": 10.8,
+            "pct_three": 10.1,
+            "r_it": 0.559,
+            "lambda_poly": 0.619,
+            "alpha_if_deleted": 0.898
+          },
+          {
+            "item": "PHQ5",
+            "mean": 1.044,
+            "sd": 0.911,
+            "pct_zero": 31.1,
+            "pct_three": 8.2,
+            "r_it": 0.505,
+            "lambda_poly": 0.561,
+            "alpha_if_deleted": 0.9
+          },
+          {
+            "item": "PHQ6",
+            "mean": 0.782,
+            "sd": 0.838,
+            "pct_zero": 43,
+            "pct_three": 5.4,
+            "r_it": 0.596,
+            "lambda_poly": 0.678,
+            "alpha_if_deleted": 0.897
+          },
+          {
+            "item": "PHQ7",
+            "mean": 0.685,
+            "sd": 0.802,
+            "pct_zero": 49.2,
+            "pct_three": 3.7,
+            "r_it": 0.524,
+            "lambda_poly": 0.593,
+            "alpha_if_deleted": 0.899
+          },
+          {
+            "item": "PHQ8",
+            "mean": 0.465,
+            "sd": 0.743,
+            "pct_zero": 66,
+            "pct_three": 2.6,
+            "r_it": 0.504,
+            "lambda_poly": 0.618,
+            "alpha_if_deleted": 0.9
+          },
+          {
+            "item": "GAD1",
+            "mean": 1.199,
+            "sd": 0.865,
+            "pct_zero": 19,
+            "pct_three": 10.5,
+            "r_it": 0.695,
+            "lambda_poly": 0.791,
+            "alpha_if_deleted": 0.893
+          },
+          {
+            "item": "GAD2",
+            "mean": 1.059,
+            "sd": 0.946,
+            "pct_zero": 31.9,
+            "pct_three": 10.1,
+            "r_it": 0.756,
+            "lambda_poly": 0.86,
+            "alpha_if_deleted": 0.89
+          },
+          {
+            "item": "GAD3",
+            "mean": 1.136,
+            "sd": 0.914,
+            "pct_zero": 26.1,
+            "pct_three": 9.7,
+            "r_it": 0.7,
+            "lambda_poly": 0.793,
+            "alpha_if_deleted": 0.892
+          },
+          {
+            "item": "GAD4",
+            "mean": 1.068,
+            "sd": 0.852,
+            "pct_zero": 25.9,
+            "pct_three": 7.2,
+            "r_it": 0.69,
+            "lambda_poly": 0.786,
+            "alpha_if_deleted": 0.893
+          },
+          {
+            "item": "GAD5",
+            "mean": 0.796,
+            "sd": 0.858,
+            "pct_zero": 44.2,
+            "pct_three": 4.8,
+            "r_it": 0.549,
+            "lambda_poly": 0.638,
+            "alpha_if_deleted": 0.898
+          },
+          {
+            "item": "GAD6",
+            "mean": 1.001,
+            "sd": 0.851,
+            "pct_zero": 29.2,
+            "pct_three": 6.9,
+            "r_it": 0.601,
+            "lambda_poly": 0.681,
+            "alpha_if_deleted": 0.896
+          },
+          {
+            "item": "GAD7",
+            "mean": 0.596,
+            "sd": 0.806,
+            "pct_zero": 56.5,
+            "pct_three": 4.3,
+            "r_it": 0.583,
+            "lambda_poly": 0.685,
+            "alpha_if_deleted": 0.897
+          }
+        ]
+      }
+    },
+    "within_group_meta_alpha": {
+      "meta_reml": 0.9208,
+      "ci_low": 0.9089,
+      "ci_high": 0.9312,
+      "range_min": 0.9032,
+      "range_max": 0.9303,
+      "k_strata": 4,
+      "I2_pct": 93.8
+    },
+    "within_group_meta_omega": {
+      "meta_reml": 0.922,
+      "ci_low": 0.9077,
+      "ci_high": 0.934,
+      "range_min": 0.9008,
+      "range_max": 0.9318,
+      "k_strata": 4,
+      "I2_pct": 95.7
+    },
+    "within_group_meta_omega_ord": {
+      "meta_reml": 0.9505,
+      "ci_low": 0.9263,
+      "ci_high": 0.9667,
+      "range_min": 0.9261,
+      "range_max": 0.9706,
+      "k_strata": 4,
+      "I2_pct": 99.2
+    }
+  }
+}

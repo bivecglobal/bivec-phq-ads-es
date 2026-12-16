@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bivec-phq"
+version = "1.0.0"
+description = "Deterministic ROUND_HALF_UP psychometric scoring engine for PHQ-9, PHQ-8, GAD-7, PHQ-ADS, PROsetta PROMIS T, TRI-EAP, individualized Z_RCI, and WHO-5 crosswalk (BIVEC Open Lab)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Jaime Alexander Imbaquingo Castro", email = "investigacion@somosbivec.com"}
+]
+keywords = ["psychometrics", "PHQ-9", "GAD-7", "PHQ-8", "PHQ-ADS", "IRT", "RCI", "LOINC", "FHIR", "Spanish"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Medical Science Apps."
+]
+
+[project.urls]
+Homepage = "https://somosbivec.com/phq-gad/"
+Repository = "https://github.com/bivecglobal/bivec-phq-ads-es"

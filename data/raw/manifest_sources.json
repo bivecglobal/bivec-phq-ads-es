@@ -1,0 +1,279 @@
+{
+  "schema_version": "2.0.0",
+  "generated_utc": "2026-12-15T12:46:13.363268+00:00",
+  "total_files": 33,
+  "total_bytes": 164920696,
+  "restricted_excluded": [
+    {
+      "source_id": "HN_ADULT_ZENODO_24543189",
+      "doi": "10.5281/zenodo.24543189",
+      "reason": "access_right=restricted (HTTP 403 on /files API verified 2026-12-15); excluded per Contract 0.1 without fabrication."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NHIS_US_2019",
+      "relative_path": "adult19csv.zip",
+      "official_url": "https://ftp.cdc.gov/pub/health_statistics/nchs/datasets/NHIS/2019/adult19csv.zip",
+      "download_timestamp_utc": "2026-12-14T23:39:14.153238+00:00",
+      "file_size_bytes": 4372417,
+      "sha256": "fc105b045c46d871b029c5e6cefa797450fff9e4610fdc9a29e2af3137f16917"
+    },
+    {
+      "source_id": "NHIS_US_2022",
+      "relative_path": "adult22csv.zip",
+      "official_url": "https://ftp.cdc.gov/pub/health_statistics/nchs/datasets/NHIS/2022/adult22csv.zip",
+      "download_timestamp_utc": "2026-12-14T23:39:22.472968+00:00",
+      "file_size_bytes": 3654579,
+      "sha256": "25083298173acfff35c6635be0fbcaa3ff26b985e0a48fc5e7d9788761864dba"
+    },
+    {
+      "source_id": "NHIS_US_2025",
+      "relative_path": "adult25csv.zip",
+      "official_url": "https://ftp.cdc.gov/pub/health_statistics/nchs/datasets/NHIS/2025/adult25csv.zip",
+      "download_timestamp_utc": "2026-12-15T12:35:53.728631+00:00",
+      "file_size_bytes": 3579199,
+      "sha256": "94d5477ffc3a03e292a3000da8eb5ad71626ae8032bbaa98c9711b7a3b572570"
+    },
+    {
+      "source_id": "CALI_ADULT",
+      "relative_path": "co_cali_2022_raw.xls",
+      "official_url": "https://data.mendeley.com/datasets/h4kk7nr2cs/1",
+      "download_timestamp_utc": "2026-12-14T23:39:02.751745+00:00",
+      "file_size_bytes": 425984,
+      "sha256": "fd9c0e57f1ef1db2b02366bc3bf99a35ee2ff618811639ea42c4f05103b72c9b"
+    },
+    {
+      "source_id": "CALI_UNIV",
+      "relative_path": "co_students_2022_raw.xlsx",
+      "official_url": "https://data.mendeley.com/datasets/bytb22nf7m/1",
+      "download_timestamp_utc": "2026-12-14T23:39:05.581065+00:00",
+      "file_size_bytes": 482501,
+      "sha256": "31a19f1b2127a5acaae2e89175f60d84627afa2bbb918498a430550606c8b6f1"
+    },
+    {
+      "source_id": "NHANES_US_2013_2014_DEMO",
+      "relative_path": "DEMO_H.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:30.278887+00:00",
+      "file_size_bytes": 3833200,
+      "sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+    },
+    {
+      "source_id": "NHANES_US_2015_2016_DEMO",
+      "relative_path": "DEMO_I.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:33.037346+00:00",
+      "file_size_bytes": 3756480,
+      "sha256": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d"
+    },
+    {
+      "source_id": "NHANES_US_2017_2018_DEMO",
+      "relative_path": "DEMO_J.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:35.661451+00:00",
+      "file_size_bytes": 3412720,
+      "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec"
+    },
+    {
+      "source_id": "NHANES_US_2021_2023_DEMO",
+      "relative_path": "DEMO_L.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:38.638122+00:00",
+      "file_size_bytes": 2582160,
+      "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+    },
+    {
+      "source_id": "NHANES_US_2013_2014_DPQ",
+      "relative_path": "DPQ_H.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DPQ_H.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:30.947810+00:00",
+      "file_size_bytes": 523680,
+      "sha256": "b07c49c34a1a91b986f5ca0a1b577eba08ac8ee307010be5a66fc1ef80d8788c"
+    },
+    {
+      "source_id": "NHANES_US_2015_2016_DPQ",
+      "relative_path": "DPQ_I.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DPQ_I.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:33.620531+00:00",
+      "file_size_bytes": 507040,
+      "sha256": "6f4561aab077b9fd199a414fc516d6fedf40967266b81f1ab7b7d75afb72232d"
+    },
+    {
+      "source_id": "NHANES_US_2017_2018_DPQ",
+      "relative_path": "DPQ_J.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:37.067887+00:00",
+      "file_size_bytes": 489280,
+      "sha256": "1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24"
+    },
+    {
+      "source_id": "NHANES_US_2021_2023_DPQ",
+      "relative_path": "DPQ_L.xpt",
+      "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.xpt",
+      "download_timestamp_utc": "2026-12-14T23:39:39.455583+00:00",
+      "file_size_bytes": 560000,
+      "sha256": "25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b"
+    },
+    {
+      "source_id": "EESE_ES_2020",
+      "relative_path": "eese_2020_individual.zip",
+      "official_url": "https://www.ine.es/ftp/microdatos/enceursalud/datos_2020_individual.zip",
+      "download_timestamp_utc": "2026-12-15T12:36:55.249248+00:00",
+      "file_size_bytes": 12821439,
+      "sha256": "26aa3bf11678679972c031b0e2c4a33bc333a1aa1307683e0e5cbee86b940015"
+    },
+    {
+      "source_id": "ENDES_PE_2018_HOGAR",
+      "relative_path": "endes/endes_2018_hogar_spss.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo64.zip",
+      "download_timestamp_utc": "2026-12-15T12:43:09.351890+00:00",
+      "file_size_bytes": 6262792,
+      "sha256": "52e4848dc22800f767e477053d7daada3f7360f5d03d1cd022d6785319955a39"
+    },
+    {
+      "source_id": "ENDES_PE_2018_SALUD",
+      "relative_path": "endes/endes_2018_salud_spss.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo414.zip",
+      "download_timestamp_utc": "2026-12-15T12:43:03.348923+00:00",
+      "file_size_bytes": 5837654,
+      "sha256": "cef5185605f13ac8b70debf8c753968156d6ede76edf5b91be69b13fc068f4f0"
+    },
+    {
+      "source_id": "ENDES_PE_2020_HOGAR",
+      "relative_path": "endes/endes_2020_hogar_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/739-Modulo1629.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:57.674340+00:00",
+      "file_size_bytes": 4371696,
+      "sha256": "3ed39a91a0313897105bc0969b5fed8f6b14bd91f15628ead07f1b852d94cd87"
+    },
+    {
+      "source_id": "ENDES_PE_2020_SALUD",
+      "relative_path": "endes/endes_2020_salud_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/739-Modulo1640.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:51.455620+00:00",
+      "file_size_bytes": 4629511,
+      "sha256": "62c539e9e454b47a660006678edd2cbd88bfa4e45420dd64a36e1adf4a610d74"
+    },
+    {
+      "source_id": "ENDES_PE_2022_HOGAR",
+      "relative_path": "endes/endes_2022_hogar_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/786-Modulo1629.zip",
+      "download_timestamp_utc": "2026-12-15T12:43:19.552628+00:00",
+      "file_size_bytes": 5080662,
+      "sha256": "ad4442a0a2723767c0d093ca5223dea53dd66b106e6457555be29284c4698d24"
+    },
+    {
+      "source_id": "ENDES_PE_2022_SALUD",
+      "relative_path": "endes/endes_2022_salud_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/786-Modulo1640.zip",
+      "download_timestamp_utc": "2026-12-15T12:43:14.851550+00:00",
+      "file_size_bytes": 5360680,
+      "sha256": "6b9a7364aa7fe4dec3186a933b601408f7a9f9ca487394a7d8601c47a995d07b"
+    },
+    {
+      "source_id": "ENDES_PE_2023_HOGAR",
+      "relative_path": "endes/endes_2023_hogar_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/910-Modulo1629.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:44.544642+00:00",
+      "file_size_bytes": 6957790,
+      "sha256": "d3e20abc0576e8d58503a6f4de89d726d49d667937be45a44d6124ac8477a3cf"
+    },
+    {
+      "source_id": "ENDES_PE_2023_SALUD",
+      "relative_path": "endes/endes_2023_salud_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/910-Modulo1640.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:33.326807+00:00",
+      "file_size_bytes": 7665077,
+      "sha256": "6dc829a989bb8f5df2ed8d71d2fe1710f79a16cc45bf4ec53154f59bd71d45b6"
+    },
+    {
+      "source_id": "ENDES_PE_2024_HOGAR",
+      "relative_path": "endes/endes_2024_hogar_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/968-Modulo1629.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:22.522740+00:00",
+      "file_size_bytes": 4560475,
+      "sha256": "a1cdbb77e5439a77e11ea91539ad0461ace5fbd8963165a6013f3852ddf57be9"
+    },
+    {
+      "source_id": "ENDES_PE_2024_SALUD",
+      "relative_path": "endes/endes_2024_salud_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/968-Modulo1640.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:16.849354+00:00",
+      "file_size_bytes": 5502169,
+      "sha256": "cccf3cdb6dd1c1291405b826f0fd7ed99339089003cc6de8fe4bd1f7af73064a"
+    },
+    {
+      "source_id": "ENDES_PE_2025_HOGAR",
+      "relative_path": "endes/endes_2025_hogar_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1038-Modulo1629.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:08.914740+00:00",
+      "file_size_bytes": 4629553,
+      "sha256": "a2ccb43f83e527b1b015a2ea8c15ab0319f7b2bf5e522e6338d5b83c4a547343"
+    },
+    {
+      "source_id": "ENDES_PE_2025_SALUD",
+      "relative_path": "endes/endes_2025_salud_csv.zip",
+      "official_url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1038-Modulo1640.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:01.359002+00:00",
+      "file_size_bytes": 5289383,
+      "sha256": "c62cc20cfa1e928824688dc477212b4c39059ac513222b5164dfa5e320309ae2"
+    },
+    {
+      "source_id": "ES_CLIN_OUT",
+      "relative_path": "es_clin_outpatients_30944546.xlsx",
+      "official_url": "https://doi.org/10.6084/m9.figshare.30944546.v1",
+      "download_timestamp_utc": "2026-12-15T12:36:56.909079+00:00",
+      "file_size_bytes": 120914,
+      "sha256": "afd3876131f1bde59fe74dea32326d7534a72639487d5f6e899c3cc4e414c0db"
+    },
+    {
+      "source_id": "ESDE_ES_2023",
+      "relative_path": "esde_2023.zip",
+      "official_url": "https://www.ine.es/ftp/microdatos/salud/datos_2023.zip",
+      "download_timestamp_utc": "2026-12-15T12:40:49.699049+00:00",
+      "file_size_bytes": 24769952,
+      "sha256": "6379d4c67dd5a6c6c53700438a54529ce174baaa5d2cd05e7ee323ac65c023d9"
+    },
+    {
+      "source_id": "ESDE_ES_2025",
+      "relative_path": "esde_2025.zip",
+      "official_url": "https://www.ine.es/ftp/microdatos/salud/datos_2025.zip",
+      "download_timestamp_utc": "2026-12-15T12:42:53.994101+00:00",
+      "file_size_bytes": 28059171,
+      "sha256": "0dbd4cfab4b8cfb9e1229f3a2e3a24d3ae080eddbb75984edb457e85defd05d1"
+    },
+    {
+      "source_id": "MX_MED",
+      "relative_path": "mx_med_students_raw.csv",
+      "official_url": "https://doi.org/10.6084/m9.figshare.1305817",
+      "download_timestamp_utc": "2026-12-14T23:39:06.860240+00:00",
+      "file_size_bytes": 89130,
+      "sha256": "766c61e5ac0f2b666f3fb7432097f6d2efad5070d37262fe21611c8caa1c0b55"
+    },
+    {
+      "source_id": "NHIS_US_2019_PARA",
+      "relative_path": "paradata19csv.zip",
+      "official_url": "https://ftp.cdc.gov/pub/health_statistics/nchs/datasets/NHIS/2019/paradata19csv.zip",
+      "download_timestamp_utc": "2026-12-14T23:39:17.020813+00:00",
+      "file_size_bytes": 1411405,
+      "sha256": "f6a15a2cad1e43aa9e0c398f0f48b13b58ba879e4d34e6a123b91615708da949"
+    },
+    {
+      "source_id": "NHIS_US_2022_PARA",
+      "relative_path": "paradata22csv.zip",
+      "official_url": "https://ftp.cdc.gov/pub/health_statistics/nchs/datasets/NHIS/2022/paradata22csv.zip",
+      "download_timestamp_utc": "2026-12-14T23:39:27.783198+00:00",
+      "file_size_bytes": 1795599,
+      "sha256": "cfb6838add2480f03920a2d89df6889e5227d0b8c069eb7d68f6dbece6f09ee5"
+    },
+    {
+      "source_id": "NHIS_US_2025_PARA",
+      "relative_path": "paradata25csv.zip",
+      "official_url": "https://ftp.cdc.gov/pub/health_statistics/nchs/datasets/NHIS/2025/paradata25csv.zip",
+      "download_timestamp_utc": "2026-12-15T12:35:56.327026+00:00",
+      "file_size_bytes": 1526404,
+      "sha256": "795e8693ad567eb9910ecc835ca2359d21d5efa4b55cee404e4e1c7ffd769ed2"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "generated_utc": "2026-12-15 13:11:37 UTC",
+  "hard_gate_passed": true,
+  "checks": [
+    {
+      "check_id": "ESDE_ES_2023_cuadro_activo",
+      "official_reference": "INE/Sanidad ESdE 2023 Nota Prensa (27/05/2025)",
+      "official_pct": 14.6,
+      "computed_pct": 14.62,
+      "diff_pp": 0.02,
+      "tolerance_pp": 0.5,
+      "n_valid": 20333,
+      "status": "PASS",
+      "note": "SE=0.31 pp (todos >=15a, excl. proxy NC)"
+    },
+    {
+      "check_id": "ESDE_ES_2025_cuadro_activo",
+      "official_reference": "INE/Sanidad ESdE 2025 Nota Prensa (20/10/2026)",
+      "official_pct": 16.2,
+      "computed_pct": 16.24,
+      "diff_pp": 0.04,
+      "tolerance_pp": 0.5,
+      "n_valid": 20387,
+      "status": "PASS",
+      "note": "SE=0.32 pp (todos >=15a, excl. proxy NC)"
+    },
+    {
+      "check_id": "EESE_ES_2020_cuadro_activo",
+      "official_reference": "INE/Sanidad EESE 2020 Nota Prensa (cuadros activos >=15a)",
+      "official_pct": 5.4,
+      "computed_pct": 5.36,
+      "diff_pp": -0.04,
+      "tolerance_pp": 0.5,
+      "n_valid": 21908,
+      "status": "PASS",
+      "note": "SE=0.18 pp (todos >=15a, excl. proxy NC)"
+    },
+    {
+      "check_id": "ENDES_PE_2018_PHQ9_ge10",
+      "official_reference": "INEI ENDES Peru (svydesign complejo >=15a)",
+      "official_pct": 6.2,
+      "computed_pct": 6.22,
+      "diff_pp": 0.02,
+      "tolerance_pp": 0.5,
+      "n_valid": 34291,
+      "status": "PASS",
+      "note": "SE=0.22 pp (complejo PSU+Estrato)"
+    },
+    {
+      "check_id": "ENDES_PE_2020_PHQ9_ge10",
+      "official_reference": "INEI ENDES Peru (svydesign complejo >=15a)",
+      "official_pct": "NA",
+      "computed_pct": 6.27,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 32197,
+      "status": "INFO_RECORDED",
+      "note": "SE=0.22 pp (complejo PSU+Estrato)"
+    },
+    {
+      "check_id": "ENDES_PE_2022_PHQ9_ge10",
+      "official_reference": "INEI ENDES Peru (svydesign complejo >=15a)",
+      "official_pct": "NA",
+      "computed_pct": 7.99,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 31917,
+      "status": "INFO_RECORDED",
+      "note": "SE=0.27 pp (complejo PSU+Estrato)"
+    },
+    {
+      "check_id": "ENDES_PE_2023_PHQ9_ge10",
+      "official_reference": "INEI ENDES Peru (svydesign complejo >=15a)",
+      "official_pct": "NA",
+      "computed_pct": 7.85,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 31970,
+      "status": "INFO_RECORDED",
+      "note": "SE=0.26 pp (complejo PSU+Estrato)"
+    },
+    {
+      "check_id": "ENDES_PE_2024_PHQ9_ge10",
+      "official_reference": "INEI ENDES Peru (svydesign complejo >=15a)",
+      "official_pct": "NA",
+      "computed_pct": 8.43,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 31304,
+      "status": "INFO_RECORDED",
+      "note": "SE=0.29 pp (complejo PSU+Estrato)"
+    },
+    {
+      "check_id": "ENDES_PE_2025_PHQ9_ge10",
+      "official_reference": "INEI ENDES Peru (svydesign complejo >=15a)",
+      "official_pct": "NA",
+      "computed_pct": 6.98,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 30226,
+      "status": "INFO_RECORDED",
+      "note": "SE=0.26 pp (complejo PSU+Estrato)"
+    },
+    {
+      "check_id": "NHIS_HISP_2019_PHQ8_ge10",
+      "official_reference": "CDC NCHS NHIS (Hispanos >=18a, svydesign)",
+      "official_pct": "NA",
+      "computed_pct": 6.34,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 3992,
+      "status": "INFO_RECORDED",
+      "note": ""
+    },
+    {
+      "check_id": "NHIS_HISP_2019_GAD7_ge10",
+      "official_reference": "CDC NCHS NHIS (Hispanos >=18a, svydesign)",
+      "official_pct": "NA",
+      "computed_pct": 5.33,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 3992,
+      "status": "INFO_RECORDED",
+      "note": ""
+    },
+    {
+      "check_id": "NHIS_HISP_2022_PHQ8_ge10",
+      "official_reference": "CDC NCHS NHIS (Hispanos >=18a, svydesign)",
+      "official_pct": "NA",
+      "computed_pct": 6.96,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 3816,
+      "status": "INFO_RECORDED",
+      "note": ""
+    },
+    {
+      "check_id": "NHIS_HISP_2022_GAD7_ge10",
+      "official_reference": "CDC NCHS NHIS (Hispanos >=18a, svydesign)",
+      "official_pct": "NA",
+      "computed_pct": 6.06,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 3816,
+      "status": "INFO_RECORDED",
+      "note": ""
+    },
+    {
+      "check_id": "NHIS_HISP_2025_PHQ8_ge10",
+      "official_reference": "CDC NCHS NHIS (Hispanos >=18a, svydesign)",
+      "official_pct": "NA",
+      "computed_pct": 5.22,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 3292,
+      "status": "INFO_RECORDED",
+      "note": ""
+    },
+    {
+      "check_id": "NHIS_HISP_2025_GAD7_ge10",
+      "official_reference": "CDC NCHS NHIS (Hispanos >=18a, svydesign)",
+      "official_pct": "NA",
+      "computed_pct": 4.8,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 3292,
+      "status": "INFO_RECORDED",
+      "note": ""
+    },
+    {
+      "check_id": "NHANES_HISP_2013_2023_PHQ9",
+      "official_reference": "CDC NCHS NHANES 4 ciclos (Hispanos >=18a, svydesign)",
+      "official_pct": "NA",
+      "computed_pct": 9.64,
+      "diff_pp": "NA",
+      "tolerance_pp": 0.5,
+      "n_valid": 4878,
+      "status": "INFO_RECORDED",
+      "note": ""
+    }
+  ]
+}

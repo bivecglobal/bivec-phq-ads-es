@@ -1,0 +1,19 @@
+{
+  "resourceType": "QuestionnaireResponse",
+  "id": "bivec-example-v16-t1",
+  "questionnaire": "https://somosbivec.com/fhir/Questionnaire/bivec-phq9-es-v1",
+  "status": "completed",
+  "authored": "2026-12-15T10:00:00-05:00",
+  "item": [
+    {"linkId": "PHQ1", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6570-1", "display": "Más de la mitad de los días"}}]},
+    {"linkId": "PHQ2", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6570-1", "display": "Más de la mitad de los días"}}]},
+    {"linkId": "PHQ3", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6571-9", "display": "Casi todos los días"}}]},
+    {"linkId": "PHQ4", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6571-9", "display": "Casi todos los días"}}]},
+    {"linkId": "PHQ5", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6569-3", "display": "Varios días"}}]},
+    {"linkId": "PHQ6", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6570-1", "display": "Más de la mitad de los días"}}]},
+    {"linkId": "PHQ7", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6569-3", "display": "Varios días"}}]},
+    {"linkId": "PHQ8", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6569-3", "display": "Varios días"}}]},
+    {"linkId": "PHQ9", "answer": [{"valueCoding": {"system": "http://loinc.org", "code": "LA6569-3", "display": "Varios días"}}]},
+    {"linkId": "PHQ9_TOTAL", "answer": [{"valueInteger": 16}]}
+  ]
+}

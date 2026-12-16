@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0.0",
+  "manual_id": "BIVEC-MT-02-PHQ-GAD-ES",
+  "manual_version": "1.0",
+  "release_year": 2026,
+  "title_public_es": "Escalas de Depresión y Ansiedad PHQ-9 y GAD-7 en Español: Manual Técnico Unificado, Baremos Estratificados y Seguimiento Clínico (incluye PHQ-8 y Escala Combinada PHQ-ADS)",
+  "short_title_es": "Escalas de Depresión y Ansiedad PHQ-9 y GAD-7 en Español",
+  "author_academic": "Imbaquingo Castro, Jaime Alexander",
+  "author_orcid": "0009-0001-3526-946X",
+  "publisher": "BIVEC Open Lab",
+  "portal_url": "https://somosbivec.com/",
+  "routes": {
+    "hub": "https://somosbivec.com/phq-gad/",
+    "phq9": "https://somosbivec.com/phq-9/",
+    "gad7": "https://somosbivec.com/gad-7/",
+    "webapp": "https://somosbivec.com/test-phq-gad-es/"
+  },
+  "atomic_instruments": ["phq9-es", "gad7-es"],
+  "composite_instruments": ["phq-ads-16-es", "phq-ads-15-es"],
+  "legal": {
+    "instrument_status": "Free Clinical & Research Use without permission or royalties (Copyright retained by Pfizer Inc.; free release July 21, 2010)",
+    "verbatim_pfizer_notice": "Copyright © Pfizer Inc. All rights reserved. Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute.",
+    "manual_license": "CC BY 4.0 Internacional (manual, baremos abiertos, figuras y protocolos, con Cláusula de No Endoso Sección 2(a)(6); los reactivos literales PHQ-9/GAD-7 conservan el aviso oficial de uso libre sin permiso ni regalías con copyright retenido por Pfizer Inc., 21 de julio de 2010)",
+    "code_license": "MIT (código fuente, paquetes R/Python, módulo Jamovi, Excel, SPSS, JS y FHIR R4)",
+    "clinical_scope_disclaimer_es": "Instrumento estandarizado de cribado y seguimiento sintomático. No constituye ni sustituye una entrevista diagnóstica ni una valoración clínica profesional."
+  },
+  "response_scale": {
+    "recall_window_es": "Durante las últimas 2 semanas, ¿con qué frecuencia le han molestado los siguientes problemas?",
+    "min": 0,
+    "max": 3,
+    "anchors_panhispanic": [
+      {"value": 0, "label": "Ningún día", "spain_variant": "Nunca", "usa_variant": "Para nada"},
+      {"value": 1, "label": "Varios días", "spain_variant": "Varios días", "usa_variant": "Varios días"},
+      {"value": 2, "label": "Más de la mitad de los días", "spain_variant": "Más de la mitad de los días", "usa_variant": "Más de la mitad de los días"},
+      {"value": 3, "label": "Casi todos los días", "spain_variant": "Casi cada día", "usa_variant": "Casi todos los días"}
+    ]
+  },
+  "functional_impairment_item": {
+    "id": "func_impairment",
+    "scored_in_total": false,
+    "prompt_panhispanic": "Si usted marcó cualquiera de los problemas, ¿qué tanta dificultad le han dado estos problemas para hacer su trabajo, encargarse de las tareas del hogar, o llevarse bien con otras personas?",
+    "prompt_spain": "Si ha marcado alguno de los problemas, ¿hasta qué punto estos problemas le han creado dificultades para hacer su trabajo, ocuparse de la casa o relacionarse con los demás?",
+    "anchors": [
+      {"value": 0, "label": "No ha sido difícil", "spain_variant": "Nada difícil"},
+      {"value": 1, "label": "Un poco difícil", "spain_variant": "Algo difícil"},
+      {"value": 2, "label": "Muy difícil", "spain_variant": "Muy difícil"},
+      {"value": 3, "label": "Extremadamente difícil", "spain_variant": "Extremadamente difícil"}
+    ]
+  },
+  "phq9": {
+    "id": "phq9-es",
+    "name_es": "Cuestionario sobre la Salud del Paciente-9 (PHQ-9)",
+    "short_name": "PHQ-9",
+    "item_count": 9,
+    "phq8_item_count": 8,
+    "phq2_items": [1, 2],
+    "somatic_items": [3, 4, 5, 8],
+    "cognitive_affective_items": [1, 2, 6, 7, 9],
+    "suicide_risk_item": 9,
+    "range_phq9": [0, 27],
+    "range_phq8": [0, 24],
+    "range_phq2": [0, 6],
+    "reverse_items": [],
+    "items": [
+      {"num": 1, "code": "PHQ1", "dsm5": "Anhedonia", "cluster": "cognitivo_afectivo", "in_phq8": true, "in_phq2": true, "text_es": "Poco interés o placer en hacer cosas", "spain_variant": "Poco interés o alegría por hacer cosas"},
+      {"num": 2, "code": "PHQ2", "dsm5": "Estado de ánimo deprimido", "cluster": "cognitivo_afectivo", "in_phq8": true, "in_phq2": true, "text_es": "Se ha sentido decaído(a), deprimido(a) o sin esperanzas", "spain_variant": "Sensación de estar decaído/a, deprimido/a o desesperanzado/a"},
+      {"num": 3, "code": "PHQ3", "dsm5": "Alteración del sueño", "cluster": "somatico", "in_phq8": true, "in_phq2": false, "text_es": "Dificultad para quedarse o permanecer dormido(a), o ha dormido demasiado", "spain_variant": "Problemas para quedarse dormido/a, para seguir durmiendo o dormir demasiado"},
+      {"num": 4, "code": "PHQ4", "dsm5": "Fatiga o pérdida de energía", "cluster": "somatico", "in_phq8": true, "in_phq2": false, "text_es": "Se ha sentido cansado(a) o con poca energía", "spain_variant": "Sensación de cansancio o de tener poca energía"},
+      {"num": 5, "code": "PHQ5", "dsm5": "Cambios de apetito", "cluster": "somatico", "in_phq8": true, "in_phq2": false, "text_es": "Poco apetito o comer en exceso", "spain_variant": "Poco apetito o comer demasiado"},
+      {"num": 6, "code": "PHQ6", "dsm5": "Inutilidad o culpa excesiva", "cluster": "cognitivo_afectivo", "in_phq8": true, "in_phq2": false, "text_es": "Se ha sentido mal con usted mismo(a), o que es un fracaso o que ha quedado mal con usted mismo(a) o con su familia", "spain_variant": "Sentirse mal consigo mismo/a; sentir que es un/a fracasado/a o que ha decepcionado a su familia o a sí mismo/a"},
+      {"num": 7, "code": "PHQ7", "dsm5": "Dificultad de concentración", "cluster": "cognitivo_afectivo", "in_phq8": true, "in_phq2": false, "text_es": "Ha tenido dificultad para concentrarse en cosas tales como leer el periódico o ver televisión", "spain_variant": "Problemas para concentrarse en algo, como leer el periódico o ver la televisión"},
+      {"num": 8, "code": "PHQ8", "dsm5": "Alteración psicomotora", "cluster": "somatico", "in_phq8": true, "in_phq2": false, "text_es": "¿Se ha estado moviendo o hablando tan lento que otras personas podrían notarlo?, o por el contrario, ha estado tan inquieto(a) o agitado(a) que se ha estado moviendo mucho más de lo normal", "spain_variant": "Moverse o hablar tan despacio que los demás pueden haberlo notado. O lo contrario: estar tan inquieto/a o agitado/a que se ha estado moviendo de un lado a otro más de lo habitual"},
+      {"num": 9, "code": "PHQ9", "dsm5": "Ideación de muerte o autolesión", "cluster": "cognitivo_afectivo", "in_phq8": false, "in_phq2": false, "text_es": "Ha pensado que estaría mejor muerto(a) o se le ha ocurrido lastimarse de alguna manera", "spain_variant": "Pensamientos de que estaría mejor muerto/a o de querer hacerse daño de algún modo"}
+    ],
+    "cutoffs_phq9": [
+      {"min": 0, "max": 4, "code": "minima", "label_es": "Mínima o ausente"},
+      {"min": 5, "max": 9, "code": "leve", "label_es": "Leve"},
+      {"min": 10, "max": 14, "code": "moderada", "label_es": "Moderada"},
+      {"min": 15, "max": 19, "code": "moderadamente_severa", "label_es": "Moderadamente severa"},
+      {"min": 20, "max": 27, "code": "severa", "label_es": "Severa"}
+    ],
+    "cutoffs_phq8": [
+      {"min": 0, "max": 4, "code": "minima", "label_es": "Mínima o ausente"},
+      {"min": 5, "max": 9, "code": "leve", "label_es": "Leve"},
+      {"min": 10, "max": 14, "code": "moderada", "label_es": "Moderada"},
+      {"min": 15, "max": 19, "code": "moderadamente_severa", "label_es": "Moderadamente severa"},
+      {"min": 20, "max": 24, "code": "severa", "label_es": "Severa"}
+    ],
+    "screening_cutoff": 10,
+    "phq2_screening_cutoffs": [2, 3],
+    "proration": {
+      "phq9_max_missing": 2,
+      "phq8_max_missing": 1,
+      "forbid_silent_item9_imputation": true
+    },
+    "prosetta_promis_crosswalk": [
+      {"raw": 0, "promis_t": 37.4, "se": 6.4, "bdi2_anchor": null},
+      {"raw": 1, "promis_t": 42.7, "se": 5.3, "bdi2_anchor": null},
+      {"raw": 2, "promis_t": 45.9, "se": 4.8, "bdi2_anchor": null},
+      {"raw": 3, "promis_t": 48.3, "se": 4.7, "bdi2_anchor": null},
+      {"raw": 4, "promis_t": 50.5, "se": 4.3, "bdi2_anchor": null},
+      {"raw": 5, "promis_t": 52.5, "se": 4.0, "bdi2_anchor": 10},
+      {"raw": 6, "promis_t": 54.2, "se": 3.8, "bdi2_anchor": null},
+      {"raw": 7, "promis_t": 55.8, "se": 3.7, "bdi2_anchor": null},
+      {"raw": 8, "promis_t": 57.2, "se": 3.6, "bdi2_anchor": null},
+      {"raw": 9, "promis_t": 58.6, "se": 3.5, "bdi2_anchor": null},
+      {"raw": 10, "promis_t": 59.9, "se": 3.4, "bdi2_anchor": 21},
+      {"raw": 11, "promis_t": 61.1, "se": 3.3, "bdi2_anchor": null},
+      {"raw": 12, "promis_t": 62.3, "se": 3.3, "bdi2_anchor": null},
+      {"raw": 13, "promis_t": 63.5, "se": 3.2, "bdi2_anchor": null},
+      {"raw": 14, "promis_t": 64.7, "se": 3.2, "bdi2_anchor": 30},
+      {"raw": 15, "promis_t": 65.8, "se": 3.2, "bdi2_anchor": 32},
+      {"raw": 16, "promis_t": 66.9, "se": 3.2, "bdi2_anchor": null},
+      {"raw": 17, "promis_t": 68.0, "se": 3.1, "bdi2_anchor": null},
+      {"raw": 18, "promis_t": 69.2, "se": 3.2, "bdi2_anchor": null},
+      {"raw": 19, "promis_t": 70.3, "se": 3.2, "bdi2_anchor": null},
+      {"raw": 20, "promis_t": 71.5, "se": 3.2, "bdi2_anchor": 43},
+      {"raw": 21, "promis_t": 72.7, "se": 3.3, "bdi2_anchor": null},
+      {"raw": 22, "promis_t": 74.0, "se": 3.4, "bdi2_anchor": null},
+      {"raw": 23, "promis_t": 75.3, "se": 3.5, "bdi2_anchor": null},
+      {"raw": 24, "promis_t": 76.7, "se": 3.6, "bdi2_anchor": null},
+      {"raw": 25, "promis_t": 78.3, "se": 3.7, "bdi2_anchor": null},
+      {"raw": 26, "promis_t": 80.0, "se": 3.8, "bdi2_anchor": null},
+      {"raw": 27, "promis_t": 82.3, "se": 3.8, "bdi2_anchor": null}
+    ]
+  },
+  "gad7": {
+    "id": "gad7-es",
+    "name_es": "Escala del Trastorno de Ansiedad Generalizada-7 (GAD-7)",
+    "short_name": "GAD-7",
+    "item_count": 7,
+    "gad2_items": [1, 2],
+    "range": [0, 21],
+    "range_gad2": [0, 6],
+    "reverse_items": [],
+    "items": [
+      {"num": 1, "code": "GAD1", "dsm5": "Nerviosismo o tensión", "in_gad2": true, "text_es": "Se ha sentido nervioso(a), ansioso(a) o con los nervios de punta", "spain_variant": "Sentirse nervioso/a, intranquilo/a o con los nervios de punta"},
+      {"num": 2, "code": "GAD2", "dsm5": "Preocupación incontrolable", "in_gad2": true, "text_es": "No ha sido capaz de parar o controlar su preocupación", "spain_variant": "No poder dejar de preocuparse o no poder controlar la preocupación"},
+      {"num": 3, "code": "GAD3", "dsm5": "Preocupación excesiva", "in_gad2": false, "text_es": "Se ha preocupado demasiado por motivos diferentes", "spain_variant": "Preocuparse demasiado por diferentes cosas"},
+      {"num": 4, "code": "GAD4", "dsm5": "Dificultad para relajarse", "in_gad2": false, "text_es": "Ha tenido dificultad para relajarse", "spain_variant": "Dificultad para relajarse"},
+      {"num": 5, "code": "GAD5", "dsm5": "Inquietud motora", "in_gad2": false, "text_es": "Se ha sentido tan inquieto(a) que no ha podido quedarse quieto(a)", "spain_variant": "Estar tan inquieto/a que es difícil permanecer sentado/a tranquilamente"},
+      {"num": 6, "code": "GAD6", "dsm5": "Irritabilidad", "in_gad2": false, "text_es": "Se ha molestado o irritado fácilmente", "spain_variant": "Molestarse o ponerse irritable fácilmente"},
+      {"num": 7, "code": "GAD7", "dsm5": "Miedo anticipatorio", "in_gad2": false, "text_es": "Ha tenido miedo de que algo terrible fuera a pasar", "spain_variant": "Sentir miedo como si algo terrible pudiera pasar"}
+    ],
+    "cutoffs": [
+      {"min": 0, "max": 4, "code": "minima", "label_es": "Mínima"},
+      {"min": 5, "max": 9, "code": "leve", "label_es": "Leve"},
+      {"min": 10, "max": 14, "code": "moderada", "label_es": "Moderada"},
+      {"min": 15, "max": 21, "code": "severa", "label_es": "Severa"}
+    ],
+    "screening_cutoff": 10,
+    "gad2_screening_cutoffs": [2, 3],
+    "proration": {
+      "gad7_max_missing": 1
+    },
+    "prosetta_promis_crosswalk": [
+      {"raw": 0, "promis_t": 38.5, "se": 6.1},
+      {"raw": 1, "promis_t": 44.5, "se": 4.6},
+      {"raw": 2, "promis_t": 47.9, "se": 4.0},
+      {"raw": 3, "promis_t": 50.4, "se": 3.7},
+      {"raw": 4, "promis_t": 52.6, "se": 3.5},
+      {"raw": 5, "promis_t": 54.6, "se": 3.4},
+      {"raw": 6, "promis_t": 56.3, "se": 3.3},
+      {"raw": 7, "promis_t": 57.9, "se": 3.3},
+      {"raw": 8, "promis_t": 59.4, "se": 3.3},
+      {"raw": 9, "promis_t": 60.9, "se": 3.2},
+      {"raw": 10, "promis_t": 62.3, "se": 3.2},
+      {"raw": 11, "promis_t": 63.7, "se": 3.2},
+      {"raw": 12, "promis_t": 65.0, "se": 3.1},
+      {"raw": 13, "promis_t": 66.4, "se": 3.1},
+      {"raw": 14, "promis_t": 67.7, "se": 3.1},
+      {"raw": 15, "promis_t": 69.0, "se": 3.1},
+      {"raw": 16, "promis_t": 70.4, "se": 3.2},
+      {"raw": 17, "promis_t": 71.9, "se": 3.3},
+      {"raw": 18, "promis_t": 73.5, "se": 3.4},
+      {"raw": 19, "promis_t": 75.3, "se": 3.6},
+      {"raw": 20, "promis_t": 77.2, "se": 3.7},
+      {"raw": 21, "promis_t": 80.1, "se": 4.1}
+    ]
+  },
+  "phq_ads": {
+    "name_es": "Escala Combinada de Ansiedad y Depresión (PHQ-ADS)",
+    "phq_ads_16_range": [0, 48],
+    "phq_ads_15_range": [0, 45],
+    "cutoffs_16": [
+      {"min": 0, "max": 9, "code": "minimo", "label_es": "Mínimo"},
+      {"min": 10, "max": 19, "code": "leve", "label_es": "Leve"},
+      {"min": 20, "max": 29, "code": "moderado", "label_es": "Moderado"},
+      {"min": 30, "max": 48, "code": "severo", "label_es": "Severo"}
+    ],
+    "cutoffs_15": [
+      {"min": 0, "max": 9, "code": "minimo", "label_es": "Mínimo"},
+      {"min": 10, "max": 19, "code": "leve", "label_es": "Leve"},
+      {"min": 20, "max": 29, "code": "moderado", "label_es": "Moderado"},
+      {"min": 30, "max": 45, "code": "severo", "label_es": "Severo"}
+    ]
+  },
+  "validity_gatekeeper": {
+    "note": "En escalas clínicas breves (0-3), responder 0 en todos los ítems (asintomático) es clínicamente normal y NUNCA se penaliza como straightlining patológico; solo las cadenas largas no-cero (todos 1, 2 o 3) o respuestas ultrarrápidas disparan revisión.",
+    "min_rt_median_ms": 1100,
+    "min_total_sec_phq9": 14,
+    "min_total_sec_gad7": 11,
+    "min_total_sec_combined": 25,
+    "fast_item_ms": 600,
+    "max_fast_pct": 0.45,
+    "nonzero_longstring_flag_combined": 14,
+    "bitmask": {
+      "1": "RAPIDEZ_EXTREMA",
+      "2": "CADENA_IDENTICA_NO_CERO",
+      "4": "INCONSISTENCIA_PARES",
+      "8": "DATOS_FALTANTES_PRORRATEADOS",
+      "16": "ALERTA_ITEM_9_CLINICA"
+    }
+  },
+  "crisis_helplines_2026": [
+    {"iso": "EC", "country": "Ecuador", "name": "Línea 171 (Opción 6) · MSP / ECU 911", "phone": "171 opc. 6 / 911", "schedule": "Gratuita nacional / 24/7 emergencias", "emergency": "911"},
+    {"iso": "MX", "country": "México", "name": "Línea de la Vida (CONASAMA)", "phone": "800 911 2000", "schedule": "24/7, gratuita y confidencial", "emergency": "911"},
+    {"iso": "ES", "country": "España", "name": "Línea 024 (Ministerio de Sanidad)", "phone": "024", "schedule": "24/7, gratuita y confidencial", "emergency": "112"},
+    {"iso": "CO", "country": "Colombia", "name": "Línea 106 / Línea 192 (Opción 4)", "phone": "106 / 192 opc. 4", "schedule": "24/7 gratuita (WhatsApp Bogotá: 300 754 8933)", "emergency": "123"},
+    {"iso": "AR", "country": "Argentina", "name": "Línea 135 / Línea Nacional de Salud Mental", "phone": "135 / 0800-345-1435", "schedule": "24/7, gratuita y confidencial", "emergency": "911"},
+    {"iso": "CL", "country": "Chile", "name": "Línea de Prevención del Suicidio (MINSAL)", "phone": "*4141", "schedule": "24/7, gratuita desde celulares y fijos", "emergency": "131"},
+    {"iso": "PE", "country": "Perú", "name": "Línea 113 Salud (Opción 5, MINSA)", "phone": "113 opc. 5", "schedule": "24/7 gratuita (WhatsApp: 955 557 000)", "emergency": "106"},
+    {"iso": "UY", "country": "Uruguay", "name": "Línea de Prevención del Suicidio (MSP/ASSE)", "phone": "0800 0767 / *0767", "schedule": "24/7, gratuita y confidencial", "emergency": "911"},
+    {"iso": "CR", "country": "Costa Rica", "name": "Línea Aquí Estoy / Sistema 9-1-1", "phone": "800-273-7869 / 911", "schedule": "L-V 14-22h, Sáb 9-16h / 911 24/7", "emergency": "911"},
+    {"iso": "US", "country": "Estados Unidos (Español)", "name": "Línea 988 de Prevención del Suicidio y Crisis", "phone": "988 (SMS: AYUDA al 988)", "schedule": "24/7, gratuita en español", "emergency": "911"}
+  ]
+}

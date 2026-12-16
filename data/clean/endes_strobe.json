@@ -1,0 +1,44 @@
+[
+  {
+    "cohort_id": "ENDES_PE_2018",
+    "wave_year": 2018,
+    "n_raw": 35388,
+    "n_complete_15plus": 34291,
+    "n_complete_18plus": 32465
+  },
+  {
+    "cohort_id": "ENDES_PE_2020",
+    "wave_year": 2020,
+    "n_raw": 34403,
+    "n_complete_15plus": 32197,
+    "n_complete_18plus": 30171
+  },
+  {
+    "cohort_id": "ENDES_PE_2022",
+    "wave_year": 2022,
+    "n_raw": 34301,
+    "n_complete_15plus": 31917,
+    "n_complete_18plus": 30094
+  },
+  {
+    "cohort_id": "ENDES_PE_2023",
+    "wave_year": 2023,
+    "n_raw": 34536,
+    "n_complete_15plus": 31970,
+    "n_complete_18plus": 30044
+  },
+  {
+    "cohort_id": "ENDES_PE_2024",
+    "wave_year": 2024,
+    "n_raw": 34018,
+    "n_complete_15plus": 31304,
+    "n_complete_18plus": 29451
+  },
+  {
+    "cohort_id": "ENDES_PE_2025",
+    "wave_year": 2025,
+    "n_raw": 33569,
+    "n_complete_15plus": 30226,
+    "n_complete_18plus": 28438
+  }
+]

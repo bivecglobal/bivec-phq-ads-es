@@ -1,0 +1,50 @@
+{
+  "title": "Escalas de Depresión y Ansiedad en Español (PHQ-9, PHQ-8, GAD-7 y PHQ-ADS): Manual Técnico Unificado, Baremos Hispanos (N = 275.908) y Suite Reproducible (BIVEC-MT-02 v1.0)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Manual técnico reproducible de 37 páginas, apéndices imprimibles A-D, baremos hispanos estratificados en 4 países (N = 275.908 protocolos primarios; 264.011 en español estricto), equivalencias PROMIS T / WHO-5, umbrales RCI/MCID, protocolo de seguridad del Ítem 9, plantillas Excel A4 sin macros, sintaxis SPSS, paquetes R/Python/Jamovi, esquemas HL7 FHIR R4 / LOINC (30 códigos) y benchmark clínico de 50 viñetas.",
+  "creators": [
+    {
+      "name": "Imbaquingo Castro, Jaime Alexander",
+      "affiliation": "BIVEC Open Lab",
+      "orcid": "0009-0001-3526-946X"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "version": "1.0.0",
+  "keywords": [
+    "PHQ-9",
+    "PHQ-8",
+    "GAD-7",
+    "PHQ-ADS",
+    "depresión",
+    "ansiedad",
+    "baremos en español",
+    "psicometría abierta",
+    "BIVEC Open Lab",
+    "RCI",
+    "HL7 FHIR",
+    "LOINC"
+  ],
+  "communities": [
+    { "identifier": "psicometria-abierta" }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://somosbivec.com/phq-gad/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://somosbivec.com/test-phq-gad-es/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://somosbivec.com/test-phq-gad-es/recursos.html",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Package: bivecphq
+Type: Package
+Title: Deterministic Spanish Psychometric Scoring for PHQ-9, PHQ-8, GAD-7, and PHQ-ADS
+Version: 1.0.0
+Date: 2026-12-15
+Authors@R: person("Jaime Alexander", "Imbaquingo Castro",
+                  email = "investigacion@somosbivec.com",
+                  role = c("aut", "cre"),
+                  comment = c(ORCID = "0009-0001-3526-946X"))
+Description: Deterministic ROUND_HALF_UP scoring, proration without silent Item-9 imputation,
+    DSM-5 Dual Algorithm flagging, PROsetta Stone PROMIS T-score crosswalk, Hispanic IRT-EAP
+    lookup, individualized IRT-RCI and MCID (20%), Spain ESdE WHO-5 crosswalk, and clinical
+    validity bitmask (Bits 1-64) for PHQ-9, PHQ-8, GAD-7, and PHQ-ADS in Spanish.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+Imports: stats, jsonlite
+Suggests: testthat (>= 3.0.0)
+URL: https://somosbivec.com/phq-gad/

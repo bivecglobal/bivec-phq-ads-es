@@ -1,0 +1,27 @@
+# Bytecode & OS clutter
+__pycache__/
+*.py[cod]
+*$py.class
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+
+# Heavy primary microdata downloads (~157 MB) — keep cryptographic manifests only
+data/raw/*
+!data/raw/manifest_sources.json
+!data/raw/RAW_DATA_MANIFEST.json
+
+# Intermediate cleaned R binary datasets (~4.3 MB, reproducible via data_ingest/*.R)
+data/clean/*.rds
+
+# Local QA render previews, superseded drafts & external design references (~21 MB)
+archive_v0_draft/
+build/pdf_qa_previews/
+build/pdf_preview/
+build/pdf_preview_v2/
+build/bfes_design_ref/
+build/typst_src/
+build/typst_v2/
+build/figures/

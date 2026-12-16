@@ -1,0 +1,5 @@
+*.sps linguist-detectable=false
+*.typ linguist-language=Typst
+output/*.pdf binary
+output/*.xlsx binary
+lock/*.parquet binary

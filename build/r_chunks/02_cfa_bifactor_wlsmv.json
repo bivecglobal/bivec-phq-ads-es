@@ -1,0 +1,1247 @@
+{
+  "phq9_1f_by_stratum": {
+    "ENDES_PE_2025": {
+      "label": "ENDES_PE_2025 PHQ-9 1F (weighted)",
+      "estimator": "WLSMV",
+      "n": 28438,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 1201.52,
+      "df": 27,
+      "CFI": 0.9813,
+      "TLI": 0.9751,
+      "RMSEA": 0.0391,
+      "RMSEA_ci_low": 0.0372,
+      "RMSEA_ci_high": 0.041,
+      "SRMR": 0.0483
+    },
+    "NHANES_US_ES": {
+      "label": "NHANES_US_ES PHQ-9 1F (weighted)",
+      "estimator": "WLSMV",
+      "n": 1758,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 150.15,
+      "df": 27,
+      "CFI": 0.9849,
+      "TLI": 0.9798,
+      "RMSEA": 0.051,
+      "RMSEA_ci_low": 0.0432,
+      "RMSEA_ci_high": 0.0591,
+      "SRMR": 0.0456
+    },
+    "CALI_ADULT": {
+      "label": "CALI_ADULT PHQ-9 1F",
+      "estimator": "WLSMV",
+      "n": 1270,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 164.81,
+      "df": 27,
+      "CFI": 0.9865,
+      "TLI": 0.982,
+      "RMSEA": 0.0634,
+      "RMSEA_ci_low": 0.0543,
+      "RMSEA_ci_high": 0.0729,
+      "SRMR": 0.0357
+    },
+    "CALI_UNIV": {
+      "label": "CALI_UNIV PHQ-9 1F",
+      "estimator": "WLSMV",
+      "n": 2992,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 697.75,
+      "df": 27,
+      "CFI": 0.9712,
+      "TLI": 0.9616,
+      "RMSEA": 0.0911,
+      "RMSEA_ci_low": 0.0854,
+      "RMSEA_ci_high": 0.097,
+      "SRMR": 0.0455
+    },
+    "MX_MED": {
+      "label": "MX_MED PHQ-9 1F",
+      "estimator": "WLSMV",
+      "n": 765,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 205.03,
+      "df": 27,
+      "CFI": 0.9415,
+      "TLI": 0.922,
+      "RMSEA": 0.0929,
+      "RMSEA_ci_low": 0.0813,
+      "RMSEA_ci_high": 0.105,
+      "SRMR": 0.0679
+    }
+  },
+  "gad7_1f_by_stratum": {
+    "NHIS_US_ES": {
+      "label": "NHIS_US_ES GAD-7 1F (weighted)",
+      "estimator": "WLSMV",
+      "n": 2323,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 46.55,
+      "df": 14,
+      "CFI": 0.9964,
+      "TLI": 0.9946,
+      "RMSEA": 0.0316,
+      "RMSEA_ci_low": 0.0219,
+      "RMSEA_ci_high": 0.0419,
+      "SRMR": 0.0203
+    },
+    "CALI_ADULT": {
+      "label": "CALI_ADULT GAD-7 1F",
+      "estimator": "WLSMV",
+      "n": 1270,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 140.73,
+      "df": 14,
+      "CFI": 0.9887,
+      "TLI": 0.983,
+      "RMSEA": 0.0845,
+      "RMSEA_ci_low": 0.0721,
+      "RMSEA_ci_high": 0.0974,
+      "SRMR": 0.0316
+    },
+    "CALI_UNIV": {
+      "label": "CALI_UNIV GAD-7 1F",
+      "estimator": "WLSMV",
+      "n": 2992,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 196.14,
+      "df": 14,
+      "CFI": 0.9919,
+      "TLI": 0.9878,
+      "RMSEA": 0.066,
+      "RMSEA_ci_low": 0.0579,
+      "RMSEA_ci_high": 0.0743,
+      "SRMR": 0.0257
+    },
+    "MX_MED": {
+      "label": "MX_MED GAD-7 1F",
+      "estimator": "WLSMV",
+      "n": 765,
+      "converged": true,
+      "heywood_flag": false,
+      "chisq_scaled": 115.65,
+      "df": 14,
+      "CFI": 0.9904,
+      "TLI": 0.9856,
+      "RMSEA": 0.0975,
+      "RMSEA_ci_low": 0.0815,
+      "RMSEA_ci_high": 0.1143,
+      "SRMR": 0.0402
+    }
+  },
+  "phq_ads_rival_models": {
+    "CALI_ADULT_16": {
+      "model_1f": {
+        "label": "CALI_ADULT PHQ-ADS-16 1F",
+        "estimator": "WLSMV",
+        "n": 1270,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 904.26,
+        "df": 104,
+        "CFI": 0.9669,
+        "TLI": 0.9618,
+        "RMSEA": 0.0779,
+        "RMSEA_ci_low": 0.0732,
+        "RMSEA_ci_high": 0.0826,
+        "SRMR": 0.0468
+      },
+      "model_2f": {
+        "label": "CALI_ADULT PHQ-ADS-16 2F",
+        "estimator": "WLSMV",
+        "n": 1270,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 481.15,
+        "df": 103,
+        "CFI": 0.9844,
+        "TLI": 0.9818,
+        "RMSEA": 0.0538,
+        "RMSEA_ci_low": 0.049,
+        "RMSEA_ci_high": 0.0587,
+        "SRMR": 0.0337,
+        "r_latent_dep_anx": 0.889
+      },
+      "model_bifactor": {
+        "label": "CALI_ADULT PHQ-ADS-16 Bifactor-Sym",
+        "estimator": "WLSMV",
+        "n": 1270,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 307.88,
+        "df": 88,
+        "CFI": 0.9909,
+        "TLI": 0.9876,
+        "RMSEA": 0.0444,
+        "RMSEA_ci_low": 0.039,
+        "RMSEA_ci_high": 0.0498,
+        "SRMR": 0.0263,
+        "rodriguez": {
+          "omega_total": 0.9639,
+          "omega_H": 0.8959,
+          "omega_HS_dep": 0.1859,
+          "omega_HS_anx": 0.0264,
+          "ECV": 0.8547,
+          "PUC": 0.525,
+          "H_general": 0.9574,
+          "bipolar_s_dep": false,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.709,
+              "S_DEP": 0.309,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.83,
+              "S_DEP": 0.222,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.588,
+              "S_DEP": 0.362,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.647,
+              "S_DEP": 0.367,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.573,
+              "S_DEP": 0.437,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.786,
+              "S_DEP": 0.334,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.749,
+              "S_DEP": 0.406,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.7,
+              "S_DEP": 0.339,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ9",
+              "G": 0.662,
+              "S_DEP": 0.341,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.782,
+              "S_DEP": 0,
+              "S_ANX": 0.195
+            },
+            {
+              "item": "GAD2",
+              "G": 0.753,
+              "S_DEP": 0,
+              "S_ANX": 0.512
+            },
+            {
+              "item": "GAD3",
+              "G": 0.827,
+              "S_DEP": 0,
+              "S_ANX": 0.282
+            },
+            {
+              "item": "GAD4",
+              "G": 0.856,
+              "S_DEP": 0,
+              "S_ANX": 0.068
+            },
+            {
+              "item": "GAD5",
+              "G": 0.827,
+              "S_DEP": 0,
+              "S_ANX": 0.033
+            },
+            {
+              "item": "GAD6",
+              "G": 0.788,
+              "S_DEP": 0,
+              "S_ANX": -0.1
+            },
+            {
+              "item": "GAD7",
+              "G": 0.75,
+              "S_DEP": 0,
+              "S_ANX": -0.041
+            }
+          ]
+        }
+      },
+      "model_bifactor_s1": {
+        "label": "CALI_ADULT PHQ-ADS-16 Bifactor-(S-1)",
+        "estimator": "WLSMV",
+        "n": 1270,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 414.4,
+        "df": 97,
+        "CFI": 0.9869,
+        "TLI": 0.9838,
+        "RMSEA": 0.0508,
+        "RMSEA_ci_low": 0.0458,
+        "RMSEA_ci_high": 0.0559,
+        "SRMR": 0.0308,
+        "rodriguez": {
+          "omega_total": 0.9619,
+          "omega_H": 0.9219,
+          "omega_HS_dep": 0,
+          "omega_HS_anx": 0.1827,
+          "ECV": 0.9035,
+          "PUC": 0.525,
+          "H_general": 0.9592,
+          "bipolar_s_dep": false,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.776,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.879,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.671,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.73,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.675,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.86,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.84,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.776,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ9",
+              "G": 0.739,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.711,
+              "S_DEP": 0,
+              "S_ANX": 0.377
+            },
+            {
+              "item": "GAD2",
+              "G": 0.675,
+              "S_DEP": 0,
+              "S_ANX": 0.497
+            },
+            {
+              "item": "GAD3",
+              "G": 0.737,
+              "S_DEP": 0,
+              "S_ANX": 0.492
+            },
+            {
+              "item": "GAD4",
+              "G": 0.775,
+              "S_DEP": 0,
+              "S_ANX": 0.36
+            },
+            {
+              "item": "GAD5",
+              "G": 0.747,
+              "S_DEP": 0,
+              "S_ANX": 0.336
+            },
+            {
+              "item": "GAD6",
+              "G": 0.723,
+              "S_DEP": 0,
+              "S_ANX": 0.221
+            },
+            {
+              "item": "GAD7",
+              "G": 0.692,
+              "S_DEP": 0,
+              "S_ANX": 0.218
+            }
+          ]
+        }
+      }
+    },
+    "CALI_UNIV_16": {
+      "model_1f": {
+        "label": "CALI_UNIV PHQ-ADS-16 1F",
+        "estimator": "WLSMV",
+        "n": 2992,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 2970.65,
+        "df": 104,
+        "CFI": 0.9421,
+        "TLI": 0.9331,
+        "RMSEA": 0.096,
+        "RMSEA_ci_low": 0.093,
+        "RMSEA_ci_high": 0.099,
+        "SRMR": 0.0554
+      },
+      "model_2f": {
+        "label": "CALI_UNIV PHQ-ADS-16 2F",
+        "estimator": "WLSMV",
+        "n": 2992,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 1530.76,
+        "df": 103,
+        "CFI": 0.9711,
+        "TLI": 0.9664,
+        "RMSEA": 0.0681,
+        "RMSEA_ci_low": 0.0651,
+        "RMSEA_ci_high": 0.0711,
+        "SRMR": 0.0399,
+        "r_latent_dep_anx": 0.8451
+      },
+      "model_bifactor": {
+        "label": "CALI_UNIV PHQ-ADS-16 Bifactor-Sym",
+        "estimator": "WLSMV",
+        "n": 2992,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 1018.45,
+        "df": 88,
+        "CFI": 0.9812,
+        "TLI": 0.9744,
+        "RMSEA": 0.0595,
+        "RMSEA_ci_low": 0.0562,
+        "RMSEA_ci_high": 0.0628,
+        "SRMR": 0.0312,
+        "rodriguez": {
+          "omega_total": 0.9506,
+          "omega_H": 0.8951,
+          "omega_HS_dep": 0.0053,
+          "omega_HS_anx": 0.2409,
+          "ECV": 0.8351,
+          "PUC": 0.525,
+          "H_general": 0.9432,
+          "bipolar_s_dep": true,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.691,
+              "S_DEP": 0.017,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.86,
+              "S_DEP": -0.165,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.627,
+              "S_DEP": 0.354,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.732,
+              "S_DEP": 0.3,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.691,
+              "S_DEP": 0.244,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.801,
+              "S_DEP": -0.183,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.723,
+              "S_DEP": 0.098,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.703,
+              "S_DEP": 0.059,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ9",
+              "G": 0.747,
+              "S_DEP": -0.223,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.648,
+              "S_DEP": 0,
+              "S_ANX": 0.483
+            },
+            {
+              "item": "GAD2",
+              "G": 0.604,
+              "S_DEP": 0,
+              "S_ANX": 0.47
+            },
+            {
+              "item": "GAD3",
+              "G": 0.678,
+              "S_DEP": 0,
+              "S_ANX": 0.515
+            },
+            {
+              "item": "GAD4",
+              "G": 0.713,
+              "S_DEP": 0,
+              "S_ANX": 0.423
+            },
+            {
+              "item": "GAD5",
+              "G": 0.637,
+              "S_DEP": 0,
+              "S_ANX": 0.322
+            },
+            {
+              "item": "GAD6",
+              "G": 0.574,
+              "S_DEP": 0,
+              "S_ANX": 0.211
+            },
+            {
+              "item": "GAD7",
+              "G": 0.628,
+              "S_DEP": 0,
+              "S_ANX": 0.283
+            }
+          ]
+        }
+      },
+      "model_bifactor_s1": {
+        "label": "CALI_UNIV PHQ-ADS-16 Bifactor-(S-1)",
+        "estimator": "WLSMV",
+        "n": 2992,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 1397.24,
+        "df": 97,
+        "CFI": 0.9737,
+        "TLI": 0.9675,
+        "RMSEA": 0.0669,
+        "RMSEA_ci_low": 0.0639,
+        "RMSEA_ci_high": 0.0701,
+        "SRMR": 0.0373,
+        "rodriguez": {
+          "omega_total": 0.9479,
+          "omega_H": 0.894,
+          "omega_HS_dep": 0,
+          "omega_HS_anx": 0.243,
+          "ECV": 0.872,
+          "PUC": 0.525,
+          "H_general": 0.9428,
+          "bipolar_s_dep": false,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.691,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.853,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.64,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.741,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.7,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.794,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.727,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.705,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ9",
+              "G": 0.742,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.647,
+              "S_DEP": 0,
+              "S_ANX": 0.484
+            },
+            {
+              "item": "GAD2",
+              "G": 0.603,
+              "S_DEP": 0,
+              "S_ANX": 0.471
+            },
+            {
+              "item": "GAD3",
+              "G": 0.677,
+              "S_DEP": 0,
+              "S_ANX": 0.517
+            },
+            {
+              "item": "GAD4",
+              "G": 0.712,
+              "S_DEP": 0,
+              "S_ANX": 0.425
+            },
+            {
+              "item": "GAD5",
+              "G": 0.636,
+              "S_DEP": 0,
+              "S_ANX": 0.324
+            },
+            {
+              "item": "GAD6",
+              "G": 0.573,
+              "S_DEP": 0,
+              "S_ANX": 0.213
+            },
+            {
+              "item": "GAD7",
+              "G": 0.627,
+              "S_DEP": 0,
+              "S_ANX": 0.285
+            }
+          ]
+        }
+      }
+    },
+    "MX_MED_16": {
+      "model_1f": {
+        "label": "MX_MED PHQ-ADS-16 1F",
+        "estimator": "WLSMV",
+        "n": 765,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 887.98,
+        "df": 104,
+        "CFI": 0.941,
+        "TLI": 0.9319,
+        "RMSEA": 0.0993,
+        "RMSEA_ci_low": 0.0934,
+        "RMSEA_ci_high": 0.1054,
+        "SRMR": 0.0758
+      },
+      "model_2f": {
+        "label": "MX_MED PHQ-ADS-16 2F",
+        "estimator": "WLSMV",
+        "n": 765,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 538.07,
+        "df": 103,
+        "CFI": 0.9672,
+        "TLI": 0.9618,
+        "RMSEA": 0.0744,
+        "RMSEA_ci_low": 0.0682,
+        "RMSEA_ci_high": 0.0806,
+        "SRMR": 0.0586,
+        "r_latent_dep_anx": 0.7992
+      },
+      "model_bifactor": {
+        "label": "MX_MED PHQ-ADS-16 Bifactor-Sym",
+        "estimator": "WLSMV",
+        "n": 765,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 305.85,
+        "df": 88,
+        "CFI": 0.9836,
+        "TLI": 0.9776,
+        "RMSEA": 0.0569,
+        "RMSEA_ci_low": 0.05,
+        "RMSEA_ci_high": 0.0639,
+        "SRMR": 0.0412,
+        "rodriguez": {
+          "omega_total": 0.9424,
+          "omega_H": 0.8675,
+          "omega_HS_dep": 0.0022,
+          "omega_HS_anx": 0.2854,
+          "ECV": 0.7607,
+          "PUC": 0.525,
+          "H_general": 0.9251,
+          "bipolar_s_dep": true,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.558,
+              "S_DEP": 0.017,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.791,
+              "S_DEP": -0.304,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.564,
+              "S_DEP": 0.379,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.657,
+              "S_DEP": 0.317,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.59,
+              "S_DEP": 0.296,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.748,
+              "S_DEP": -0.246,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.627,
+              "S_DEP": 0.099,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.661,
+              "S_DEP": 0.072,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ9",
+              "G": 0.644,
+              "S_DEP": -0.341,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.649,
+              "S_DEP": 0,
+              "S_ANX": 0.544
+            },
+            {
+              "item": "GAD2",
+              "G": 0.697,
+              "S_DEP": 0,
+              "S_ANX": 0.657
+            },
+            {
+              "item": "GAD3",
+              "G": 0.633,
+              "S_DEP": 0,
+              "S_ANX": 0.637
+            },
+            {
+              "item": "GAD4",
+              "G": 0.685,
+              "S_DEP": 0,
+              "S_ANX": 0.405
+            },
+            {
+              "item": "GAD5",
+              "G": 0.612,
+              "S_DEP": 0,
+              "S_ANX": 0.201
+            },
+            {
+              "item": "GAD6",
+              "G": 0.617,
+              "S_DEP": 0,
+              "S_ANX": 0.273
+            },
+            {
+              "item": "GAD7",
+              "G": 0.623,
+              "S_DEP": 0,
+              "S_ANX": 0.311
+            }
+          ]
+        }
+      },
+      "model_bifactor_s1": {
+        "label": "MX_MED PHQ-ADS-16 Bifactor-(S-1)",
+        "estimator": "WLSMV",
+        "n": 765,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 440.05,
+        "df": 97,
+        "CFI": 0.9742,
+        "TLI": 0.968,
+        "RMSEA": 0.068,
+        "RMSEA_ci_low": 0.0617,
+        "RMSEA_ci_high": 0.0746,
+        "SRMR": 0.0534,
+        "rodriguez": {
+          "omega_total": 0.9379,
+          "omega_H": 0.8636,
+          "omega_HS_dep": 0,
+          "omega_HS_anx": 0.2873,
+          "ECV": 0.8167,
+          "PUC": 0.525,
+          "H_general": 0.9249,
+          "bipolar_s_dep": false,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.558,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.787,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.572,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.661,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.597,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.744,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.629,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.663,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ9",
+              "G": 0.642,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.648,
+              "S_DEP": 0,
+              "S_ANX": 0.545
+            },
+            {
+              "item": "GAD2",
+              "G": 0.696,
+              "S_DEP": 0,
+              "S_ANX": 0.657
+            },
+            {
+              "item": "GAD3",
+              "G": 0.632,
+              "S_DEP": 0,
+              "S_ANX": 0.638
+            },
+            {
+              "item": "GAD4",
+              "G": 0.684,
+              "S_DEP": 0,
+              "S_ANX": 0.407
+            },
+            {
+              "item": "GAD5",
+              "G": 0.611,
+              "S_DEP": 0,
+              "S_ANX": 0.203
+            },
+            {
+              "item": "GAD6",
+              "G": 0.616,
+              "S_DEP": 0,
+              "S_ANX": 0.275
+            },
+            {
+              "item": "GAD7",
+              "G": 0.622,
+              "S_DEP": 0,
+              "S_ANX": 0.312
+            }
+          ]
+        }
+      }
+    },
+    "NHIS_ES_15": {
+      "model_1f": {
+        "label": "NHIS_ES PHQ-ADS-15 1F",
+        "estimator": "WLSMV",
+        "n": 2323,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 356.27,
+        "df": 90,
+        "CFI": 0.9873,
+        "TLI": 0.9852,
+        "RMSEA": 0.0357,
+        "RMSEA_ci_low": 0.0318,
+        "RMSEA_ci_high": 0.0396,
+        "SRMR": 0.0354
+      },
+      "model_2f": {
+        "label": "NHIS_ES PHQ-ADS-15 2F",
+        "estimator": "WLSMV",
+        "n": 2323,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 230.15,
+        "df": 89,
+        "CFI": 0.9933,
+        "TLI": 0.992,
+        "RMSEA": 0.0261,
+        "RMSEA_ci_low": 0.022,
+        "RMSEA_ci_high": 0.0303,
+        "SRMR": 0.0289,
+        "r_latent_dep_anx": 0.9323
+      },
+      "model_bifactor": {
+        "label": "NHIS_ES PHQ-ADS-15 Bifactor-Sym",
+        "estimator": "WLSMV",
+        "n": 2323,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 170.71,
+        "df": 75,
+        "CFI": 0.9954,
+        "TLI": 0.9936,
+        "RMSEA": 0.0234,
+        "RMSEA_ci_low": 0.0188,
+        "RMSEA_ci_high": 0.0281,
+        "SRMR": 0.0233,
+        "rodriguez": {
+          "omega_total": 0.9748,
+          "omega_H": 0.9442,
+          "omega_HS_dep": 0.0035,
+          "omega_HS_anx": 0.1232,
+          "ECV": 0.9124,
+          "PUC": 0.5333,
+          "H_general": 0.97,
+          "bipolar_s_dep": true,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.826,
+              "S_DEP": -0.143,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.897,
+              "S_DEP": -0.188,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.799,
+              "S_DEP": 0.259,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.785,
+              "S_DEP": 0.092,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.795,
+              "S_DEP": 0.189,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.868,
+              "S_DEP": -0.178,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.841,
+              "S_DEP": 0.14,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.809,
+              "S_DEP": 0.232,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.847,
+              "S_DEP": 0,
+              "S_ANX": 0.261
+            },
+            {
+              "item": "GAD2",
+              "G": 0.82,
+              "S_DEP": 0,
+              "S_ANX": 0.317
+            },
+            {
+              "item": "GAD3",
+              "G": 0.801,
+              "S_DEP": 0,
+              "S_ANX": 0.404
+            },
+            {
+              "item": "GAD4",
+              "G": 0.853,
+              "S_DEP": 0,
+              "S_ANX": 0.33
+            },
+            {
+              "item": "GAD5",
+              "G": 0.821,
+              "S_DEP": 0,
+              "S_ANX": 0.34
+            },
+            {
+              "item": "GAD6",
+              "G": 0.729,
+              "S_DEP": 0,
+              "S_ANX": 0.229
+            },
+            {
+              "item": "GAD7",
+              "G": 0.758,
+              "S_DEP": 0,
+              "S_ANX": 0.287
+            }
+          ]
+        }
+      },
+      "model_bifactor_s1": {
+        "label": "NHIS_ES PHQ-ADS-15 Bifactor-(S-1)",
+        "estimator": "WLSMV",
+        "n": 2323,
+        "converged": true,
+        "heywood_flag": false,
+        "chisq_scaled": 218.38,
+        "df": 83,
+        "CFI": 0.9935,
+        "TLI": 0.9918,
+        "RMSEA": 0.0265,
+        "RMSEA_ci_low": 0.0222,
+        "RMSEA_ci_high": 0.0308,
+        "SRMR": 0.0281,
+        "rodriguez": {
+          "omega_total": 0.9732,
+          "omega_H": 0.9435,
+          "omega_HS_dep": 0,
+          "omega_HS_anx": 0.1238,
+          "ECV": 0.9353,
+          "PUC": 0.5333,
+          "H_general": 0.9699,
+          "bipolar_s_dep": false,
+          "item_loadings": [
+            {
+              "item": "PHQ1",
+              "G": 0.825,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ2",
+              "G": 0.894,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ3",
+              "G": 0.801,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ4",
+              "G": 0.787,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ5",
+              "G": 0.798,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ6",
+              "G": 0.866,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ7",
+              "G": 0.843,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "PHQ8",
+              "G": 0.814,
+              "S_DEP": 0,
+              "S_ANX": 0
+            },
+            {
+              "item": "GAD1",
+              "G": 0.847,
+              "S_DEP": 0,
+              "S_ANX": 0.261
+            },
+            {
+              "item": "GAD2",
+              "G": 0.819,
+              "S_DEP": 0,
+              "S_ANX": 0.317
+            },
+            {
+              "item": "GAD3",
+              "G": 0.801,
+              "S_DEP": 0,
+              "S_ANX": 0.404
+            },
+            {
+              "item": "GAD4",
+              "G": 0.852,
+              "S_DEP": 0,
+              "S_ANX": 0.331
+            },
+            {
+              "item": "GAD5",
+              "G": 0.82,
+              "S_DEP": 0,
+              "S_ANX": 0.341
+            },
+            {
+              "item": "GAD6",
+              "G": 0.728,
+              "S_DEP": 0,
+              "S_ANX": 0.23
+            },
+            {
+              "item": "GAD7",
+              "G": 0.757,
+              "S_DEP": 0,
+              "S_ANX": 0.288
+            }
+          ]
+        }
+      }
+    }
+  }
+}

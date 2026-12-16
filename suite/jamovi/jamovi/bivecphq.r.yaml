@@ -1,0 +1,53 @@
+---
+name: bivecphq
+title: PHQ-9, GAD-7 y PHQ-ADS — Informe Psicométrico (BIVEC Open Lab)
+jrs: '1.1'
+
+items:
+    - name: summary_table
+      title: Resumen Descriptivo, Cribado y Algoritmo Dual DSM-5
+      type: Table
+      columns:
+        - name: scale
+          title: Escala
+          type: text
+        - name: n_valid
+          title: N válidos
+          type: integer
+        - name: mean
+          title: Media
+          type: number
+        - name: sd
+          title: DE
+          type: number
+        - name: median
+          title: Mediana
+          type: number
+        - name: pct_ge10
+          title: '% >= 10'
+          type: number
+        - name: pct_dsm_nuclear
+          title: '% Nuclear DSM (>=10 y PHQ1/2>=2)'
+          type: number
+        - name: pct_item9
+          title: '% Ítem 9 >= 1 (Alerta Clínica)'
+          type: number
+
+    - name: validity_table
+      title: Auditoría de Validez de Protocolos (Máscara Bits 1–64)
+      type: Table
+      columns:
+        - name: flag_name
+          title: Indicador de Validez
+          type: text
+        - name: count
+          title: Casos
+          type: integer
+        - name: pct
+          title: '%'
+          type: number
+
+    - name: citation_note
+      title: Cita APA 7 Oficial y Aviso de Dominio Público
+      type: Html
+...

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "co_cali_2022",
+    "filename": "co_cali_2022_raw.xls",
+    "url": "https://data.mendeley.com/public-files/datasets/h4kk7nr2cs/files/0b1ebf1d-81f6-4afa-a05d-2d61825427fd/file_downloaded",
+    "doi": "10.17632/h4kk7nr2cs.1",
+    "license": "CC BY 4.0",
+    "scales": [
+      "PHQ-9",
+      "GAD-7",
+      "PSS-10"
+    ],
+    "citation": "Martínez, L., Zafra, M., Trofimoff, V., & Mosquera, N. (2024). Subjective well-being and mental health: Dataset from a population survey (Cali, Colombia). Mendeley Data, V1.",
+    "bytes": 425984,
+    "sha256": "fd9c0e57f1ef1db2b02366bc3bf99a35ee2ff618811639ea42c4f05103b72c9b"
+  },
+  {
+    "id": "co_students_2022",
+    "filename": "co_students_2022_raw.xlsx",
+    "url": "https://data.mendeley.com/public-files/datasets/bytb22nf7m/files/d4e335a8-3565-49f4-bc07-84b16eb73175/file_downloaded",
+    "doi": "10.17632/bytb22nf7m.1",
+    "license": "CC BY 4.0",
+    "scales": [
+      "PHQ-9",
+      "GAD-7",
+      "PSS-10"
+    ],
+    "citation": "Martínez, L., Robles, E., Trofimoff, V., Vidal, N., Espada, A. D., Mosquera, N., Franco, B., & Sarmiento, V. (2022). Self-reported subjective well-being and mental health of college students - 2022. Mendeley Data, V1.",
+    "bytes": 482501,
+    "sha256": "31a19f1b2127a5acaae2e89175f60d84627afa2bbb918498a430550606c8b6f1"
+  },
+  {
+    "id": "mx_med_students",
+    "filename": "mx_med_students_raw.csv",
+    "url": "https://ndownloader.figshare.com/files/12990629",
+    "doi": "10.6084/m9.figshare.1305817",
+    "license": "CC BY 4.0",
+    "scales": [
+      "PHQ-9",
+      "GAD-7",
+      "Epworth"
+    ],
+    "citation": "Figshare Open Dataset (10.6084/m9.figshare.1305817). Mexican medical students mental health dataset (PHQ-9, GAD-7, Epworth).",
+    "bytes": 89130,
+    "sha256": "766c61e5ac0f2b666f3fb7432097f6d2efad5070d37262fe21611c8caa1c0b55"
+  },
+  {
+    "id": "nhis_2019_adult",
+    "filename": "adult19csv.zip",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2019/adult19csv.zip",
+    "doi": "CDC-NHIS-2019-ADULT",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "PHQ-8",
+      "GAD-7"
+    ],
+    "citation": "National Center for Health Statistics (CDC). (2020). National Health Interview Survey (NHIS) 2019 Sample Adult Public Use File.",
+    "bytes": 4372417,
+    "sha256": "fc105b045c46d871b029c5e6cefa797450fff9e4610fdc9a29e2af3137f16917"
+  },
+  {
+    "id": "nhis_2019_paradata",
+    "filename": "paradata19csv.zip",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2019/paradata19csv.zip",
+    "doi": "CDC-NHIS-2019-PARADATA",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "Paradata-Language"
+    ],
+    "citation": "National Center for Health Statistics (CDC). (2020). National Health Interview Survey (NHIS) 2019 Paradata Public Use File.",
+    "bytes": 1411405,
+    "sha256": "f6a15a2cad1e43aa9e0c398f0f48b13b58ba879e4d34e6a123b91615708da949"
+  },
+  {
+    "id": "nhis_2022_adult",
+    "filename": "adult22csv.zip",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2022/adult22csv.zip",
+    "doi": "CDC-NHIS-2022-ADULT",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "PHQ-8",
+      "GAD-7"
+    ],
+    "citation": "National Center for Health Statistics (CDC). (2023). National Health Interview Survey (NHIS) 2022 Sample Adult Public Use File.",
+    "bytes": 3654579,
+    "sha256": "25083298173acfff35c6635be0fbcaa3ff26b985e0a48fc5e7d9788761864dba"
+  },
+  {
+    "id": "nhis_2022_paradata",
+    "filename": "paradata22csv.zip",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2022/paradata22csv.zip",
+    "doi": "CDC-NHIS-2022-PARADATA",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "Paradata-Language"
+    ],
+    "citation": "National Center for Health Statistics (CDC). (2023). National Health Interview Survey (NHIS) 2022 Paradata Public Use File.",
+    "bytes": 1795599,
+    "sha256": "cfb6838add2480f03920a2d89df6889e5227d0b8c069eb7d68f6dbece6f09ee5"
+  },
+  {
+    "id": "nhanes_2013_demo",
+    "filename": "DEMO_H.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+    "doi": "CDC-NHANES-2013-2014",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "Demo-SIALANG"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2013-2014 DEMO_H.",
+    "bytes": 3833200,
+    "sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+  },
+  {
+    "id": "nhanes_2013_dpq",
+    "filename": "DPQ_H.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DPQ_H.xpt",
+    "doi": "CDC-NHANES-2013-2014",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "PHQ-9",
+      "DPQ100"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2013-2014 DPQ_H.",
+    "bytes": 523680,
+    "sha256": "b07c49c34a1a91b986f5ca0a1b577eba08ac8ee307010be5a66fc1ef80d8788c"
+  },
+  {
+    "id": "nhanes_2015_demo",
+    "filename": "DEMO_I.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt",
+    "doi": "CDC-NHANES-2015-2016",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "Demo-SIALANG"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2015-2016 DEMO_I.",
+    "bytes": 3756480,
+    "sha256": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d"
+  },
+  {
+    "id": "nhanes_2015_dpq",
+    "filename": "DPQ_I.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DPQ_I.xpt",
+    "doi": "CDC-NHANES-2015-2016",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "PHQ-9",
+      "DPQ100"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2015-2016 DPQ_I.",
+    "bytes": 507040,
+    "sha256": "6f4561aab077b9fd199a414fc516d6fedf40967266b81f1ab7b7d75afb72232d"
+  },
+  {
+    "id": "nhanes_2017_demo",
+    "filename": "DEMO_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt",
+    "doi": "CDC-NHANES-2017-2018",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "Demo-SIALANG"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2017-2018 DEMO_J.",
+    "bytes": 3412720,
+    "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec"
+  },
+  {
+    "id": "nhanes_2017_dpq",
+    "filename": "DPQ_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.xpt",
+    "doi": "CDC-NHANES-2017-2018",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "PHQ-9",
+      "DPQ100"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2017-2018 DPQ_J.",
+    "bytes": 489280,
+    "sha256": "1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24"
+  },
+  {
+    "id": "nhanes_2021_demo",
+    "filename": "DEMO_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+    "doi": "CDC-NHANES-2021-2023",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "Demo-SIALANG"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2021-2023 DEMO_L.",
+    "bytes": 2582160,
+    "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+  },
+  {
+    "id": "nhanes_2021_dpq",
+    "filename": "DPQ_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.xpt",
+    "doi": "CDC-NHANES-2021-2023",
+    "license": "Public Domain (U.S. Gov / CDC NCHS)",
+    "scales": [
+      "PHQ-9",
+      "DPQ100"
+    ],
+    "citation": "National Center for Health Statistics (CDC). NHANES 2021-2023 DPQ_L.",
+    "bytes": 560000,
+    "sha256": "25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b"
+  }
+]

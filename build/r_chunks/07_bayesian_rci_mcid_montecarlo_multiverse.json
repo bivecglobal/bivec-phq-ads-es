@@ -1,0 +1,425 @@
+{
+  "bayesian_ppv_npv": {
+    "phq9_ge10_negeri2021": {
+      "scale": "PHQ-9 >= 10 (Negeri et al., 2021)",
+      "sens": 0.85,
+      "spec": 0.85,
+      "lr_pos": 5.67,
+      "lr_neg": 0.18,
+      "by_prevalence": [
+        {
+          "prevalence_pct": 5,
+          "ppv_pct": 23,
+          "npv_pct": 99.1,
+          "false_positive_pct_of_positives": 77
+        },
+        {
+          "prevalence_pct": 10,
+          "ppv_pct": 38.6,
+          "npv_pct": 98.1,
+          "false_positive_pct_of_positives": 61.4
+        },
+        {
+          "prevalence_pct": 15,
+          "ppv_pct": 50,
+          "npv_pct": 97,
+          "false_positive_pct_of_positives": 50
+        },
+        {
+          "prevalence_pct": 25,
+          "ppv_pct": 65.4,
+          "npv_pct": 94.4,
+          "false_positive_pct_of_positives": 34.6
+        },
+        {
+          "prevalence_pct": 40,
+          "ppv_pct": 79.1,
+          "npv_pct": 89.5,
+          "false_positive_pct_of_positives": 20.9
+        }
+      ]
+    },
+    "gad7_ge10_plummer2016": {
+      "scale": "GAD-7 >= 10 (Plummer et al., 2016)",
+      "sens": 0.74,
+      "spec": 0.83,
+      "lr_pos": 4.35,
+      "lr_neg": 0.31,
+      "by_prevalence": [
+        {
+          "prevalence_pct": 5,
+          "ppv_pct": 18.6,
+          "npv_pct": 98.4,
+          "false_positive_pct_of_positives": 81.4
+        },
+        {
+          "prevalence_pct": 10,
+          "ppv_pct": 32.6,
+          "npv_pct": 96.6,
+          "false_positive_pct_of_positives": 67.4
+        },
+        {
+          "prevalence_pct": 15,
+          "ppv_pct": 43.4,
+          "npv_pct": 94.8,
+          "false_positive_pct_of_positives": 56.6
+        },
+        {
+          "prevalence_pct": 25,
+          "ppv_pct": 59.2,
+          "npv_pct": 90.5,
+          "false_positive_pct_of_positives": 40.8
+        },
+        {
+          "prevalence_pct": 40,
+          "ppv_pct": 74.4,
+          "npv_pct": 82.7,
+          "false_positive_pct_of_positives": 25.6
+        }
+      ]
+    },
+    "gad7_ge8_plummer2016_optimal": {
+      "scale": "GAD-7 >= 8 óptimo (Plummer et al., 2016)",
+      "sens": 0.83,
+      "spec": 0.84,
+      "lr_pos": 5.19,
+      "lr_neg": 0.2,
+      "by_prevalence": [
+        {
+          "prevalence_pct": 5,
+          "ppv_pct": 21.4,
+          "npv_pct": 98.9,
+          "false_positive_pct_of_positives": 78.6
+        },
+        {
+          "prevalence_pct": 10,
+          "ppv_pct": 36.6,
+          "npv_pct": 97.8,
+          "false_positive_pct_of_positives": 63.4
+        },
+        {
+          "prevalence_pct": 15,
+          "ppv_pct": 47.8,
+          "npv_pct": 96.6,
+          "false_positive_pct_of_positives": 52.2
+        },
+        {
+          "prevalence_pct": 25,
+          "ppv_pct": 63.4,
+          "npv_pct": 93.7,
+          "false_positive_pct_of_positives": 36.6
+        },
+        {
+          "prevalence_pct": 40,
+          "ppv_pct": 77.6,
+          "npv_pct": 88.1,
+          "false_positive_pct_of_positives": 22.4
+        }
+      ]
+    }
+  },
+  "rci_stratified": {
+    "phq9_ENDES_PE_2025": {
+      "stratum": "PHQ-9 Perú Adultos (ENDES 2025)",
+      "sd": 4.16,
+      "omega_local": 0.878,
+      "etm_omega": 1.45,
+      "rci95_omega_exact": 4.03,
+      "rci95_omega_pts": 5,
+      "r_tt_ref": 0.84,
+      "r_tt_source": "Kroenke et al. (2001) 48h",
+      "etm_rtt": 1.66,
+      "rci90_rtt_exact": 3.87,
+      "rci95_rtt_exact": 4.61,
+      "rci95_rtt_pts": 5
+    },
+    "phq9_CALI_ADULT": {
+      "stratum": "PHQ-9 Colombia Adultos (Cali 2022, cara a cara)",
+      "sd": 6.2,
+      "omega_local": 0.886,
+      "etm_omega": 2.09,
+      "rci95_omega_exact": 5.8,
+      "rci95_omega_pts": 6,
+      "r_tt_ref": 0.84,
+      "r_tt_source": "Kroenke et al. (2001) 48h",
+      "etm_rtt": 2.48,
+      "rci90_rtt_exact": 5.77,
+      "rci95_rtt_exact": 6.87,
+      "rci95_rtt_pts": 7
+    },
+    "phq9_CALI_UNIV": {
+      "stratum": "PHQ-9 Universitarios (Autoinf. digital)",
+      "sd": 6.25,
+      "omega_local": 0.878,
+      "etm_omega": 2.18,
+      "rci95_omega_exact": 6.05,
+      "rci95_omega_pts": 7,
+      "r_tt_ref": 0.84,
+      "r_tt_source": "Kroenke et al. (2001) 48h",
+      "etm_rtt": 2.5,
+      "rci90_rtt_exact": 5.82,
+      "rci95_rtt_exact": 6.93,
+      "rci95_rtt_pts": 7
+    },
+    "gad7_NHIS_US_ES": {
+      "stratum": "GAD-7 EE. UU. Español (NHIS CAPI)",
+      "sd": 3.13,
+      "omega_local": 0.894,
+      "etm_omega": 1.02,
+      "rci95_omega_exact": 2.82,
+      "rci95_omega_pts": 3,
+      "r_tt_ref": 0.83,
+      "r_tt_source": "Spitzer et al. (2006) 7d",
+      "etm_rtt": 1.29,
+      "rci90_rtt_exact": 3,
+      "rci95_rtt_exact": 3.57,
+      "rci95_rtt_pts": 4
+    },
+    "gad7_CALI_ADULT": {
+      "stratum": "GAD-7 Colombia Adultos (Cali 2022, cara a cara)",
+      "sd": 5.62,
+      "omega_local": 0.891,
+      "etm_omega": 1.85,
+      "rci95_omega_exact": 5.14,
+      "rci95_omega_pts": 6,
+      "r_tt_ref": 0.83,
+      "r_tt_source": "Spitzer et al. (2006) 7d",
+      "etm_rtt": 2.32,
+      "rci90_rtt_exact": 5.39,
+      "rci95_rtt_exact": 6.42,
+      "rci95_rtt_pts": 7
+    },
+    "gad7_CALI_UNIV": {
+      "stratum": "GAD-7 Universitarios (Autoinf. digital)",
+      "sd": 4.92,
+      "omega_local": 0.87,
+      "etm_omega": 1.77,
+      "rci95_omega_exact": 4.92,
+      "rci95_omega_pts": 5,
+      "r_tt_ref": 0.83,
+      "r_tt_source": "Spitzer et al. (2006) 7d",
+      "etm_rtt": 2.03,
+      "rci90_rtt_exact": 4.72,
+      "rci95_rtt_exact": 5.62,
+      "rci95_rtt_pts": 6
+    },
+    "ads16_CALI_ADULT": {
+      "stratum": "PHQ-ADS-16 Adultos (Cali 2022, cara a cara)",
+      "sd": 11.15,
+      "omega_local": 0.933,
+      "etm_omega": 2.89,
+      "rci95_omega_exact": 8.02,
+      "rci95_omega_pts": 9,
+      "r_tt_ref": 0.85,
+      "r_tt_source": "Cota operativa conservadora v1.0",
+      "etm_rtt": 4.32,
+      "rci90_rtt_exact": 10.04,
+      "rci95_rtt_exact": 11.97,
+      "rci95_rtt_pts": 12
+    },
+    "ads16_CALI_UNIV": {
+      "stratum": "PHQ-ADS-16 Universitarios (Autoinf. digital)",
+      "sd": 10.43,
+      "omega_local": 0.922,
+      "etm_omega": 2.91,
+      "rci95_omega_exact": 8.06,
+      "rci95_omega_pts": 9,
+      "r_tt_ref": 0.85,
+      "r_tt_source": "Cota operativa conservadora v1.0",
+      "etm_rtt": 4.04,
+      "rci90_rtt_exact": 9.4,
+      "rci95_rtt_exact": 11.2,
+      "rci95_rtt_pts": 12
+    }
+  },
+  "mcid_kounali2022": {
+    "phq9_moderate_pct_reduction": 20,
+    "gad7_moderate_pct_reduction": 20,
+    "response_pct_reduction": 50,
+    "remission_cutoff": 10,
+    "citation": "Kounali et al. (2022), Psychological Medicine, 52(10), 1875-1882"
+  },
+  "montecarlo_power_10k": {
+    "PHQ9_ENDES_PE_red20": {
+      "n_per_group_gpower_normal": 1026,
+      "actual_power_at_gpower_n_pct": 86.2,
+      "n_per_group_mc_10k_80pct": 861,
+      "achieved_power_10k_pct": 80.2,
+      "wilcoxon_power_at_mc_n_pct": 36.6,
+      "empirical_cohen_d": 0.134,
+      "inflation_ratio_vs_gpower": 0.84,
+      "pct_zeros": 51,
+      "mean_baseline": 2.57,
+      "sd_baseline": 4.16,
+      "mean_treated": 2.06,
+      "sd_treated": 3.39,
+      "scenario_id": "PHQ9_ENDES_PE_red20",
+      "stratum": "PHQ-9 Adultos CAPI (Perú ENDES 2025)",
+      "effect": "Reducción 20 % (MCID Kounali)"
+    },
+    "PHQ9_ENDES_PE_red30": {
+      "n_per_group_gpower_normal": 456,
+      "actual_power_at_gpower_n_pct": 89.7,
+      "n_per_group_mc_10k_80pct": 345,
+      "achieved_power_10k_pct": 80.6,
+      "wilcoxon_power_at_mc_n_pct": 36.9,
+      "empirical_cohen_d": 0.21,
+      "inflation_ratio_vs_gpower": 0.76,
+      "pct_zeros": 51,
+      "mean_baseline": 2.57,
+      "sd_baseline": 4.16,
+      "mean_treated": 1.81,
+      "sd_treated": 3,
+      "scenario_id": "PHQ9_ENDES_PE_red30",
+      "stratum": "PHQ-9 Adultos CAPI (Perú ENDES 2025)",
+      "effect": "Reducción 30 %"
+    },
+    "PHQ9_CALI_AD_red20": {
+      "n_per_group_gpower_normal": 440,
+      "actual_power_at_gpower_n_pct": 87.8,
+      "n_per_group_mc_10k_80pct": 361,
+      "achieved_power_10k_pct": 81.2,
+      "wilcoxon_power_at_mc_n_pct": 58.2,
+      "empirical_cohen_d": 0.212,
+      "inflation_ratio_vs_gpower": 0.82,
+      "pct_zeros": 20.4,
+      "mean_baseline": 5.86,
+      "sd_baseline": 6.2,
+      "mean_treated": 4.66,
+      "sd_treated": 5.03,
+      "scenario_id": "PHQ9_CALI_AD_red20",
+      "stratum": "PHQ-9 Adultos Cali 2022 (cara a cara)",
+      "effect": "Reducción 20 % (MCID Kounali)"
+    },
+    "PHQ9_CALI_AD_red30": {
+      "n_per_group_gpower_normal": 196,
+      "actual_power_at_gpower_n_pct": 91.8,
+      "n_per_group_mc_10k_80pct": 147,
+      "achieved_power_10k_pct": 80.4,
+      "wilcoxon_power_at_mc_n_pct": 56.4,
+      "empirical_cohen_d": 0.327,
+      "inflation_ratio_vs_gpower": 0.75,
+      "pct_zeros": 20.4,
+      "mean_baseline": 5.86,
+      "sd_baseline": 6.2,
+      "mean_treated": 4.09,
+      "sd_treated": 4.46,
+      "scenario_id": "PHQ9_CALI_AD_red30",
+      "stratum": "PHQ-9 Adultos Cali 2022 (cara a cara)",
+      "effect": "Reducción 30 %"
+    },
+    "PHQ9_CALI_UN_red20": {
+      "n_per_group_gpower_normal": 191,
+      "actual_power_at_gpower_n_pct": 86.7,
+      "n_per_group_mc_10k_80pct": 166,
+      "achieved_power_10k_pct": 81.6,
+      "wilcoxon_power_at_mc_n_pct": 73.6,
+      "empirical_cohen_d": 0.315,
+      "inflation_ratio_vs_gpower": 0.87,
+      "pct_zeros": 3.8,
+      "mean_baseline": 8.98,
+      "sd_baseline": 6.25,
+      "mean_treated": 7.18,
+      "sd_treated": 5.17,
+      "scenario_id": "PHQ9_CALI_UN_red20",
+      "stratum": "PHQ-9 Universitarios (Autoinf. digital)",
+      "effect": "Reducción 20 % (MCID Kounali)"
+    },
+    "PHQ9_CALI_UN_d030": {
+      "n_per_group_gpower_normal": 175,
+      "actual_power_at_gpower_n_pct": 80.2,
+      "n_per_group_mc_10k_80pct": 176,
+      "achieved_power_10k_pct": 80.1,
+      "wilcoxon_power_at_mc_n_pct": 86,
+      "empirical_cohen_d": 0.3,
+      "inflation_ratio_vs_gpower": 1.01,
+      "pct_zeros": 3.8,
+      "mean_baseline": 8.98,
+      "sd_baseline": 6.25,
+      "mean_treated": 7.13,
+      "sd_treated": 6.11,
+      "scenario_id": "PHQ9_CALI_UN_d030",
+      "stratum": "PHQ-9 Universitarios (Autoinf. digital)",
+      "effect": "Efecto d = 0,30"
+    },
+    "GAD7_NHIS_ES_red25": {
+      "n_per_group_gpower_normal": 1170,
+      "actual_power_at_gpower_n_pct": 90,
+      "n_per_group_mc_10k_80pct": 919,
+      "achieved_power_10k_pct": 81.8,
+      "wilcoxon_power_at_mc_n_pct": 40.5,
+      "empirical_cohen_d": 0.132,
+      "inflation_ratio_vs_gpower": 0.79,
+      "pct_zeros": 64.6,
+      "mean_baseline": 1.45,
+      "sd_baseline": 3.12,
+      "mean_treated": 1.08,
+      "sd_treated": 2.38,
+      "scenario_id": "GAD7_NHIS_ES_red25",
+      "stratum": "GAD-7 Adultos CAPI (EE. UU. Español)",
+      "effect": "Reducción 25 %"
+    },
+    "GAD7_CALI_AD_red20": {
+      "n_per_group_gpower_normal": 418,
+      "actual_power_at_gpower_n_pct": 88.3,
+      "n_per_group_mc_10k_80pct": 335,
+      "achieved_power_10k_pct": 80,
+      "wilcoxon_power_at_mc_n_pct": 51.9,
+      "empirical_cohen_d": 0.216,
+      "inflation_ratio_vs_gpower": 0.8,
+      "pct_zeros": 23.4,
+      "mean_baseline": 5.45,
+      "sd_baseline": 5.62,
+      "mean_treated": 4.34,
+      "sd_treated": 4.58,
+      "scenario_id": "GAD7_CALI_AD_red20",
+      "stratum": "GAD-7 Adultos Cali 2022 (cara a cara)",
+      "effect": "Reducción 20 %"
+    },
+    "GAD7_CALI_AD_d030": {
+      "n_per_group_gpower_normal": 175,
+      "actual_power_at_gpower_n_pct": 81,
+      "n_per_group_mc_10k_80pct": 176,
+      "achieved_power_10k_pct": 80.9,
+      "wilcoxon_power_at_mc_n_pct": 93,
+      "empirical_cohen_d": 0.302,
+      "inflation_ratio_vs_gpower": 1.01,
+      "pct_zeros": 23.4,
+      "mean_baseline": 5.45,
+      "sd_baseline": 5.62,
+      "mean_treated": 3.84,
+      "sd_treated": 5.05,
+      "scenario_id": "GAD7_CALI_AD_d030",
+      "stratum": "GAD-7 Adultos Cali 2022 (cara a cara)",
+      "effect": "Efecto d = 0,30"
+    }
+  },
+  "multiverse_sensitivity": {
+    "pe25_phq9_wlsmv_weighted": {
+      "CFI": 0.9813,
+      "RMSEA": 0.0391,
+      "SRMR": 0.0483
+    },
+    "pe25_phq9_wlsmv_unweighted": {
+      "CFI": 0.979,
+      "RMSEA": 0.0726,
+      "SRMR": 0.0469
+    },
+    "pe25_phq9_mlr_continuous": {
+      "CFI": 0.9278,
+      "RMSEA": 0.0527,
+      "SRMR": 0.0468
+    },
+    "cali_ads16_bifactor_wlsmv": {
+      "CFI": 0.9909,
+      "RMSEA": 0.0444,
+      "SRMR": 0.0263,
+      "model_label": "CALI_ADULT PHQ-ADS-16 Bifactor-Sym"
+    },
+    "cali_ads16_bifactor_mlr": {
+      "CFI": 0.9755,
+      "RMSEA": 0.0375,
+      "SRMR": 0.0252
+    }
+  }
+}

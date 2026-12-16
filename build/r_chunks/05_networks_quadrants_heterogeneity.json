@@ -1,0 +1,750 @@
+{
+  "networks": {
+    "CALI_ADULT_16": {
+      "stratum": "CALI_ADULT_16",
+      "n": 1270,
+      "n_nonzero_edges": 95,
+      "bridge_expected_influence": {
+        "PHQ2": 0.4362,
+        "PHQ6": 0.3153,
+        "GAD6": 0.3055,
+        "GAD7": 0.2938,
+        "GAD4": 0.2857,
+        "GAD5": 0.2557,
+        "PHQ8": 0.2439,
+        "GAD1": 0.2004,
+        "GAD3": 0.1322,
+        "PHQ7": 0.1291,
+        "PHQ3": 0.1282,
+        "PHQ1": 0.126,
+        "GAD2": 0.1176,
+        "PHQ4": 0.1014,
+        "PHQ9": 0.0652,
+        "PHQ5": 0.0456
+      },
+      "top_bridge_edges": [
+        {
+          "from": "PHQ6",
+          "to": "GAD7",
+          "weight": 0.1773
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD1",
+          "weight": 0.1599
+        },
+        {
+          "from": "PHQ8",
+          "to": "GAD5",
+          "weight": 0.114
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD3",
+          "weight": 0.1127
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD4",
+          "weight": 0.1107
+        },
+        {
+          "from": "PHQ5",
+          "to": "GAD1",
+          "weight": 0.1097
+        },
+        {
+          "from": "PHQ3",
+          "to": "GAD5",
+          "weight": 0.0832
+        },
+        {
+          "from": "PHQ8",
+          "to": "GAD7",
+          "weight": 0.0817
+        },
+        {
+          "from": "PHQ8",
+          "to": "GAD2",
+          "weight": 0.0791
+        },
+        {
+          "from": "PHQ5",
+          "to": "GAD3",
+          "weight": -0.0753
+        }
+      ],
+      "weights_matrix": [
+        [0, 0.2968, 0.0002, 0.0151, 0.1298, 0.0428, 0.1531, 0.0316, 0.0323, 0.0266, 0, 0, 0.0599, -0.0339, 0.0623, 0.0111],
+        [0.2968, 0, 0.0975, 0.1568, -0.0404, 0.1605, 0.0167, 0, 0.0992, 0.1599, 0.04, 0.1127, 0.1107, 0, 0.0129, 0],
+        [0.0002, 0.0975, 0, 0.1875, 0.2479, 0.0337, 0.075, -0.1083, 0.0616, -0.0438, -0.0243, 0.0326, 0.0302, 0.0832, 0.0504, 0],
+        [0.0151, 0.1568, 0.1875, 0, 0.1143, -0.0099, 0.1595, 0.1556, -0.0609, 0, 0.005, 0, 0.042, -0.02, 0.0745, 0],
+        [0.1298, -0.0404, 0.2479, 0.1143, 0, 0.1381, 0.0222, 0.0939, 0.0496, 0.1097, 0, -0.0753, 0, 0, 0.0112, 0],
+        [0.0428, 0.1605, 0.0337, -0.0099, 0.1381, 0, 0.2335, 0.095, 0.1996, 0, 0, 0.0326, 0.0104, 0.042, 0.0531, 0.1773],
+        [0.1531, 0.0167, 0.075, 0.1595, 0.0222, 0.2335, 0, 0.2212, 0.1138, 0.0201, 0.0179, 0.0296, 0, 0.0546, 0, 0.0069],
+        [0.0316, 0, -0.1083, 0.1556, 0.0939, 0.095, 0.2212, 0, 0.1938, -0.072, 0.0791, 0, 0, 0.114, 0.0411, 0.0817],
+        [0.0323, 0.0992, 0.0616, -0.0609, 0.0496, 0.1996, 0.1138, 0.1938, 0, 0, 0, 0, 0.0325, 0.0159, 0, 0.0168],
+        [0.0266, 0.1599, -0.0438, 0, 0.1097, 0, 0.0201, -0.072, 0, 0, 0.2471, 0.1084, 0.0835, 0.113, 0.119, 0.0183],
+        [0, 0.04, -0.0243, 0.005, 0, 0, 0.0179, 0.0791, 0, 0.2471, 0, 0.392, 0.0897, 0, 0, 0.0119],
+        [0, 0.1127, 0.0326, 0, -0.0753, 0.0326, 0.0296, 0, 0, 0.1084, 0.392, 0, 0.1492, 0.1422, 0.0279, 0.1531],
+        [0.0599, 0.1107, 0.0302, 0.042, 0, 0.0104, 0, 0, 0.0325, 0.0835, 0.0897, 0.1492, 0, 0.3325, 0.1179, 0.0389],
+        [-0.0339, 0, 0.0832, -0.02, 0, 0.042, 0.0546, 0.114, 0.0159, 0.113, 0, 0.1422, 0.3325, 0, 0.1036, 0.0221],
+        [0.0623, 0.0129, 0.0504, 0.0745, 0.0112, 0.0531, 0, 0.0411, 0, 0.119, 0, 0.0279, 0.1179, 0.1036, 0, 0.2089],
+        [0.0111, 0, 0, 0, 0, 0.1773, 0.0069, 0.0817, 0.0168, 0.0183, 0.0119, 0.1531, 0.0389, 0.0221, 0.2089, 0]
+      ]
+    },
+    "CALI_UNIV_16": {
+      "stratum": "CALI_UNIV_16",
+      "n": 2992,
+      "n_nonzero_edges": 82,
+      "bridge_expected_influence": {
+        "PHQ8": 0.4343,
+        "GAD5": 0.3649,
+        "PHQ2": 0.3491,
+        "GAD7": 0.3259,
+        "GAD4": 0.2728,
+        "GAD6": 0.266,
+        "PHQ6": 0.2256,
+        "PHQ4": 0.2021,
+        "PHQ7": 0.1617,
+        "GAD2": 0.1607,
+        "GAD1": 0.143,
+        "GAD3": 0.1384,
+        "PHQ3": 0.1187,
+        "PHQ5": 0.0758,
+        "PHQ9": 0.0689,
+        "PHQ1": 0.0355
+      },
+      "top_bridge_edges": [
+        {
+          "from": "PHQ8",
+          "to": "GAD5",
+          "weight": 0.2267
+        },
+        {
+          "from": "PHQ6",
+          "to": "GAD7",
+          "weight": 0.1411
+        },
+        {
+          "from": "PHQ8",
+          "to": "GAD7",
+          "weight": 0.1134
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD4",
+          "weight": 0.096
+        },
+        {
+          "from": "PHQ8",
+          "to": "GAD2",
+          "weight": 0.0804
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD1",
+          "weight": 0.0776
+        },
+        {
+          "from": "PHQ4",
+          "to": "GAD4",
+          "weight": 0.0724
+        },
+        {
+          "from": "PHQ7",
+          "to": "GAD5",
+          "weight": 0.0709
+        },
+        {
+          "from": "PHQ4",
+          "to": "GAD6",
+          "weight": 0.0694
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD3",
+          "weight": 0.0692
+        }
+      ],
+      "weights_matrix": [
+        [0, 0.3216, 0.086, 0.1254, 0.0403, 0.0477, 0.1034, 0, 0.0013, -0.0069, 0, 0, 0, -0.0157, 0.0581, 0],
+        [0.3216, 0, 0.0456, 0.0755, 0, 0.2116, 0, 0.0267, 0.2526, 0.0776, 0.0504, 0.0692, 0.096, 0, 0.0294, 0.0265],
+        [0.086, 0.0456, 0, 0.2541, 0.1583, 0, 0.0666, 0.0034, 0, 0, 0, 0, 0.0557, 0.0631, 0, 0],
+        [0.1254, 0.0755, 0.2541, 0, 0.1971, 0.0314, 0.0969, 0, 0.0096, 0.0603, 0, 0, 0.0724, 0, 0.0694, 0],
+        [0.0403, 0, 0.1583, 0.1971, 0, 0.1127, 0.1091, 0.1643, 0.0355, 0, 0.0247, 0, 0, 0.0283, 0.0228, 0],
+        [0.0477, 0.2116, 0, 0.0314, 0.1127, 0, 0.1124, 0, 0.3019, 0, 0.0051, 0.0427, 0.0389, -0.0083, 0.006, 0.1411],
+        [0.1034, 0, 0.0666, 0.0969, 0.1091, 0.1124, 0, 0.1871, 0.0936, 0.0094, 0, 0.0265, 0.0098, 0.0709, 0.0451, 0],
+        [0, 0.0267, 0.0034, 0, 0.1643, 0, 0.1871, 0, 0.0814, 0.0026, 0.0804, 0, 0, 0.2267, 0.0111, 0.1134],
+        [0.0013, 0.2526, 0, 0.0096, 0.0355, 0.3019, 0.0936, 0.0814, 0, 0, 0, 0, 0, 0, 0.0241, 0.0448],
+        [-0.0069, 0.0776, 0, 0.0603, 0, 0, 0.0094, 0.0026, 0, 0, 0.2079, 0.2266, 0.1132, 0.1323, 0.0041, 0.1262],
+        [0, 0.0504, 0, 0, 0.0247, 0.0051, 0, 0.0804, 0, 0.2079, 0, 0.24, 0.1391, 0.0401, 0.0069, 0],
+        [0, 0.0692, 0, 0, 0, 0.0427, 0.0265, 0, 0, 0.2266, 0.24, 0, 0.2428, 0, 0.0947, 0.1662],
+        [0, 0.096, 0.0557, 0.0724, 0, 0.0389, 0.0098, 0, 0, 0.1132, 0.1391, 0.2428, 0, 0.2562, 0.1007, 0],
+        [-0.0157, 0, 0.0631, 0, 0.0283, -0.0083, 0.0709, 0.2267, 0, 0.1323, 0.0401, 0, 0.2562, 0, 0.0384, 0.0604],
+        [0.0581, 0.0294, 0, 0.0694, 0.0228, 0.006, 0.0451, 0.0111, 0.0241, 0.0041, 0.0069, 0.0947, 0.1007, 0.0384, 0, 0.1363],
+        [0, 0.0265, 0, 0, 0, 0.1411, 0, 0.1134, 0.0448, 0.1262, 0, 0.1662, 0, 0.0604, 0.1363, 0]
+      ]
+    },
+    "MX_MED_16": {
+      "stratum": "MX_MED_16",
+      "n": 765,
+      "n_nonzero_edges": 70,
+      "bridge_expected_influence": {
+        "GAD5": 0.3943,
+        "PHQ8": 0.3911,
+        "GAD7": 0.3315,
+        "PHQ2": 0.3306,
+        "GAD6": 0.257,
+        "GAD4": 0.2525,
+        "PHQ4": 0.2031,
+        "GAD2": 0.1676,
+        "GAD1": 0.1388,
+        "PHQ6": 0.1336,
+        "PHQ9": 0.1245,
+        "PHQ1": 0.1184,
+        "PHQ3": 0.11,
+        "PHQ7": 0.1098,
+        "PHQ5": 0.0664,
+        "GAD3": 0.0458
+      },
+      "top_bridge_edges": [
+        {
+          "from": "PHQ8",
+          "to": "GAD5",
+          "weight": 0.3063
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD7",
+          "weight": 0.1852
+        },
+        {
+          "from": "PHQ9",
+          "to": "GAD7",
+          "weight": 0.1245
+        },
+        {
+          "from": "PHQ1",
+          "to": "GAD6",
+          "weight": 0.1184
+        },
+        {
+          "from": "PHQ4",
+          "to": "GAD4",
+          "weight": 0.0958
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD4",
+          "weight": 0.091
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD1",
+          "weight": 0.084
+        },
+        {
+          "from": "PHQ6",
+          "to": "GAD2",
+          "weight": 0.0813
+        },
+        {
+          "from": "PHQ7",
+          "to": "GAD4",
+          "weight": 0.0558
+        },
+        {
+          "from": "PHQ4",
+          "to": "GAD2",
+          "weight": 0.0532
+        }
+      ],
+      "weights_matrix": [
+        [0, 0.0844, 0.0837, 0.0912, 0, 0.1528, 0.0969, 0.0422, 0, 0, 0, 0, 0, 0, 0.1184, 0],
+        [0.0844, 0, 0, 0.0649, 0, 0.2777, 0.0965, 0.0124, 0.1877, 0.084, 0, 0, 0.091, -0.0296, 0, 0.1852],
+        [0.0837, 0, 0, 0.2445, 0.1461, 0, 0.1434, 0, 0.0144, 0, 0.002, 0.0458, 0.0099, 0.0523, 0, 0],
+        [0.0912, 0.0649, 0.2445, 0, 0.2286, 0, 0, 0, 0, 0.0448, 0.0532, 0, 0.0958, 0, 0.0093, 0],
+        [0, 0, 0.1461, 0.2286, 0, 0.1456, 0.1029, 0.1743, -0.0813, 0, 0, 0, 0, 0.0336, 0.0328, 0],
+        [0.1528, 0.2777, 0, 0, 0.1456, 0, 0.0295, 0, 0.3466, 0, 0.0813, 0, 0, 0, 0.0523, 0],
+        [0.0969, 0.0965, 0.1434, 0, 0.1029, 0.0295, 0, 0.1824, 0.0392, 0, 0.0006, 0, 0.0558, 0.0316, 0, 0.0218],
+        [0.0422, 0.0124, 0, 0, 0.1743, 0, 0.1824, 0, 0.1281, 0.01, 0.0305, 0, 0, 0.3063, 0.0442, 0],
+        [0, 0.1877, 0.0144, 0, -0.0813, 0.3466, 0.0392, 0.1281, 0, 0, 0, 0, 0, 0, 0, 0.1245],
+        [0, 0.084, 0, 0.0448, 0, 0, 0, 0.01, 0, 0, 0.3753, 0.108, 0.112, 0.032, 0.0517, 0.0841],
+        [0, 0, 0.002, 0.0532, 0, 0.0813, 0.0006, 0.0305, 0, 0.3753, 0, 0.532, 0.1124, 0, 0.0328, 0.162],
+        [0, 0, 0.0458, 0, 0, 0, 0, 0, 0, 0.108, 0.532, 0, 0.168, 0, 0.0742, 0.0135],
+        [0, 0.091, 0.0099, 0.0958, 0, 0, 0.0558, 0, 0, 0.112, 0.1124, 0.168, 0, 0.2505, 0.1186, 0.0016],
+        [0, -0.0296, 0.0523, 0, 0.0336, 0, 0.0316, 0.3063, 0, 0.032, 0, 0, 0.2505, 0, 0.1304, 0.0408],
+        [0.1184, 0, 0, 0.0093, 0.0328, 0.0523, 0, 0.0442, 0, 0.0517, 0.0328, 0.0742, 0.1186, 0.1304, 0, 0.1192],
+        [0, 0.1852, 0, 0, 0, 0, 0.0218, 0, 0.1245, 0.0841, 0.162, 0.0135, 0.0016, 0.0408, 0.1192, 0]
+      ]
+    },
+    "NHIS_US_ES_15": {
+      "stratum": "NHIS_US_ES_15",
+      "n": 2323,
+      "n_nonzero_edges": 83,
+      "bridge_expected_influence": {
+        "GAD1": 0.4948,
+        "PHQ6": 0.4543,
+        "GAD4": 0.3726,
+        "PHQ2": 0.3376,
+        "GAD5": 0.2985,
+        "GAD2": 0.2757,
+        "GAD6": 0.2731,
+        "PHQ8": 0.2637,
+        "PHQ7": 0.2449,
+        "PHQ4": 0.2313,
+        "PHQ5": 0.1707,
+        "GAD7": 0.16,
+        "PHQ3": 0.1353,
+        "PHQ1": 0.0802,
+        "GAD3": 0.0432
+      },
+      "top_bridge_edges": [
+        {
+          "from": "PHQ2",
+          "to": "GAD1",
+          "weight": 0.1789
+        },
+        {
+          "from": "PHQ8",
+          "to": "GAD5",
+          "weight": 0.1673
+        },
+        {
+          "from": "PHQ6",
+          "to": "GAD6",
+          "weight": 0.1204
+        },
+        {
+          "from": "PHQ7",
+          "to": "GAD4",
+          "weight": 0.111
+        },
+        {
+          "from": "PHQ8",
+          "to": "GAD1",
+          "weight": 0.108
+        },
+        {
+          "from": "PHQ6",
+          "to": "GAD2",
+          "weight": 0.0987
+        },
+        {
+          "from": "PHQ2",
+          "to": "GAD2",
+          "weight": 0.0964
+        },
+        {
+          "from": "PHQ3",
+          "to": "GAD5",
+          "weight": 0.0958
+        },
+        {
+          "from": "PHQ4",
+          "to": "GAD6",
+          "weight": 0.0906
+        },
+        {
+          "from": "PHQ4",
+          "to": "GAD1",
+          "weight": 0.0824
+        }
+      ],
+      "weights_matrix": [
+        [0, 0.3557, 0, 0.2229, 0.068, 0.0528, 0.1004, 0, 0, 0.0309, 0.0443, 0.035, -0.0256, 0, -0.0045],
+        [0.3557, 0, 0.1426, 0.03, 0, 0.2366, 0.0721, 0, 0.1789, 0.0964, 0.0337, 0, 0, 0, 0.0286],
+        [0, 0.1426, 0, 0.2216, 0.1533, -0.0313, 0, 0.1993, 0.0343, 0, -0.0485, 0.0775, 0.0958, -0.0239, 0],
+        [0.2229, 0.03, 0.2216, 0, 0.1517, 0, 0.0437, -0.0375, 0.0824, 0.0305, -0.0428, 0.0706, 0, 0.0906, 0],
+        [0.068, 0, 0.1533, 0.1517, 0, 0.12, 0.0645, 0.1375, 0.0108, 0.0036, 0, 0.0777, 0, 0.0471, 0.0316],
+        [0.0528, 0.2366, -0.0313, 0, 0.12, 0, 0.065, 0, 0.0805, 0.0987, 0.0185, 0.0507, 0.061, 0.1204, 0.0245],
+        [0.1004, 0.0721, 0, 0.0437, 0.0645, 0.065, 0, 0.3781, 0, 0.0156, 0.0582, 0.111, 0, 0.0119, 0.0483],
+        [0, 0, 0.1993, -0.0375, 0.1375, 0, 0.3781, 0, 0.108, 0, -0.0203, -0.0498, 0.1673, 0.0271, 0.0315],
+        [0, 0.1789, 0.0343, 0.0824, 0.0108, 0.0805, 0, 0.108, 0, 0.2342, 0.2068, 0.0548, 0.0101, 0.0332, 0.102],
+        [0.0309, 0.0964, 0, 0.0305, 0.0036, 0.0987, 0.0156, 0, 0.2342, 0, 0.2041, 0.0084, 0.1873, 0, 0.0323],
+        [0.0443, 0.0337, -0.0485, -0.0428, 0, 0.0185, 0.0582, -0.0203, 0.2068, 0.2041, 0, 0.2097, 0.0965, 0.0937, 0.1529],
+        [0.035, 0, 0.0775, 0.0706, 0.0777, 0.0507, 0.111, -0.0498, 0.0548, 0.0084, 0.2097, 0, 0.3554, 0.0363, 0.1481],
+        [-0.0256, 0, 0.0958, 0, 0, 0.061, 0, 0.1673, 0.0101, 0.1873, 0.0965, 0.3554, 0, 0.1211, 0.0162],
+        [0, 0, -0.0239, 0.0906, 0.0471, 0.1204, 0.0119, 0.0271, 0.0332, 0, 0.0937, 0.0363, 0.1211, 0, 0.1744],
+        [-0.0045, 0.0286, 0, 0, 0.0316, 0.0245, 0.0483, 0.0315, 0.102, 0.0323, 0.1529, 0.1481, 0.0162, 0.1744, 0]
+      ]
+    },
+    "replicability": {
+      "r_cali_adult_vs_univ_16": 0.746,
+      "r_cali_adult_vs_mx_16": 0.625,
+      "r_cali_adult_vs_nhis_15": 0.579
+    }
+  },
+  "heterogeneity_dual_algo": {
+    "ENDES_PE_ALL_2018_2025": {
+      "stratum": "ENDES_PE_2018_2025",
+      "n_total": 181822,
+      "n_phq9_ge10": 12550,
+      "unique_dsm_binary_profiles": 506,
+      "unique_raw_03_profiles": 7886,
+      "pct_singleton_dsm_profiles": 2.2,
+      "most_common_dsm_profile": "111111111",
+      "most_common_dsm_pct": 5.04,
+      "pct_ge10_without_nuclear_dsm": 15.78,
+      "pct_ge10_meeting_dsm_mds_algo": 54.27,
+      "somatic_share_mean_pct": 48,
+      "somatic_share_p75_pct": 55.6
+    },
+    "ENDES_PE_2025": {
+      "stratum": "ENDES_PE_2025",
+      "n_total": 28599,
+      "n_phq9_ge10": 1895,
+      "unique_dsm_binary_profiles": 415,
+      "unique_raw_03_profiles": 1528,
+      "pct_singleton_dsm_profiles": 28,
+      "most_common_dsm_profile": "111111111",
+      "most_common_dsm_pct": 5.96,
+      "pct_ge10_without_nuclear_dsm": 16.25,
+      "pct_ge10_meeting_dsm_mds_algo": 55.46,
+      "somatic_share_mean_pct": 48.1,
+      "somatic_share_p75_pct": 56.2
+    },
+    "NHANES_US_HISP": {
+      "stratum": "NHANES_US_HISP",
+      "n_total": 4878,
+      "n_phq9_ge10": 514,
+      "unique_dsm_binary_profiles": 251,
+      "unique_raw_03_profiles": 503,
+      "pct_singleton_dsm_profiles": 58.2,
+      "most_common_dsm_profile": "001110000",
+      "most_common_dsm_pct": 2.72,
+      "pct_ge10_without_nuclear_dsm": 26.65,
+      "pct_ge10_meeting_dsm_mds_algo": 49.03,
+      "somatic_share_mean_pct": 51.8,
+      "somatic_share_p75_pct": 60
+    },
+    "CALI_ADULT": {
+      "stratum": "CALI_ADULT",
+      "n_total": 1270,
+      "n_phq9_ge10": 285,
+      "unique_dsm_binary_profiles": 158,
+      "unique_raw_03_profiles": 274,
+      "pct_singleton_dsm_profiles": 62.7,
+      "most_common_dsm_profile": "111111111",
+      "most_common_dsm_pct": 8.77,
+      "pct_ge10_without_nuclear_dsm": 18.25,
+      "pct_ge10_meeting_dsm_mds_algo": 65.26,
+      "somatic_share_mean_pct": 48.5,
+      "somatic_share_p75_pct": 54.5
+    },
+    "CALI_UNIV": {
+      "stratum": "CALI_UNIV",
+      "n_total": 2992,
+      "n_phq9_ge10": 1195,
+      "unique_dsm_binary_profiles": 353,
+      "unique_raw_03_profiles": 1115,
+      "pct_singleton_dsm_profiles": 38.2,
+      "most_common_dsm_profile": "111111111",
+      "most_common_dsm_pct": 8.12,
+      "pct_ge10_without_nuclear_dsm": 28.79,
+      "pct_ge10_meeting_dsm_mds_algo": 54.06,
+      "somatic_share_mean_pct": 48.4,
+      "somatic_share_p75_pct": 54.5
+    },
+    "MX_MED": {
+      "stratum": "MX_MED",
+      "n_total": 765,
+      "n_phq9_ge10": 190,
+      "unique_dsm_binary_profiles": 128,
+      "unique_raw_03_profiles": 184,
+      "pct_singleton_dsm_profiles": 73.4,
+      "most_common_dsm_profile": "001110000",
+      "most_common_dsm_pct": 4.21,
+      "pct_ge10_without_nuclear_dsm": 42.11,
+      "pct_ge10_meeting_dsm_mds_algo": 33.68,
+      "somatic_share_mean_pct": 53.6,
+      "somatic_share_p75_pct": 60
+    }
+  },
+  "quadrants_and_accelerator": {
+    "CALI_ADULT": {
+      "stratum": "CALI_ADULT",
+      "n": 1270,
+      "quadrants": {
+        "Q1_Sin_malestar": {
+          "n": 914,
+          "pct": 71.97,
+          "pct_item9_ge1": 5.14
+        },
+        "Q2_Depresion_pura": {
+          "n": 76,
+          "pct": 5.98,
+          "pct_item9_ge1": 40.79
+        },
+        "Q3_Ansiedad_pura": {
+          "n": 71,
+          "pct": 5.59,
+          "pct_item9_ge1": 5.63
+        },
+        "Q4_Comorbilidad_mixta": {
+          "n": 209,
+          "pct": 16.46,
+          "pct_item9_ge1": 49.76
+        }
+      },
+      "agitated_anxiety_accelerator": {
+        "pct_i9_when_gad_ge15": 47.7,
+        "pct_i9_when_gad_lt15": 10.9,
+        "pct_i9_among_dep_with_gad_ge15": 51.3,
+        "pct_i9_among_dep_with_gad_lt15": 40.1,
+        "aOR_gad_ge15_adj_phq8": 0.86,
+        "aOR_ci_low": 0.51,
+        "aOR_ci_high": 1.47,
+        "p_value": 0.586
+      }
+    },
+    "CALI_UNIV": {
+      "stratum": "CALI_UNIV",
+      "n": 2992,
+      "quadrants": {
+        "Q1_Sin_malestar": {
+          "n": 1612,
+          "pct": 53.88,
+          "pct_item9_ge1": 8.31
+        },
+        "Q2_Depresion_pura": {
+          "n": 416,
+          "pct": 13.9,
+          "pct_item9_ge1": 48.8
+        },
+        "Q3_Ansiedad_pura": {
+          "n": 185,
+          "pct": 6.18,
+          "pct_item9_ge1": 15.68
+        },
+        "Q4_Comorbilidad_mixta": {
+          "n": 779,
+          "pct": 26.04,
+          "pct_item9_ge1": 59.18
+        }
+      },
+      "agitated_anxiety_accelerator": {
+        "pct_i9_when_gad_ge15": 64.9,
+        "pct_i9_when_gad_lt15": 22.7,
+        "pct_i9_among_dep_with_gad_ge15": 68.4,
+        "pct_i9_among_dep_with_gad_lt15": 47.4,
+        "aOR_gad_ge15_adj_phq8": 1.22,
+        "aOR_ci_low": 0.91,
+        "aOR_ci_high": 1.63,
+        "p_value": 0.19
+      }
+    },
+    "MX_MED": {
+      "stratum": "MX_MED",
+      "n": 765,
+      "quadrants": {
+        "Q1_Sin_malestar": {
+          "n": 501,
+          "pct": 65.49,
+          "pct_item9_ge1": 2.2
+        },
+        "Q2_Depresion_pura": {
+          "n": 76,
+          "pct": 9.93,
+          "pct_item9_ge1": 18.42
+        },
+        "Q3_Ansiedad_pura": {
+          "n": 74,
+          "pct": 9.67,
+          "pct_item9_ge1": 6.76
+        },
+        "Q4_Comorbilidad_mixta": {
+          "n": 114,
+          "pct": 14.9,
+          "pct_item9_ge1": 30.7
+        }
+      },
+      "agitated_anxiety_accelerator": {
+        "pct_i9_when_gad_ge15": 30.8,
+        "pct_i9_when_gad_lt15": 6.4,
+        "pct_i9_among_dep_with_gad_ge15": 37,
+        "pct_i9_among_dep_with_gad_lt15": 13.7,
+        "aOR_gad_ge15_adj_phq8": 1.5,
+        "aOR_ci_low": 0.7,
+        "aOR_ci_high": 3.21,
+        "p_value": 0.292
+      }
+    },
+    "NHIS_US_ES_WEIGHTED": {
+      "stratum": "NHIS_US_ES_W",
+      "n": 2323,
+      "quadrants": {
+        "Q1_Sin_malestar": {
+          "n": 2186,
+          "pct": 94.67,
+          "pct_item9_ge1": "NA"
+        },
+        "Q2_Depresion_pura": {
+          "n": 57,
+          "pct": 2.32,
+          "pct_item9_ge1": "NA"
+        },
+        "Q3_Ansiedad_pura": {
+          "n": 29,
+          "pct": 1.18,
+          "pct_item9_ge1": "NA"
+        },
+        "Q4_Comorbilidad_mixta": {
+          "n": 51,
+          "pct": 1.83,
+          "pct_item9_ge1": "NA"
+        }
+      },
+      "agitated_anxiety_accelerator": {}
+    }
+  },
+  "item9_massive_audit": {
+    "ENDES_PE_2018_2025": {
+      "stratum": "ENDES_PE_2018_2025",
+      "n": 181822,
+      "r_phq8_phq9": 0.9961,
+      "pct_reclassified_pos9_neg8": 0.55,
+      "n_item9_ge1": 13601,
+      "pct_item9_ge1": 7.48,
+      "n_item9_ge1_when_phq8_lt10": 8818,
+      "pct_of_item9_cases_under_phq8_lt10": 64.8,
+      "n_item9_ge1_when_phq8_le4": 3006
+    },
+    "ENDES_PE_2025": {
+      "stratum": "ENDES_PE_2025",
+      "n": 28599,
+      "r_phq8_phq9": 0.9962,
+      "pct_reclassified_pos9_neg8": 0.49,
+      "n_item9_ge1": 1920,
+      "pct_item9_ge1": 6.71,
+      "n_item9_ge1_when_phq8_lt10": 1246,
+      "pct_of_item9_cases_under_phq8_lt10": 64.9,
+      "n_item9_ge1_when_phq8_le4": 436
+    },
+    "NHANES_US_ES": {
+      "stratum": "NHANES_US_ES",
+      "n": 1758,
+      "r_phq8_phq9": 0.998,
+      "pct_reclassified_pos9_neg8": 0.23,
+      "n_item9_ge1": 66,
+      "pct_item9_ge1": 3.75,
+      "n_item9_ge1_when_phq8_lt10": 24,
+      "pct_of_item9_cases_under_phq8_lt10": 36.4,
+      "n_item9_ge1_when_phq8_le4": 8
+    },
+    "NHANES_US_HISP": {
+      "stratum": "NHANES_US_HISP",
+      "n": 4878,
+      "r_phq8_phq9": 0.9978,
+      "pct_reclassified_pos9_neg8": 0.39,
+      "n_item9_ge1": 242,
+      "pct_item9_ge1": 4.96,
+      "n_item9_ge1_when_phq8_lt10": 81,
+      "pct_of_item9_cases_under_phq8_lt10": 33.5,
+      "n_item9_ge1_when_phq8_le4": 20
+    },
+    "CALI_ADULT": {
+      "stratum": "CALI_ADULT",
+      "n": 1270,
+      "r_phq8_phq9": 0.9954,
+      "pct_reclassified_pos9_neg8": 1.02,
+      "n_item9_ge1": 186,
+      "pct_item9_ge1": 14.65,
+      "n_item9_ge1_when_phq8_lt10": 64,
+      "pct_of_item9_cases_under_phq8_lt10": 34.4,
+      "n_item9_ge1_when_phq8_le4": 17
+    },
+    "CALI_UNIV": {
+      "stratum": "CALI_UNIV",
+      "n": 2992,
+      "r_phq8_phq9": 0.9941,
+      "pct_reclassified_pos9_neg8": 1.94,
+      "n_item9_ge1": 827,
+      "pct_item9_ge1": 27.64,
+      "n_item9_ge1_when_phq8_lt10": 221,
+      "pct_of_item9_cases_under_phq8_lt10": 26.7,
+      "n_item9_ge1_when_phq8_le4": 33
+    },
+    "MX_MED": {
+      "stratum": "MX_MED",
+      "n": 765,
+      "r_phq8_phq9": 0.9963,
+      "pct_reclassified_pos9_neg8": 1.57,
+      "n_item9_ge1": 65,
+      "pct_item9_ge1": 8.5,
+      "n_item9_ge1_when_phq8_lt10": 28,
+      "pct_of_item9_cases_under_phq8_lt10": 43.1,
+      "n_item9_ge1_when_phq8_le4": 2
+    }
+  },
+  "bipolar_trap_peru_yachay_clinical": {
+    "setting": "Clínica de Salud Mental YACHAY (Lima, Perú; Villarreal-Zegarra, 2025)",
+    "total_outpatients": {
+      "label": "Total ambulatorios psiquiátricos (YACHAY, Lima, Perú)",
+      "n": 370,
+      "phq9_mean": 13.33,
+      "phq9_sd": 7.03,
+      "phq9_pct_ge10": 65.9,
+      "gad7_mean": 10.73,
+      "gad7_sd": 5.64,
+      "gad7_pct_ge10": 55.4,
+      "hcl32_mean": 15.89,
+      "hcl32_pct_ge14": 66.2,
+      "mdq_mean": 5.75
+    },
+    "bipolar_all_tab": {
+      "label": "Trastorno Bipolar (TAB, CIE-10 F31.x)",
+      "n": 35,
+      "phq9_mean": 15.66,
+      "phq9_sd": 7,
+      "phq9_pct_ge10": 77.1,
+      "gad7_mean": 11.29,
+      "gad7_sd": 6.61,
+      "gad7_pct_ge10": 54.3,
+      "hcl32_mean": 19.49,
+      "hcl32_pct_ge14": 82.9,
+      "mdq_mean": 8.37
+    },
+    "bipolar_dep": {
+      "label": "Depresión Bipolar activa (F31.3-F31.5)",
+      "n": 24,
+      "phq9_mean": 17.75,
+      "phq9_sd": 5.67,
+      "phq9_pct_ge10": 87.5,
+      "gad7_mean": 13.46,
+      "gad7_sd": 5.63,
+      "gad7_pct_ge10": 70.8,
+      "hcl32_mean": 19.79,
+      "hcl32_pct_ge14": 83.3,
+      "mdq_mean": 8.67
+    },
+    "unipolar_dep": {
+      "label": "Depresión Unipolar (F32/F33)",
+      "n": 124,
+      "phq9_mean": 16.29,
+      "phq9_sd": 6.45,
+      "phq9_pct_ge10": 84.7,
+      "gad7_mean": 11.91,
+      "gad7_sd": 5.09,
+      "gad7_pct_ge10": 66.1,
+      "hcl32_mean": 16.32,
+      "hcl32_pct_ge14": 65.3,
+      "mdq_mean": 5.94
+    },
+    "other_dx": {
+      "label": "Otros diagnósticos ambulatorios (ansiedad/adaptativo)",
+      "n": 211,
+      "phq9_mean": 11.21,
+      "phq9_sd": 6.63,
+      "phq9_pct_ge10": 53.1,
+      "gad7_mean": 9.94,
+      "gad7_sd": 5.67,
+      "gad7_pct_ge10": 49.3,
+      "hcl32_mean": 15.04,
+      "hcl32_pct_ge14": 64,
+      "mdq_mean": 5.19
+    },
+    "bipolar_vs_unipolar_phq9_wilcox_p": 0.32
+  }
+}

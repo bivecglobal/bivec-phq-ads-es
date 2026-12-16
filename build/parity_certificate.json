@@ -1,0 +1,51 @@
+{
+  "golden_total": 19,
+  "golden_passed": 19,
+  "golden_failures": [],
+  "fuzz_total": 1000,
+  "fuzz_passed": 1000,
+  "js_web_parity": "PASS",
+  "all_passed": true,
+  "artifact_sha256": {
+    "Anexo1_Cuadernillo_PHQ9_GAD7_Imprimible.pdf": {
+      "bytes": 85963,
+      "sha256": "006afc9afcd5713c7e6f169b21d1cce11a8b40b7b3dba92a8a3a64107f2604eb"
+    },
+    "Anexo2_Hoja_Perfil_Baremos_y_RCI.pdf": {
+      "bytes": 99058,
+      "sha256": "2358936ad9401724e46114d61a5764205be8ad870f2191223d2856092d036b26"
+    },
+    "Anexo3_Consentimiento_CEISH_y_Protocolo_Crisis.pdf": {
+      "bytes": 67358,
+      "sha256": "a09433562129e59fe8c87329fe9eba89813955725ed8f0fecae80ed4f55eda5c"
+    },
+    "BIVEC_PHQ9_GAD7_Automatizado_v1.0.xlsx": {
+      "bytes": 89621,
+      "sha256": "ca1a4ddb1e1e0a71785fa411f84a8f38ce3e766b7117a39799512d62c5123d96"
+    },
+    "BIVEC_PHQ9_GAD7_Baremos_y_RCI_v1.0.xlsx": {
+      "bytes": 12221,
+      "sha256": "82172adc76655a3b5e7cf2b60d87aaeffa4930ba14a75aaacdf7b114f474f10f"
+    },
+    "clave_puntuacion_PHQ9_GAD7.json": {
+      "bytes": 28337,
+      "sha256": "cc2a520b23ff6d72be045cd478d7f0719df4dc95b5f16fccd63c4d7a59805898"
+    },
+    "Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.pdf": {
+      "bytes": 1092496,
+      "sha256": "c3cbfa59f1c8a7f55c248d24ae988e22feae4c98f25a456251559ce038b264c3"
+    },
+    "script_PHQ9_GAD7_PHQADS_Python.py": {
+      "bytes": 7039,
+      "sha256": "630a58b0b068067e8c4fe481088d256431337bcb1e1327d9993679c279fc9238"
+    },
+    "script_PHQ9_GAD7_PHQADS_R.R": {
+      "bytes": 3568,
+      "sha256": "436e21510bc7239c058d16474c73483c0723809059dcfd93e9235cbea168288e"
+    },
+    "sintaxis_PHQ9_GAD7_PHQADS_SPSS.sps": {
+      "bytes": 5034,
+      "sha256": "de39e0b40f04998b9545f7caf56f5729504647775755c2103c3669e6b4f9e38d"
+    }
+  }
+}
