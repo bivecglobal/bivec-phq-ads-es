@@ -1,6 +1,6 @@
 # BIVEC Open Lab · PHQ-9, PHQ-8, GAD-7 y PHQ-ADS en Español (BIVEC-MT-02 v1.0)
 
-> Repositorio científico reproducible del Manual Técnico #2 de BIVEC Open Lab (https://somosbivec.com/phq-gad/). Contiene el Manual Técnico PDF (37 págs.), 4 anexos imprimibles A–D, baremos hispanos estratificados en 4 países (N = 275.908; 264.011 español estricto), suite determinista multiplataforma (Excel sin macros, SPSS, R, Python, Jamovi, JavaScript) verificada con 28/28 Vectores de Oro + 1.000 fuzz (tolerancia 0,0000), esquemas HL7 FHIR R4 / 30 códigos LOINC y benchmark clínico de 50 viñetas.
+> Repositorio científico reproducible del Manual Técnico #2 de BIVEC Open Lab (https://somosbivec.com/phq-gad/ · DOI: https://doi.org/10.6084/m9.figshare.35444722 · OpenAlex: W7253333316). Contiene el Manual Técnico PDF (37 págs.), 4 anexos imprimibles A–D, baremos hispanos estratificados en 4 países (N = 275.908; 264.011 español estricto), suite determinista multiplataforma (Excel sin macros, SPSS, R, Python, Jamovi, JavaScript) verificada con 28/28 Vectores de Oro + 1.000 fuzz (tolerancia 0,0000), esquemas HL7 FHIR R4 / 30 códigos LOINC y benchmark clínico de 50 viñetas.
 
 ## Enlaces canónicos en somosbivec.com
 - Aplicador web gratuito (individual, grupal, PHQ-8 y seguimiento RCI): https://somosbivec.com/test-phq-gad-es/
@@ -9,6 +9,8 @@
 - Guía PHQ-9 (Depresión): https://somosbivec.com/phq-9/
 - Guía GAD-7 (Ansiedad): https://somosbivec.com/gad-7/
 - Consorcio normativo y registro de tesis: https://somosbivec.com/colaborar/
+- Dataset abierto en Hugging Face: https://huggingface.co/datasets/bivec-open-lab/open-norms-es
+- Benchmark de seguridad clínica IA en español: https://huggingface.co/datasets/bivec-open-lab/bivec-clinical-safety-eval-es
 
 ## Archivos principales en este repositorio
 - Manual Técnico Completo PDF (37 págs.): output/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.pdf
@@ -28,5 +30,6 @@
 
 ## Autoría y licencias
 - Autor: Jaime Alexander Imbaquingo Castro (ORCID: https://orcid.org/0009-0001-3526-946X)
+- DOI oficial Figshare: https://doi.org/10.6084/m9.figshare.35444722
 - Licencias: Reactivos literales Pfizer Inc. (21 jul 2010, uso libre sin regalías ni permiso previo) · Manual/baremos CC BY 4.0 · Código/Excel/FHIR MIT.
 - Restricción etaria: Baremos calibrados para adultos >= 18 años. No sustituye diagnóstico clínico.

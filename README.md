@@ -2,19 +2,22 @@
 
 *Manual Técnico Unificado en Español (37 páginas), Baremos Hispanos Estratificados (N = 275.908 en 4 países), Seguimiento Clínico RCI/MCID, Cuadernillo Imprimible A4, Excel Automatizado sin Macros, Sintaxis SPSS, Paquetes R/Python/Jamovi e Interoperabilidad HL7 FHIR R4 / LOINC.*
 
+[![DOI Figshare v1.0](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35444722-1e3a8a?style=flat-square)](https://doi.org/10.6084/m9.figshare.35444722)
 [![Paridad Verificada](https://img.shields.io/badge/Paridad-28%2F28_Vectores_%C2%B7_0.0000-166534.svg?style=flat-square)](./tests/test_parity_all_platforms.py)
 [![Licencia](https://img.shields.io/badge/Licencia-CC_BY_4.0_%2F_MIT-142B47.svg?style=flat-square)](./LICENSE.md)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3526--946X-A6CE39.svg?style=flat-square&logo=orcid)](https://orcid.org/0009-0001-3526-946X)
-[![BIVEC Open Lab](https://img.shields.io/badge/Portal-somosbivec.com%2Fphq--gad-0F766E.svg?style=flat-square)](https://somosbivec.com/phq-gad/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3526--946X-475569.svg?style=flat-square)](https://orcid.org/0009-0001-3526-946X)
+[![Portal BIVEC](https://img.shields.io/badge/Portal-somosbivec.com%2Fphq--gad-0F766E.svg?style=flat-square)](https://somosbivec.com/phq-gad/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-open--norms--es-FFD21E?style=flat-square&logoColor=black)](https://huggingface.co/datasets/bivec-open-lab/open-norms-es)
 
-| Acceso rápido | Enlace oficial |
-| :--- | :--- |
-| **Aplicar Test PHQ-9 y GAD-7 Online (Gratis · 0 PII)** | [**Abrir Aplicador Web (Individual y Grupal) →**](https://somosbivec.com/test-phq-gad-es/) |
-| **Guías clínicas y puntos de corte** | [Guía PHQ-9 + GAD-7](https://somosbivec.com/phq-gad/) · [Solo Depresión (PHQ-9)](https://somosbivec.com/phq-9/) · [Solo Ansiedad (GAD-7)](https://somosbivec.com/gad-7/) |
-| **Vista previa en línea y descargas** | [Documentación Técnica y Calificador CSV →](https://somosbivec.com/test-phq-gad-es/recursos.html) |
-| **Manual Técnico Completo (PDF · 37 págs.)** | [`Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.pdf`](./output/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.pdf) |
-| **Excel Automatizado A4 + Grupal (sin macros)** | [`BIVEC_PHQ9_GAD7_Automatizado_v1.0.xlsx`](./output/BIVEC_PHQ9_GAD7_Automatizado_v1.0.xlsx) |
-| **Sintaxis Oficial SPSS (.sps)** | [`sintaxis_PHQ9_GAD7_PHQADS.sps`](./suite/spss/sintaxis_PHQ9_GAD7_PHQADS.sps) |
+| Qué necesitas hacer ahora | Recurso Oficial | Contenido |
+| :--- | :--- | :--- |
+| **Aplicar el test gratis (0 PII)** | [**Abrir Test PHQ-9 y GAD-7 Online (Individual y Grupal)**](https://somosbivec.com/test-phq-gad-es/) | Cribado adulto sin registro, seguimiento RCI/MCID, modo PHQ-8 e informe PDF A4 para clínica. |
+| **Leer guías y puntos de corte** | [**Guía PHQ-9 + GAD-7**](https://somosbivec.com/phq-gad/) · [**Solo PHQ-9**](https://somosbivec.com/phq-9/) · [**Solo GAD-7**](https://somosbivec.com/gad-7/) | Matriz clínica 2×2, seguridad del Ítem 9, líneas de crisis en 10 países y baremos por país. |
+| **Descargar el manual oficial** | [**Manual Técnico Completo `BIVEC-MT-02` (PDF, 37 págs.)**](./output/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.pdf) | Bifactor S-1, invarianza categórica, TRI-MRG, RCI/MCID, Trampa Bipolar y Apéndices A–D. |
+| **Calificar datos de tesis o clínica** | [**Excel A4 + Grupal**](./output/BIVEC_PHQ9_GAD7_Automatizado_v1.0.xlsx) · [**Sintaxis SPSS (.sps)**](./suite/spss/sintaxis_PHQ9_GAD7_PHQADS.sps) · [**Python / R / Jamovi**](./suite/) | Calificación exacta (`ROUND_HALF_UP`, tolerancia `0,0000`) sin imputar Ítem 9. |
+| **Citar en tesis o artículo** | [**Copiar cita APA 7 y BibTeX (DOI Figshare)**](#cómo-citar-apa-7ª-edición-y-bibtex) | Referencia oficial indexada en OpenAlex (`W7253333316`), Dimensions y Figshare. |
+
+**Autor:** Jaime Alexander Imbaquingo Castro · **BIVEC Open Lab** (Ecuador, 2026) · **Versión:** 1.0.0 (`BIVEC-MT-02`)
 
 ---
 
@@ -28,10 +31,10 @@ La base empírica primaria audita **`275.908` protocolos** (`264.011` administra
 
 ## Quién puede utilizar este instrumento
 
-- **Psicólogos clínicos, médicos de atención primaria y equipos de salud mental:** aplicación en consulta con informe PDF A4 editable de 2 páginas, seguimiento longitudinal (RCI / MCID) y protocolo innegociable de seguridad para el Ítem 9.
-- **Estudiantes de tesis (grado y posgrado):** uso gratuito autorizado para **anexar cuadernillo, baremos y ficha técnica en repositorios universitarios (DSpace)** citando este manual y las fuentes originales.
-- **Investigadores y comités de ética (CEISH / IRB):** incluye dossier legal Pfizer (2010), párrafos éticos listos para protocolo, guiones anti-nocebo, líneas gratuitas de crisis en 10 países y modalidad **PHQ-8** para encuestas poblacionales masivas sin guardia clínica.
-- **Equipos de ciencia de datos e historia clínica electrónica (HCE):** motor determinista verificado (`ROUND_HALF_UP`, paridad `0,0000` en 1.028 pruebas) en Python, R, Jamovi, SPSS, Excel y JavaScript, más esquemas **HL7 FHIR R4** y **30 códigos LOINC** verificados.
+* **Psicólogos clínicos, médicos de atención primaria y equipos de salud mental:** aplicación en consulta con informe PDF A4 editable de 2 páginas, seguimiento longitudinal (RCI / MCID) y protocolo innegociable de seguridad para el Ítem 9.
+* **Estudiantes de tesis (grado y posgrado):** uso gratuito autorizado para **anexar cuadernillo, baremos y ficha técnica en repositorios universitarios (DSpace)** citando este manual y las fuentes originales.
+* **Investigadores y comités de ética (CEISH / IRB):** incluye dossier legal Pfizer (2010), párrafos éticos listos para protocolo, guiones anti-nocebo, líneas gratuitas de crisis en 10 países y modalidad **PHQ-8** para encuestas poblacionales masivas sin guardia clínica.
+* **Equipos de ciencia de datos e historia clínica electrónica (HCE):** motor determinista verificado (`ROUND_HALF_UP`, paridad `0,0000` en 1.028 pruebas) en Python, R, Jamovi, SPSS, Excel y JavaScript, más esquemas **HL7 FHIR R4** y **30 códigos LOINC** verificados.
 
 ---
 
@@ -62,16 +65,16 @@ La base empírica primaria audita **`275.908` protocolos** (`264.011` administra
 | **GAD-7 (Ansiedad)** | 7 (`0–21`) | `0,93 – 0,96` | $\ge 10$ (S 74 %, E 83 %; corte ópt. $\ge 8$: S 83 %, E 84 %) | $\ge 6\text{–}7$ pts | Sensibilidad/especificidad Plummer et al. (2016) |
 | **PHQ-ADS-16 (Combinado)** | 16 (`0–48`) | `0,95 – 0,97` | `10 / 20 / 30` (Leve / Mod. / Sev.) | $\ge 10$ pts | Modelo **Bifactor (S-1)** WLSMV; MCID = reducción $\ge 20\,\%$ (Kounali et al., 2022) |
 
-- **Invarianza categórica (Svetina et al., 2020, submuestreo 1:1):** aprobada por sexo, pero no invariante entre entrevista CAPI domiciliaria, encuesta urbana cara a cara y autoinforme digital universitario (exige seleccionar el baremo del estrato correspondiente).
-- **Auditoría Ítem 9 ($N = 188.607$ en español estricto):** entre el 29,5 % (digital) y el 64,8 % (ENDES CAPI) de las personas con Ítem 9 $\ge 1$ puntuaron $< 10$ en PHQ-8; nunca debe omitirse su revisión en consulta clínica.
-- **Auditoría de Trampa Bipolar (Clínica YACHAY, Lima, Perú, $n = 370$):** el 77,1 % de los pacientes con trastorno bipolar (CIE-10 F31.x) puntuó $\ge 10$ en PHQ-9; todo cribado positivo exige descartar historia de hipomanía/manía antes de decisiones farmacológicas.
+* **Invarianza categórica (Svetina et al., 2020, submuestreo 1:1):** aprobada por sexo, pero no invariante entre entrevista CAPI domiciliaria, encuesta urbana cara a cara y autoinforme digital universitario (exige seleccionar el baremo del estrato correspondiente).
+* **Auditoría Ítem 9 ($N = 188.607$ en español estricto):** entre el 29,5 % (digital) y el 64,8 % (ENDES CAPI) de las personas con Ítem 9 $\ge 1$ puntuaron $< 10$ en PHQ-8; nunca debe omitirse su revisión en consulta clínica.
+* **Auditoría de Trampa Bipolar (Clínica YACHAY, Lima, Perú, $n = 370$):** el 77,1 % de los pacientes con trastorno bipolar (CIE-10 F31.x) puntuó $\ge 10$ en PHQ-9; todo cribado positivo exige descartar historia de hipomanía/manía antes de decisiones farmacológicas.
 
 ---
 
 ## Cómo citar (APA 7.ª edición y BibTeX)
 
-**Manual Técnico BIVEC-MT-02 (v1.0):**
-> Imbaquingo Castro, J. A. (2026). *Escalas de Depresión y Ansiedad en Español (PHQ-9, PHQ-8, GAD-7 y PHQ-ADS): Guía Clínica, Baremos Hispanos (N = 275.908) y Protocolo de Seguimiento* (Manual Técnico BIVEC-MT-02, Versión 1.0, pp. 1–37). BIVEC Open Lab. https://somosbivec.com/phq-gad/
+**Manual Técnico BIVEC-MT-02 (v1.0 · DOI Figshare):**
+> Imbaquingo Castro, J. A. (2026). *Escalas de Depresión y Ansiedad en Español (PHQ-9, PHQ-8, GAD-7 y PHQ-ADS): Guía Clínica, Baremos Hispanos (N = 275.908) y Protocolo de Seguimiento* (Manual Técnico BIVEC-MT-02, Versión 1.0, pp. 1–37). BIVEC Open Lab. https://doi.org/10.6084/m9.figshare.35444722
 
 **Fuentes originales de las escalas (citar conjuntamente):**
 > Kroenke, K., Spitzer, R. L., & Williams, J. B. W. (2001). The PHQ-9: Validity of a brief depression severity measure. *Journal of General Internal Medicine*, *16*(9), 606–613. https://doi.org/10.1046/j.1525-1497.2001.016009606.x
@@ -89,7 +92,8 @@ La base empírica primaria audita **`275.908` protocolos** (`264.011` administra
   month       = dec,
   year        = {2026},
   pages       = {1--37},
-  url         = {https://somosbivec.com/phq-gad/}
+  doi         = {10.6084/m9.figshare.35444722},
+  url         = {https://doi.org/10.6084/m9.figshare.35444722}
 }
 ```
 
@@ -118,9 +122,9 @@ python src/lint_anti_ai.py build/typst_v3/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.
 
 ## Preguntas frecuentes y Consorcio Normativo Abierto
 
-- **¿Puedo anexar el cuadernillo, Excel y baremos en mi tesis en DSpace?** Sí. Los reactivos son de uso libre sin permiso previo (Pfizer Inc., 2010), el Manual y baremos están bajo **CC BY 4.0** y las plantillas/scripts bajo **MIT**.
-- **¿Cómo aportar datos anónimos o registrar mi tesis para futuras ediciones?** Desde [somosbivec.com/colaborar/](https://somosbivec.com/colaborar/) puedes validar y enviar matrices anonimizadas (`0 PII`) con comprobante verificable para anexos (`BIVEC-AAAA-XXXX`) y enlazar tu tesis defendida en [Impacto Abierto](https://somosbivec.com/impacto/).
-- **Restricción etaria:** los baremos de este manual están calibrados exclusivamente para **adultos ($\ge 18$ años)** y no deben utilizarse en niños ni adolescentes.
+* **¿Puedo anexar el cuadernillo, Excel y baremos en mi tesis en DSpace?** Sí. Los reactivos son de uso libre sin permiso previo (Pfizer Inc., 2010), el Manual y baremos están bajo **CC BY 4.0** y las plantillas/scripts bajo **MIT**.
+* **¿Cómo aportar datos anónimos o registrar mi tesis para futuras ediciones?** Desde [somosbivec.com/colaborar/](https://somosbivec.com/colaborar/) puedes validar y enviar matrices anonimizadas (`0 PII`) con comprobante verificable para anexos (`BIVEC-AAAA-XXXX`) y enlazar tu tesis defendida en [Impacto Abierto](https://somosbivec.com/impacto/).
+* **Restricción etaria y alcance:** los baremos de este manual están calibrados exclusivamente para **adultos ($\ge 18$ años)** y constituyen herramientas de tamizaje y seguimiento, nunca diagnóstico médico o psiquiátrico.
 
 ## Licenciamiento en tres capas
 
@@ -131,3 +135,16 @@ python src/lint_anti_ai.py build/typst_v3/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.
 | **Código R, Python, Jamovi, SPSS, JS, Excel y HL7 FHIR R4** | **MIT License** | Libre uso, auditoría y redistribución sin regalías |
 
 Ver detalles completos en [`LICENSE.md`](./LICENSE.md).
+
+---
+
+## Ecosistema BIVEC Open Lab
+
+| Módulo | Enlace Web Oficial | Repositorio / Dataset |
+| :--- | :--- | :--- |
+| **Portal Principal BIVEC Open Lab** | [somosbivec.com](https://somosbivec.com/) | [bivecglobal/bivecglobal.github.io](https://github.com/bivecglobal/bivecglobal.github.io) |
+| **Personalidad Big Five (BF-ES · 120 ítems, 30 facetas)** | [somosbivec.com/big-five/](https://somosbivec.com/big-five/) | [bivecglobal/test-big-five-es](https://github.com/bivecglobal/test-big-five-es) |
+| **Orientación Vocacional (Holland RIASEC + Big Five)** | [somosbivec.com/orientacion-vocacional/](https://somosbivec.com/orientacion-vocacional/) | [bivecglobal/bivec-vocacional-riasec-es](https://github.com/bivecglobal/bivec-vocacional-riasec-es) |
+| **8 Calculadoras APA 7 para Tesis (Aiken, Alfa, Omega, RCI)** | [somosbivec.com/herramientas/](https://somosbivec.com/herramientas/) | [Verificador ES256 / OpenTimestamps](https://somosbivec.com/v/) |
+| **Motor Python y Servidor MCP Oficial** | [api.somosbivec.com/mcp](https://api.somosbivec.com/) | [bivecglobal/bivec-psychometrics](https://github.com/bivecglobal/bivec-psychometrics) |
+| **Datasets y Benchmarks Abiertos en Hugging Face** | [open-norms-es](https://huggingface.co/datasets/bivec-open-lab/open-norms-es) | [bivec-clinical-safety-eval-es](https://huggingface.co/datasets/bivec-open-lab/bivec-clinical-safety-eval-es) |

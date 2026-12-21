@@ -9,7 +9,11 @@ authors:
     affiliation: "BIVEC Open Lab (Ecuador)"
 version: "1.0.0"
 date-released: "2026-12-15"
+doi: "10.6084/m9.figshare.35444722"
 identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.35444722"
+    description: "DOI oficial Figshare del Manual Técnico BIVEC-MT-02 v1.0 (OpenAlex W7253333316)"
   - type: url
     value: "https://somosbivec.com/phq-gad/"
     description: "Guía clínica oficial y portal PHQ-9 y GAD-7 en BIVEC Open Lab"
@@ -52,6 +56,7 @@ preferred-citation:
   version: "1.0.0"
   start: 1
   end: 37
+  doi: "10.6084/m9.figshare.35444722"
   publisher:
     name: "BIVEC Open Lab"
-  url: "https://somosbivec.com/phq-gad/"
+  url: "https://doi.org/10.6084/m9.figshare.35444722"
