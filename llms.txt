@@ -1,6 +1,6 @@
 # BIVEC Open Lab · PHQ-9, PHQ-8, GAD-7 y PHQ-ADS en Español (BIVEC-MT-02 v1.0)
 
-> Repositorio científico reproducible del Manual Técnico #2 de BIVEC Open Lab (https://somosbivec.com/phq-gad/ · DOI: https://doi.org/10.6084/m9.figshare.35444722 · OpenAlex: W7253333316). Contiene el Manual Técnico PDF (37 págs.), 4 anexos imprimibles A–D, baremos hispanos estratificados en 4 países (N = 275.908; 264.011 español estricto), suite determinista multiplataforma (Excel sin macros, SPSS, R, Python, Jamovi, JavaScript) verificada con 28/28 Vectores de Oro + 1.000 fuzz (tolerancia 0,0000), esquemas HL7 FHIR R4 / 30 códigos LOINC y benchmark clínico de 50 viñetas.
+> Repositorio científico reproducible del Manual Técnico #2 de BIVEC Open Lab (https://somosbivec.com/phq-gad/ · DOI: https://doi.org/10.6084/m9.figshare.35444722 · OpenAlex: W7253333316). Contiene el Manual Técnico PDF (37 págs.), 4 anexos imprimibles A–D, baremos hispanos estratificados en 5 países (Perú, España, Colombia, México y EE. UU. hispano) (N = 275.908; 264.011 español estricto), suite determinista multiplataforma (Excel sin macros, SPSS, R, Python, Jamovi, JavaScript) verificada con 28/28 Vectores de Oro + 1.000 fuzz (tolerancia 0,0000), esquemas HL7 FHIR R4 / 30 códigos LOINC y benchmark clínico de 50 viñetas.
 
 ## Enlaces canónicos en somosbivec.com
 - Aplicador web gratuito (individual, grupal, PHQ-8 y seguimiento RCI): https://somosbivec.com/test-phq-gad-es/
@@ -19,7 +19,7 @@
 - Apéndice A (Cuadernillo Imprimible 1 pág. A4): output/Anexo1_Cuadernillo_Imprimible_1Pagina_PHQ9_GAD7_ES.pdf
 - Apéndice B (Tarjeta Showcard 18 pt): output/Anexo1B_Tarjeta_Showcard_18pt_ContrasteAlto.pdf
 - Apéndice C (Perfil Clínico y RCI/MCID): output/Anexo2_Hoja_Perfil_Clinico_y_Seguimiento_RCI_MCID.pdf
-- Apéndice D (Dossier CEISH, guiones y líneas de crisis en 10 países): output/Anexo3_Dossier_CEISH_Guiones_y_Lineas_Crisis.pdf
+- Apéndice D (Dossier CEISH, guiones y líneas de crisis en 22 jurisdicciones hispanohablantes): output/Anexo3_Dossier_CEISH_Guiones_y_Lineas_Crisis.pdf
 - Sintaxis SPSS: suite/spss/sintaxis_PHQ9_GAD7_PHQADS.sps
 - Paquete Python: suite/python/bivec_phq/
 - Paquete R: suite/r/

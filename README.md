@@ -1,6 +1,6 @@
 # Test de Depresión y Ansiedad en Español: PHQ-9, PHQ-8, GAD-7 y PHQ-ADS
 
-*Manual Técnico Unificado en Español (37 páginas), Baremos Hispanos Estratificados (N = 275.908 en 4 países), Seguimiento Clínico RCI/MCID, Cuadernillo Imprimible A4, Excel Automatizado sin Macros, Sintaxis SPSS, Paquetes R/Python/Jamovi e Interoperabilidad HL7 FHIR R4 / LOINC.*
+*Manual Técnico Unificado en Español (37 páginas), Baremos Hispanos Estratificados (N = 275.908 en 5 países (Perú, España, Colombia, México y EE. UU. hispano)), Seguimiento Clínico RCI/MCID, Cuadernillo Imprimible A4, Excel Automatizado sin Macros, Sintaxis SPSS, Paquetes R/Python/Jamovi e Interoperabilidad HL7 FHIR R4 / LOINC.*
 
 [![DOI Figshare v1.0](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35444722-1e3a8a?style=flat-square)](https://doi.org/10.6084/m9.figshare.35444722)
 [![Paridad Verificada](https://img.shields.io/badge/Paridad-28%2F28_Vectores_%C2%B7_0.0000-166534.svg?style=flat-square)](./tests/test_parity_all_platforms.py)
@@ -12,7 +12,7 @@
 | Qué necesitas hacer ahora | Recurso Oficial | Contenido |
 | :--- | :--- | :--- |
 | **Aplicar el test gratis (0 PII)** | [**Abrir Test PHQ-9 y GAD-7 Online (Individual y Grupal)**](https://somosbivec.com/test-phq-gad-es/) | Cribado adulto sin registro, seguimiento RCI/MCID, modo PHQ-8 e informe PDF A4 para clínica. |
-| **Leer guías y puntos de corte** | [**Guía PHQ-9 + GAD-7**](https://somosbivec.com/phq-gad/) · [**Solo PHQ-9**](https://somosbivec.com/phq-9/) · [**Solo GAD-7**](https://somosbivec.com/gad-7/) | Matriz clínica 2×2, seguridad del Ítem 9, líneas de crisis en 10 países y baremos por país. |
+| **Leer guías y puntos de corte** | [**Guía PHQ-9 + GAD-7**](https://somosbivec.com/phq-gad/) · [**Solo PHQ-9**](https://somosbivec.com/phq-9/) · [**Solo GAD-7**](https://somosbivec.com/gad-7/) | Matriz clínica 2×2, seguridad del Ítem 9, líneas de crisis en 22 jurisdicciones hispanohablantes y baremos por país. |
 | **Descargar el manual oficial** | [**Manual Técnico Completo `BIVEC-MT-02` (PDF, 37 págs.)**](./output/Manual_Tecnico_PHQ9_GAD7_PHQADS_ES_v1.0.pdf) | Bifactor S-1, invarianza categórica, TRI-MRG, RCI/MCID, Trampa Bipolar y Apéndices A–D. |
 | **Calificar datos de tesis o clínica** | [**Excel A4 + Grupal**](./output/BIVEC_PHQ9_GAD7_Automatizado_v1.0.xlsx) · [**Sintaxis SPSS (.sps)**](./suite/spss/sintaxis_PHQ9_GAD7_PHQADS.sps) · [**Python / R / Jamovi**](./suite/) | Calificación exacta (`ROUND_HALF_UP`, tolerancia `0,0000`) sin imputar Ítem 9. |
 | **Citar en tesis o artículo** | [**Copiar cita APA 7 y BibTeX (DOI Figshare)**](#cómo-citar-apa-7ª-edición-y-bibtex) | Referencia oficial indexada en OpenAlex (`W7253333316`), Dimensions y Figshare. |
@@ -33,7 +33,7 @@ La base empírica primaria audita **`275.908` protocolos** (`264.011` administra
 
 * **Psicólogos clínicos, médicos de atención primaria y equipos de salud mental:** aplicación en consulta con informe PDF A4 editable de 2 páginas, seguimiento longitudinal (RCI / MCID) y protocolo innegociable de seguridad para el Ítem 9.
 * **Estudiantes de tesis (grado y posgrado):** uso gratuito autorizado para **anexar cuadernillo, baremos y ficha técnica en repositorios universitarios (DSpace)** citando este manual y las fuentes originales.
-* **Investigadores y comités de ética (CEISH / IRB):** incluye dossier legal Pfizer (2010), párrafos éticos listos para protocolo, guiones anti-nocebo, líneas gratuitas de crisis en 10 países y modalidad **PHQ-8** para encuestas poblacionales masivas sin guardia clínica.
+* **Investigadores y comités de ética (CEISH / IRB):** incluye dossier legal Pfizer (2010), párrafos éticos listos para protocolo, guiones anti-nocebo, líneas gratuitas de crisis en 22 jurisdicciones hispanohablantes y modalidad **PHQ-8** para encuestas poblacionales masivas sin guardia clínica.
 * **Equipos de ciencia de datos e historia clínica electrónica (HCE):** motor determinista verificado (`ROUND_HALF_UP`, paridad `0,0000` en 1.028 pruebas) en Python, R, Jamovi, SPSS, Excel y JavaScript, más esquemas **HL7 FHIR R4** y **30 códigos LOINC** verificados.
 
 ---
@@ -48,7 +48,7 @@ La base empírica primaria audita **`275.908` protocolos** (`264.011` administra
 | [Apéndice A: Cuadernillo Imprimible (1 pág. A4)](./output/Anexo1_Cuadernillo_Imprimible_1Pagina_PHQ9_GAD7_ES.pdf) | Hoja única lista para consulta o anexo de tesis con anclaje de 14 días y nota legal Pfizer | PDF |
 | [Apéndice B: Tarjeta Showcard 18 pt](./output/Anexo1B_Tarjeta_Showcard_18pt_ContrasteAlto.pdf) | Tarjeta visual de alto contraste AAA lista para plastificar (entrevistas CAPI / baja visión) | PDF |
 | [Apéndice C: Hoja de Perfil Clínico y RCI](./output/Anexo2_Hoja_Perfil_Clinico_y_Seguimiento_RCI_MCID.pdf) | Perfil visual, conversión PROMIS T / TRI-EAP y criterios de cambio fiable | PDF |
-| [Apéndice D: Dossier CEISH, Guiones y Crisis](./output/Anexo3_Dossier_CEISH_Guiones_y_Lineas_Crisis.pdf) | Carta legal CEISH/IRB, 4 guiones clínicos anti-nocebo y líneas 24/7 en 10 países | PDF |
+| [Apéndice D: Dossier CEISH, Guiones y Crisis](./output/Anexo3_Dossier_CEISH_Guiones_y_Lineas_Crisis.pdf) | Carta legal CEISH/IRB, 4 guiones clínicos anti-nocebo y líneas 24/7 en 22 jurisdicciones hispanohablantes | PDF |
 | [Sintaxis Oficial SPSS](./suite/spss/sintaxis_PHQ9_GAD7_PHQADS.sps) | Calificación exacta sin imputar Ítem 9, banderas de calidad, cortes clínicos y RCI | SPS |
 | [Paquete Python (`bivec-phq`)](./suite/python/) · [Paquete R (`bivecphq`)](./suite/r/) · [Módulo Jamovi](./suite/jamovi/) · [Motor JS](./suite/js/phq_gad_engine.js) | Suite determinista multiplataforma (`ROUND_HALF_UP`, 28/28 Vectores de Oro + 1.000 fuzz) | Código |
 | [HL7 FHIR R4 y LOINC (30 códigos)](./fhir/) | `Questionnaire` PHQ-9/GAD-7, `QuestionnaireResponse` de ejemplo y mapa oficial LOINC | JSON |
@@ -99,7 +99,7 @@ La base empírica primaria audita **`275.908` protocolos** (`264.011` administra
 
 ### Párrafo sugerido para la sección de Instrumentos (APA 7 / JARS)
 
-> Para evaluar sintomatología depresiva y ansiosa durante las últimas dos semanas se administraron las escalas **PHQ-9** (Kroenke et al., 2001; 9 ítems, rango 0–27) y **GAD-7** (Spitzer et al., 2006; 7 ítems, rango 0–21), integradas en el índice combinado **PHQ-ADS** (Kroenke et al., 2016; 16 ítems, rango 0–48), siguiendo la sistematización normativa y de calificación abierta de **BIVEC Open Lab** (Imbaquingo Castro, 2026; *N* = 275.908 en 4 países hispanohablantes, $\omega$ ordinal = 0,92–0,97). Los reactivos se emplearon íntegros bajo la liberación sin regalías de Pfizer Inc. (2010), aplicando el protocolo de seguridad clínica ante puntuaciones $\ge 1$ en el Ítem 9 sin imputación ni prorrateo de dicho reactivo.
+> Para evaluar sintomatología depresiva y ansiosa durante las últimas dos semanas se administraron las escalas **PHQ-9** (Kroenke et al., 2001; 9 ítems, rango 0–27) y **GAD-7** (Spitzer et al., 2006; 7 ítems, rango 0–21), integradas en el índice combinado **PHQ-ADS** (Kroenke et al., 2016; 16 ítems, rango 0–48), siguiendo la sistematización normativa y de calificación abierta de **BIVEC Open Lab** (Imbaquingo Castro, 2026; *N* = 275.908 en 5 países (Perú, España, Colombia, México y EE. UU. hispano) hispanohablantes, $\omega$ ordinal = 0,92–0,97). Los reactivos se emplearon íntegros bajo la liberación sin regalías de Pfizer Inc. (2010), aplicando el protocolo de seguridad clínica ante puntuaciones $\ge 1$ en el Ítem 9 sin imputación ni prorrateo de dicho reactivo.
 
 ---
 
